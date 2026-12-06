@@ -1,0 +1,614 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 1080
+LayoutResX: 1440
+LayoutResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Flashbacks-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Thoughts-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Secondary-207+,Impress BT Pace,82,&H00D6D6D6,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: FlashbacksSecondary-207+,Impress BT Pace,82,&H00D6D6D6,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: FlashbackThoughts-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00878787,&H78000000,0,-1,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Narrator-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,8,300,300,27,1
+Style: Title-207+,Agency FB,95,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,120,100,0.8,0,1,2.5,0,2,15,15,383,1
+Style: Captions-207+,FOT-Greco Std DB Strp,56,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,15,15,30,1
+Style: Credits-207+,FOT-Greco Std DB Strp,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,105,105,1.5,0,1,3.7,0,7,15,15,15,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Thoughts-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.4,3.8,2,180,180,27,1
+Style: Flashbacks-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Secondary-207-,Impress BT Pace,82,&H00D6D6D6,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: FlashbacksSecondary-207-,Impress BT Pace,82,&H00D6D6D6,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,4.2,3.8,2,180,180,27,1
+Style: FlashbackThoughts-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00878787,&H78000000,0,-1,0,0,100,100,0,0,1,4.2,3.8,2,180,180,27,1
+Style: Narrator-207-,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,8,180,180,27,1
+Style: Title-207-,Agency FB,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,120,100,1.1,0,1,2.2,0,2,23,23,383,1
+Style: Captions-207-,Chinacat,99,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,-1,0,0,0,100,100,5,0,1,3.4,0,2,16,16,27,1
+Style: Credits-207-,FOT-Greco Std B Strp,43,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,5,0,7,16,16,16,1
+Style: Karaoke-EN,Duality,72,&H00DC8F37,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,5.9,0,5,10,10,10,1
+Style: Note-207-,Impress BT Pace,56.25,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,-1,0,0,100,100,0,0,1,3.38,3.38,8,270,270,41,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,9,9,9,1
+Style: Karaoke,Duality,72,&H00DC8F37,&H000019FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,3,0,1,5.9,0,8,23,23,23,1
+Style: Roger-Monologue,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Episode-Title-207-,M+ 1c,94.5,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,16,16,383,1
+Style: Episode-Captions-207-,Roboto,99,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3.4,0,2,16,16,27,1
+Style: Episode-Credits-207-,FOT-Greco Std B Strp,49.5,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,2.99,0,7,16,16,16,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:29.57,0:00:29.60,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:49.43,0:01:49.46,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:29.57,0:00:29.60,Default,OP,0,0,0,,
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)}Your media player does not support the subtitle format used in this episode.\NSubtitles will likely not function properly.\NPlease use one of the recommended video players, preferably mpv:\Nhttps://mpv.io
+Dialogue: 0,0:01:50.01,0:02:00.01,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)}Your media player does not support the subtitle format used in this episode.\NSubtitles will likely not function properly.\NPlease use one of the recommended video players, preferably mpv:\Nhttps://mpv.io
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 50,0:01:57.48,0:01:59.61,Main-207-,,0,0,0,,{\an8}You raised your prices again?!
+Dialogue: 50,0:02:00.98,0:02:02.75,Main-207-,,0,0,0,,That's a little steep.
+Dialogue: 50,0:02:02.78,0:02:04.72,Main-207-,,0,0,0,,Don't you think?
+Dialogue: 50,0:02:05.78,0:02:09.56,Main-207-,,0,0,0,,Raise your prices again\Nand I'll stop paying.
+Dialogue: 50,0:02:13.89,0:02:14.96,Main-207-,,0,0,0,,What's the big deal?
+Dialogue: 50,0:02:14.99,0:02:16.56,Main-207-,,0,0,0,,It's just one paper.
+Dialogue: 50,0:02:16.59,0:02:19.49,Main-207-,,0,0,0,,Just one paper?\NI buy these everyday.
+Dialogue: 50,0:02:19.52,0:02:21.96,Main-207-,,0,0,0,,Yeah, but there's no need\Nto save every last berry
+Dialogue: 50,0:02:21.96,0:02:24.79,Main-207-,,0,0,0,,so you can buy back your\Nvillage from Arlong, you know.
+Dialogue: 50,0:02:24.86,0:02:27.30,Main-207-,,0,0,0,,You can finally stop\Nobsessing about money.
+Dialogue: 50,0:02:27.33,0:02:28.77,Main-207-,,0,0,0,,You're so stupid!
+Dialogue: 50,0:02:28.83,0:02:30.76,Main-207-,,0,0,0,,Now that all that\Nstuff's over,
+Dialogue: 50,0:02:30.76,0:02:33.93,Main-207-,,0,0,0,,I'm saving money\Nfor me now! Jeez!
+Dialogue: 50,0:02:33.93,0:02:36.27,Main-207-,,0,0,0,,I'm not gonna be one\Nof those poor pirates
+Dialogue: 50,0:02:36.27,0:02:38.77,Main-207-,,0,0,0,,who can't even afford\Nto dress up!
+Dialogue: 50,0:02:38.77,0:02:40.34,Main-207-,,0,0,0,,Whoa! Calm down.
+Dialogue: 50,0:02:40.37,0:02:43.84,Main-207-,,0,0,0,,I'm in the middle of developing\Nmy special Tabasco Star.
+Dialogue: 50,0:02:46.66,0:02:49.86,Main-207-,,0,0,0,,An eyeful of this\Nwill make any bad guy...
+Dialogue: 50,0:02:54.52,0:02:57.26,Secondary-207-,,0,0,0,,{\an8}Aw, c'mon! I just\Nwant one of 'em!
+Dialogue: 0,0:02:57.26,0:02:58.42,Main-207-,,0,0,0,,No!
+Dialogue: 50,0:02:58.42,0:03:00.89,Main-207-,,0,0,0,,This is Nami's\Ntangerine orchard!
+Dialogue: 50,0:03:00.98,0:03:03.99,Main-207-,,0,0,0,,I won't let anyone\Nlay a finger on it!
+Dialogue: 50,0:03:03.99,0:03:07.32,Main-207-,,0,0,0,,Nami, can you see how well\NI'm protecting your trees?
+Dialogue: 50,0:03:07.39,0:03:09.72,Main-207-,,0,0,0,,Yes... You're doing very well.
+Dialogue: 50,0:03:09.82,0:03:13.72,Main-207-,,0,0,0,,Ol' Sanji's gettin' used.\NThat poor bastard.
+Dialogue: 50,0:03:15.82,0:03:19.53,Main-207-,,0,0,0,,I only want one tangerine!\NJust give it here!
+Dialogue: 50,0:03:19.56,0:03:20.96,Main-207-,,0,0,0,,You're so mean!
+Dialogue: 0,0:03:20.99,0:03:23.56,Main-207-,,0,0,0,,No!
+Dialogue: 50,0:03:23.56,0:03:26.99,Main-207-,,0,0,0,,Oh, well. I'm pretty\Nhappy anyway!
+Dialogue: 50,0:03:26.99,0:03:29.23,Main-207-,,0,0,0,,The world's sure a turbulent place.
+Dialogue: 50,0:03:31.17,0:03:34.67,Main-207-,,0,0,0,,They just had another coup in Villa.
+Dialogue: 0,0:03:34.71,0:03:35.64,Main-207-,,0,0,0,,Uh!
+Dialogue: 50,0:03:35.67,0:03:37.41,Main-207-,,0,0,0,,Hm. What's that?
+Dialogue: 50,0:04:09.50,0:04:13.27,Main-207-,,0,0,0,,So, even a conservative\Nestimate of their power
+Dialogue: 50,0:04:13.31,0:04:16.28,Main-207-,,0,0,0,,says they're too much for\Nour branches to handle?
+Dialogue: 50,0:04:16.31,0:04:17.11,Main-207-,,0,0,0,,That's right.
+Dialogue: 50,0:04:17.14,0:04:18.74,Main-207-,,0,0,0,,Even before forming\Nhis pirate group
+Dialogue: 50,0:04:18.78,0:04:21.51,Main-207-,,0,0,0,,he defeated Marine Branch\NCaptain Axe Hand Morgan.
+Dialogue: 50,0:04:21.56,0:04:23.42,Main-207-,,0,0,0,,Which he did singlehandedly.
+Dialogue: 50,0:04:23.46,0:04:27.73,Main-207-,,0,0,0,,And since then he's showed\Nno signs of slowing down.
+Dialogue: 50,0:04:27.74,0:04:30.28,Main-207-,,0,0,0,,Buggy the Clown, 15 million.
+Dialogue: 50,0:04:30.31,0:04:33.41,Main-207-,,0,0,0,,Pirate Fleet Commodore Don Krieg,\N17 million.
+Dialogue: 50,0:04:33.41,0:04:37.24,Main-207-,,0,0,0,,Fishman pirate Saw‐Tooth\NArlong, 20 million.
+Dialogue: 50,0:04:37.31,0:04:39.88,Main-207-,,0,0,0,,{\an8}These pirates were big players\Nand they had bounties
+Dialogue: 50,0:04:39.91,0:04:42.65,Main-207-,,0,0,0,,{\an8}of over 10 million berries.\NBy comparison,
+Dialogue: 50,0:04:42.68,0:04:46.02,Main-207-,,0,0,0,,{\an8}the average bounty is only\Nthree million berries.
+Dialogue: 50,0:04:46.05,0:04:48.49,Main-207-,,0,0,0,,{\an8}He took them down!
+Dialogue: 50,0:04:48.52,0:04:52.02,Main-207-,,0,0,0,,It's true that 30 million\Nberries as a starting bounty
+Dialogue: 50,0:04:52.06,0:04:53.59,Main-207-,,0,0,0,,is globally unprecedented.
+Dialogue: 50,0:04:53.59,0:04:56.10,Main-207-,,0,0,0,,But in my opinion, it's necessary.
+Dialogue: 50,0:04:56.10,0:04:59.93,Main-207-,,0,0,0,,It's best to destroy such\Nseeds of villainy early on,
+Dialogue: 50,0:04:59.93,0:05:03.34,Main-207-,,0,0,0,,before they've had a chance\Nto get out of hand.
+Dialogue: 50,0:05:03.37,0:05:05.50,Main-207-,,0,0,0,,Absolutely.
+Dialogue: 50,0:05:07.09,0:05:10.29,Main-207-,,0,0,0,,All right guys!\NWe're wanted criminals.
+Dialogue: 50,0:05:10.29,0:05:14.33,Main-207-,,0,0,0,,That's a whole lotta\Nberries! 
+Dialogue: 50,0:05:14.33,0:05:17.16,Main-207-,,0,0,0,,Check it out! I'll be seen\Nall around the world.
+Dialogue: 50,0:05:17.16,0:05:18.33,Main-207-,,0,0,0,,Girls might even fall for me...
+Dialogue: 50,0:05:18.40,0:05:19.27,Main-207-,,0,0,0,,What?!
+Dialogue: 50,0:05:19.30,0:05:23.24,Main-207-,,0,0,0,,They put long nose\Nin but left me out?!
+Dialogue: 50,0:05:23.28,0:05:26.48,Main-207-,,0,0,0,,Where are you? I don't see you\Nanywhere! You're not there!
+Dialogue: 0,0:05:26.61,0:05:28.88,Main-207-,,0,0,0,,Uh‐huh! 
+Dialogue: 50,0:05:28.91,0:05:30.68,Main-207-,,0,0,0,,It's the back of your head...
+Dialogue: 50,0:05:30.80,0:05:32.01,Main-207-,,0,0,0,,That's not so great...
+Dialogue: 50,0:05:32.01,0:05:33.61,Main-207-,,0,0,0,,Ahh... Don't be so glum.
+Dialogue: 50,0:05:33.61,0:05:34.91,Main-207-,,0,0,0,,You don't have to be a captain
+Dialogue: 50,0:05:34.95,0:05:37.45,Main-207-,,0,0,0,,to get your picture on\None of these things.
+Dialogue: 50,0:05:37.51,0:05:38.64,Main-207-,,0,0,0,,Is that true?!
+Dialogue: 50,0:05:38.68,0:05:40.84,Main-207-,,0,0,0,,Yeah! Just work really hard.
+Dialogue: 50,0:05:43.26,0:05:45.50,Main-207-,,0,0,0,,Let's go to the Grand Line, men!
+Dialogue: 0,0:05:45.53,0:05:46.83,Main-207-,,0,0,0,,{\q2}– Yay!\N– Yay!
+Dialogue: 50,0:05:46.86,0:05:49.00,Main-207-,,0,0,0,,Yet again, you guys\Ndon't understand
+Dialogue: 50,0:05:49.03,0:05:51.60,Main-207-,,0,0,0,,how grim our\Nsituation really is.
+Dialogue: 50,0:05:51.67,0:05:55.71,Main-207-,,0,0,0,,This means all of our lives\Nwill be in constant danger.
+Dialogue: 50,0:05:55.74,0:06:00.44,Main-207-,,0,0,0,,Okay. This is no time to be\Nrelaxing in the East Blue.
+Dialogue: 50,0:06:03.71,0:06:05.78,Thoughts-207-,,0,0,0,,Thirty million berries.
+Dialogue: 50,0:06:05.85,0:06:08.95,Thoughts-207-,,0,0,0,,At that amount, I bet\Nheadquarters will take action.
+Dialogue: 50,0:06:08.95,0:06:12.46,Thoughts-207-,,0,0,0,,Not to mention there'll\Nbe bounty hunters to deal with.
+Dialogue: 50,0:06:12.46,0:06:16.73,Thoughts-207-,,0,0,0,,And with this kinda bounty,\Nthey'll be good.
+Dialogue: 50,0:06:19.04,0:06:20.88,Main-207-,,0,0,0,,Miss!
+Dialogue: 50,0:06:24.14,0:06:26.05,Main-207-,,0,0,0,,Miss Kaya!
+Dialogue: 50,0:06:27.32,0:06:28.98,Main-207-,,0,0,0,,Miss... It's amazing!
+Dialogue: 50,0:06:29.02,0:06:30.88,Main-207-,,0,0,0,,Merry...? What's wrong?
+Dialogue: 50,0:06:30.95,0:06:32.44,Main-207-,,0,0,0,,Have you seen this flyer?
+Dialogue: 50,0:06:32.44,0:06:34.24,Main-207-,,0,0,0,,Look! It's Usopp!
+Dialogue: 50,0:06:35.91,0:06:39.58,Main-207-,,0,0,0,,See? That's definitely\NUsopp facing the other way.
+Dialogue: 50,0:06:39.61,0:06:43.01,Main-207-,,0,0,0,,Hey... You know what?\NYou're right!
+Dialogue: 50,0:06:46.79,0:06:48.96,Main-207-,,0,0,0,,Finally! Finally!
+Dialogue: 50,0:06:48.99,0:06:53.13,Main-207-,,0,0,0,,Luffy! You're finally\Nliving your dream!
+Dialogue: 50,0:06:53.16,0:06:55.23,Flashbacks-207-,,0,0,0,,Heh. I'm Monkey D. Luffy.
+Dialogue: 50,0:06:55.23,0:06:58.37,Flashbacks-207-,,0,0,0,,And I'm gonna be King\Nof the Pirates.
+Dialogue: 50,0:07:01.14,0:07:03.98,Flashbacks-207-,,0,0,0,,See ya!
+Dialogue: 50,0:07:04.38,0:07:09.85,Main-207-,,0,0,0,,But... if we meet again...\Nwe will meet as enemies.
+Dialogue: 50,0:07:43.22,0:07:44.92,Main-207-,,0,0,0,,We're getting closer.
+Dialogue: 50,0:07:44.96,0:07:47.53,Main-207-,,0,0,0,,We've almost made it to\Nthe Grand Line and...
+Dialogue: 50,0:07:47.70,0:07:49.90,Main-207-,,0,0,0,,There's a famous\Ncity on this island.
+Dialogue: 50,0:07:49.97,0:07:51.74,Main-207-,,0,0,0,,Known as Loguetown.
+Dialogue: 50,0:07:51.80,0:07:53.14,Main-207-,,0,0,0,,Loguetown...
+Dialogue: 50,0:07:53.80,0:07:56.70,Main-207-,,0,0,0,,I'm pretty sure I've heard of it before.
+Dialogue: 50,0:07:56.73,0:07:59.23,Main-207-,,0,0,0,,It's the city\Nof the beginning and the end.
+Dialogue: 0,0:07:59.23,0:08:00.44,Main-207-,,0,0,0,,Mm?
+Dialogue: 50,0:08:00.47,0:08:03.94,Main-207-,,0,0,0,,It's the town where the old King\Nof the Pirates, Gold Roger,
+Dialogue: 50,0:08:03.97,0:08:06.77,Main-207-,,0,0,0,,was both born and killed.
+Dialogue: 50,0:08:09.19,0:08:13.83,Main-207-,,0,0,0,,That's where the King of the Pirates died?
+Dialogue: 50,0:08:13.86,0:08:15.13,Main-207-,,0,0,0,,Well?
+Dialogue: 50,0:08:15.13,0:08:17.17,Main-207-,,0,0,0,,Yeah. Let's do it...
+Dialogue: 50,0:08:17.20,0:08:19.80,Main-207-,,0,0,0,,This was the man who had the One Piece.
+Dialogue: 50,0:08:19.84,0:08:22.17,Main-207-,,0,0,0,,Everything the world has to offer.
+Dialogue: 50,0:08:22.20,0:08:26.21,Main-207-,,0,0,0,,I need to see where\Nhe was born and executed.
+Dialogue: 0,0:08:37.68,0:08:38.90,Main-207-,,0,0,0,,{\i1}If I'm holding hands with you{\i0}
+Dialogue: 50,0:08:38.90,0:08:40.49,Main-207-,,0,0,0,,If you wish to flee, then do so now!
+Dialogue: 50,0:08:40.52,0:08:42.89,Main-207-,,0,0,0,,We are the bastion of\Npeace in this world,
+Dialogue: 50,0:08:42.99,0:08:46.66,Main-207-,,0,0,0,,and weakness will not be tolerated!
+Dialogue: 0,0:08:48.08,0:08:48.25,Main-207-,,0,0,0,,{\i1}You're all I want,{\i0}\N{\i1}together we can move on{\i0}
+Dialogue: 0,0:08:48.25,0:08:48.95,Main-207-,,0,0,0,,{\i1}There is no limit to us,{\i0}
+Dialogue: 50,0:08:48.95,0:08:50.45,Main-207-,,0,0,0,,{\i1}we have the power of love{\i0}
+Dialogue: 50,0:08:50.46,0:08:51.24,Main-207-,,0,0,0,,The feeble public counts on us!\NWe alone are the righteous ones!
+Dialogue: 50,0:08:51.24,0:08:53.25,Main-207-,,0,0,0,,If there is evil on the seas,
+Dialogue: 0,0:08:53.31,0:08:54.98,Main-207-,,0,0,0,,Then we the Marines
+Dialogue: 50,0:08:55.01,0:08:58.88,Main-207-,,0,0,0,,must drive it away with\Nthe utmost prejudice!
+Dialogue: 50,0:08:58.92,0:09:02.59,Main-207-,,0,0,0,,In the name of absolute peace!
+Dialogue: 50,0:09:03.76,0:09:05.66,Main-207-,,0,0,0,,{\q2}– Yes, sir!\N– Yes, sir!
+Dialogue: 50,0:09:08.99,0:09:12.12,Main-207-,,0,0,0,,Woohoooo!\NThis is gonna be so fun!
+Dialogue: 50,0:09:12.12,0:09:14.12,Main-207-,,0,0,0,,Every pirate\Nheaded to the Grand Line
+Dialogue: 50,0:09:14.19,0:09:16.09,Main-207-,,0,0,0,,stops here to re‐supply.
+Dialogue: 50,0:09:16.12,0:09:18.96,Main-207-,,0,0,0,,It has everything you could possibly need.
+Dialogue: 50,0:09:18.96,0:09:19.90,Main-207-,,0,0,0,,If that's the case,
+Dialogue: 50,0:09:19.93,0:09:22.23,Main-207-,,0,0,0,,then I'm going to go\Non a shopping spree.
+Dialogue: 50,0:09:22.25,0:09:24.42,Main-207-,,0,0,0,,I'll bet they have all\Nsorts of stuff here.
+Dialogue: 50,0:09:24.45,0:09:27.42,Main-207-,,0,0,0,,I'll be able to stock up on fresh produce.
+Dialogue: 50,0:09:27.46,0:09:29.13,Main-207-,,0,0,0,,And fresh women.
+Dialogue: 50,0:09:29.13,0:09:31.13,Main-207-,,0,0,0,,You'd think there'd\Nbe a swordsmith around here.
+Dialogue: 50,0:09:31.13,0:09:33.10,Main-207-,,0,0,0,,I thought you were broke.
+Dialogue: 50,0:09:33.13,0:09:35.53,Main-207-,,0,0,0,,Are you gonna steal a sword?
+Dialogue: 50,0:09:35.57,0:09:38.37,Main-207-,,0,0,0,,Well, I'm gonna find out\Nwhere they kill people.
+Dialogue: 50,0:09:38.40,0:09:39.47,Main-207-,,0,0,0,,Huh?
+Dialogue: 50,0:09:39.54,0:09:41.24,Main-207-,,0,0,0,,I've gotta see\Nwhere the King of the Pirates
+Dialogue: 0,0:09:41.29,0:09:42.76,Main-207-,,0,0,0,,was executed.
+Dialogue: 50,0:09:42.79,0:09:47.29,Main-207-,,0,0,0,,Hey, wait! We have\Nto pick a meeting place!
+Dialogue: 50,0:09:47.33,0:09:50.00,Main-207-,,0,0,0,,Aaah, that's not good.
+Dialogue: 50,0:09:51.66,0:09:53.33,Thoughts-207-,,0,0,0,,The King of the Pirates was
+Dialogue: 50,0:09:53.40,0:09:55.30,Thoughts-207-,,0,0,0,,born and executed in this town.
+Dialogue: 50,0:09:55.34,0:09:58.57,Thoughts-207-,,0,0,0,,I could be running\Nin his very footsteps right now!
+Dialogue: 50,0:09:58.60,0:10:00.44,Main-207-,,0,0,0,,Yahooo!
+Dialogue: 50,0:10:00.44,0:10:04.48,Thoughts-207-,,0,0,0,,Damn it, these swords\Nare all so freakin' expensive.
+Dialogue: 50,0:10:04.54,0:10:07.15,Flashbacks-207-,,0,0,0,,Sure...\NI'll lend you some money.
+Dialogue: 50,0:10:07.21,0:10:11.55,Flashbacks-207-,,0,0,0,,That'll just be 300% interest.
+Dialogue: 50,0:10:11.58,0:10:13.42,Thoughts-207-,,0,0,0,,I can't afford\Nto borrow any more money
+Dialogue: 50,0:10:13.45,0:10:16.06,Thoughts-207-,,0,0,0,,from that girl. But I can't\Ngo into the Grand Line
+Dialogue: 50,0:10:16.09,0:10:19.62,Thoughts-207-,,0,0,0,,stuck with just one sword.\NThere's gotta be a way.
+Dialogue: 50,0:10:19.66,0:10:21.26,Main-207-,,0,0,0,,Monster? How rude.
+Dialogue: 0,0:10:21.29,0:10:24.23,Main-207-,,0,0,0,,Shut up!\NOur boss is behind bars
+Dialogue: 50,0:10:24.28,0:10:26.78,Main-207-,,0,0,0,,because of you and\Nyour idiot of a captain.
+Dialogue: 50,0:10:26.82,0:10:28.68,Main-207-,,0,0,0,,Haven't you learned your lesson?
+Dialogue: 50,0:10:28.75,0:10:30.02,Main-207-,,0,0,0,,Definitely not.
+Dialogue: 50,0:10:30.08,0:10:32.15,Main-207-,,0,0,0,,Guess we need you to teach us again!
+Dialogue: 50,0:10:32.19,0:10:34.32,Main-207-,,0,0,0,,We're supposed to\Nbring your corpse to our boss
+Dialogue: 50,0:10:34.32,0:10:36.42,Main-207-,,0,0,0,,so he can see\Nthat we finished you off.
+Dialogue: 50,0:10:36.46,0:10:39.46,Main-207-,,0,0,0,,If you insist, I will fight you.
+Dialogue: 0,0:10:39.46,0:10:39.90,Main-207-,,0,0,0,,That is so cute.
+Dialogue: 50,0:10:39.90,0:10:41.58,Main-207-,,0,0,0,,She's really very funny.
+Dialogue: 50,0:10:41.58,0:10:44.51,Main-207-,,0,0,0,,You do know\Nyou're a girl, right?
+Dialogue: 50,0:11:04.57,0:11:06.27,Main-207-,,0,0,0,,Whoa, she did it!
+Dialogue: 50,0:11:06.31,0:11:08.88,Main-207-,,0,0,0,,That was awesome!
+Dialogue: 0,0:11:11.38,0:11:12.28,Main-207-,,0,0,0,,Ugh!
+Dialogue: 0,0:11:13.61,0:11:15.78,Main-207-,,0,0,0,,My glasses... Oh crap.
+Dialogue: 50,0:11:15.78,0:11:18.82,Main-207-,,0,0,0,,Oh, no, man...
+Dialogue: 50,0:11:18.89,0:11:21.66,Main-207-,,0,0,0,,{\an1\q2\pos(310.5,1053)}- Where are they?\N- Hey, um, here you go.
+Dialogue: 50,0:11:23.66,0:11:26.16,Main-207-,,0,0,0,,Thanks. That's so kind.
+Dialogue: 50,0:11:27.59,0:11:30.78,Main-207-,,0,0,0,,May I have my glasses?
+Dialogue: 50,0:11:30.78,0:11:31.68,Main-207-,,0,0,0,,How do I look?
+Dialogue: 50,0:11:31.74,0:11:33.91,Main-207-,,0,0,0,,You look absolutely engaging!
+Dialogue: 50,0:11:33.94,0:11:35.08,Main-207-,,0,0,0,,And now?
+Dialogue: 50,0:11:35.11,0:11:36.78,Main-207-,,0,0,0,,Artistically extravagant!
+Dialogue: 50,0:11:36.82,0:11:37.56,Main-207-,,0,0,0,,This?
+Dialogue: 50,0:11:37.56,0:11:39.03,Main-207-,,0,0,0,,Assiduously elevated!
+Dialogue: 0,0:11:39.03,0:11:39.68,Main-207-,,0,0,0,,Hmm?
+Dialogue: 50,0:11:39.68,0:11:41.08,Main-207-,,0,0,0,,Acrimoniously entouraged.
+Dialogue: 50,0:11:41.08,0:11:42.18,Main-207-,,0,0,0,,Yes?
+Dialogue: 50,0:11:42.22,0:11:43.55,Main-207-,,0,0,0,,Artificially excavated!
+Dialogue: 50,0:11:43.59,0:11:45.09,Main-207-,,0,0,0,,May I deliver these to your lodgings?
+Dialogue: 50,0:11:45.15,0:11:48.39,Main-207-,,0,0,0,,No thanks. A little\Ntoo expensive for my taste.
+Dialogue: 50,0:11:48.94,0:11:50.91,Main-207-,,0,0,0,,Thank you. Come back soon.
+Dialogue: 50,0:11:50.94,0:11:54.11,Thoughts-207-,,0,0,0,,Ahhh... A perfect aperitif.
+Dialogue: 50,0:11:54.18,0:11:57.78,Thoughts-207-,,0,0,0,,Coupled with two\Nmouthwatering delicacies.
+Dialogue: 50,0:11:57.85,0:11:59.28,Thoughts-207-,,0,0,0,,With so much on the menu,
+Dialogue: 50,0:11:59.52,0:12:04.37,Thoughts-207-,,0,0,0,,I can't decide where to start.\NI wish this was a buffet.
+Dialogue: 50,0:12:04.37,0:12:07.58,Main-207-,,0,0,0,,I think I just found\Nthe main course.
+Dialogue: 0,0:12:10.51,0:12:15.18,Main-207-,,0,0,0,,Whoa! Crazy!
+Dialogue: 50,0:12:15.26,0:12:17.57,Main-207-,,0,0,0,,I think I've died and gone\Nto trinket heaven!
+Dialogue: 50,0:12:17.57,0:12:19.18,Main-207-,,0,0,0,,Come in. Come in...
+Dialogue: 50,0:12:19.21,0:12:21.38,Main-207-,,0,0,0,,In our humble store,\Nalmost everything you see
+Dialogue: 50,0:12:21.42,0:12:23.36,Main-207-,,0,0,0,,is a near priceless\Npirate artifact
+Dialogue: 50,0:12:23.39,0:12:25.42,Main-207-,,0,0,0,,from an adventure\Nto the Grand Line.
+Dialogue: 50,0:12:25.44,0:12:27.44,Main-207-,,0,0,0,,I am certain you will not\Nfind a store like this
+Dialogue: 0,0:12:27.49,0:12:28.70,Main-207-,,0,0,0,,in the entire world.
+Dialogue: 50,0:12:28.73,0:12:30.26,Main-207-,,0,0,0,,So then, everything\Nin this store has been
+Dialogue: 50,0:12:30.33,0:12:31.66,Main-207-,,0,0,0,,to the Grand Line and back?
+Dialogue: 50,0:12:31.70,0:12:33.07,Main-207-,,0,0,0,,Is that what you're telling me?
+Dialogue: 50,0:12:33.09,0:12:34.59,Main-207-,,0,0,0,,You are so observant.
+Dialogue: 50,0:12:34.61,0:12:37.48,Main-207-,,0,0,0,,We only accept a certain type of\Nclientele in this establishment,
+Dialogue: 50,0:12:37.51,0:12:38.71,Main-207-,,0,0,0,,you might imagine.
+Dialogue: 50,0:12:38.78,0:12:43.02,Main-207-,,0,0,0,,And I can tell by your demeanor\Nthat you're my type of client.
+Dialogue: 50,0:12:43.05,0:12:45.19,Main-207-,,0,0,0,,Observe. I hold in my hands\Na gun that was once
+Dialogue: 50,0:12:45.22,0:12:48.06,Main-207-,,0,0,0,,the favorite of none other\Nthan the Gold Roger.
+Dialogue: 50,0:12:48.06,0:12:50.46,Main-207-,,0,0,0,,No way! Gold Roger's gun.
+Dialogue: 50,0:12:50.49,0:12:52.53,Main-207-,,0,0,0,,Yes.
+Dialogue: 50,0:12:52.56,0:12:54.90,Main-207-,,0,0,0,,Just breathe, sir.\NThere's more to come.
+Dialogue: 50,0:12:54.90,0:12:56.46,Main-207-,,0,0,0,,Show me everything.
+Dialogue: 50,0:12:56.50,0:12:58.57,Main-207-,,0,0,0,,Right this way.
+Dialogue: 50,0:13:01.57,0:13:03.30,Main-207-,,0,0,0,,Wait. Hold on. Excuse me.
+Dialogue: 50,0:13:03.30,0:13:04.47,Main-207-,,0,0,0,,Where are we going?
+Dialogue: 50,0:13:04.50,0:13:08.41,Main-207-,,0,0,0,,I still can't believe\Nthat you broke my glasses.
+Dialogue: 50,0:13:08.47,0:13:12.18,Main-207-,,0,0,0,,I told you,\NI'll pay you back, okay? Jeez.
+Dialogue: 50,0:13:12.21,0:13:13.58,Main-207-,,0,0,0,,You'll pay me back?
+Dialogue: 50,0:13:13.65,0:13:15.66,Main-207-,,0,0,0,,You don't look like you have any money.
+Dialogue: 50,0:13:15.66,0:13:17.22,Main-207-,,0,0,0,,Am I right?
+Dialogue: 50,0:13:17.26,0:13:20.23,Main-207-,,0,0,0,,Well... That's true.\NI am kinda broke.
+Dialogue: 50,0:13:20.25,0:13:22.82,Main-207-,,0,0,0,,I knew it! I can tell\Nby the look on your face
+Dialogue: 50,0:13:22.86,0:13:24.50,Main-207-,,0,0,0,,that you're pretty desperate.
+Dialogue: 50,0:13:24.52,0:13:27.25,Main-207-,,0,0,0,,What is it? Your sick\Nmother needs medicine?
+Dialogue: 50,0:13:27.32,0:13:29.14,Main-207-,,0,0,0,,Or did your wife\Nrun away with another man
+Dialogue: 50,0:13:29.14,0:13:31.88,Main-207-,,0,0,0,,and leave you all alone to\Nraise the children by yourself?
+Dialogue: 50,0:13:31.91,0:13:33.31,Main-207-,,0,0,0,,Hey. Hold on.
+Dialogue: 50,0:13:33.31,0:13:36.75,Main-207-,,0,0,0,,Don't explain,\Njust come with me.
+Dialogue: 50,0:13:41.22,0:13:43.82,Main-207-,,0,0,0,,Augh. Marines?
+Dialogue: 50,0:13:45.48,0:13:47.08,Main-207-,,0,0,0,,Here.
+Dialogue: 50,0:13:47.08,0:13:48.48,Main-207-,,0,0,0,,Once you start working for the Marines,
+Dialogue: 50,0:13:48.51,0:13:51.32,Main-207-,,0,0,0,,you'll never have to worry about\Nmoney problems ever again.
+Dialogue: 50,0:13:51.32,0:13:54.76,Main-207-,,0,0,0,,Not a chance in hell.\NI don't work for Marines.
+Dialogue: 50,0:13:54.76,0:13:55.99,Main-207-,,0,0,0,,You can't leave now.
+Dialogue: 50,0:13:56.02,0:13:58.43,Main-207-,,0,0,0,,I expect to be paid back for my glasses.
+Dialogue: 50,0:13:59.13,0:14:00.97,Main-207-,,0,0,0,,Ahhh, crap.
+Dialogue: 50,0:14:00.97,0:14:03.34,Main-207-,,0,0,0,,Sergeant major,\Nit's time for training.
+Dialogue: 50,0:14:03.37,0:14:05.57,Main-207-,,0,0,0,,I'll be back to check on you.
+Dialogue: 50,0:14:05.64,0:14:07.54,Main-207-,,0,0,0,,She's a Sergeant?
+Dialogue: 50,0:14:09.79,0:14:11.54,Main-207-,,0,0,0,,Crap. This is going\Nto take the whole damn day.
+Dialogue: 50,0:14:11.54,0:14:12.91,Main-207-,,0,0,0,,Unless...
+Dialogue: 50,0:14:17.75,0:14:20.45,Main-207-,,0,0,0,,Three mop technique\Nworked like a charm.
+Dialogue: 50,0:14:22.56,0:14:24.96,Main-207-,,0,0,0,,{\an1\q2\pos(298.5,1053)}- One more time.
+Dialogue: 50,0:14:31.04,0:14:33.35,Main-207-,,0,0,0,,Hey you! Just what\Ndo you think you're doin'?
+Dialogue: 50,0:14:33.38,0:14:34.28,Main-207-,,0,0,0,,Huh?
+Dialogue: 50,0:14:34.35,0:14:36.45,Main-207-,,0,0,0,,It's Zoro! The pirate hunter!
+Dialogue: 50,0:14:36.52,0:14:38.85,Main-207-,,0,0,0,,Why are you cleaning?
+Dialogue: 50,0:14:38.89,0:14:40.19,Main-207-,,0,0,0,,Intel says you've teamed up
+Dialogue: 50,0:14:40.22,0:14:42.42,Main-207-,,0,0,0,,with Monkey D. Luffy's crew.
+Dialogue: 50,0:14:43.59,0:14:45.43,Main-207-,,0,0,0,,Drop the mop.
+Dialogue: 50,0:14:51.40,0:14:54.37,Main-207-,,0,0,0,,Well... Guess I should leave.
+Dialogue: 50,0:14:57.27,0:15:00.54,Main-207-,,0,0,0,,What happened here?
+Dialogue: 50,0:15:00.57,0:15:01.98,Main-207-,,0,0,0,,They appear to have been attacked,
+Dialogue: 50,0:15:02.04,0:15:04.41,Main-207-,,0,0,0,,but there is no sign\Nof who's responsible.
+Dialogue: 50,0:15:08.32,0:15:10.98,Main-207-,,0,0,0,,New glasses.
+Dialogue: 50,0:15:14.54,0:15:16.87,Thoughts-207-,,0,0,0,,Man, that was just too weird.
+Dialogue: 50,0:15:16.91,0:15:19.28,Thoughts-207-,,0,0,0,,She looked just like Kuina.
+Dialogue: 50,0:15:19.34,0:15:22.41,Thoughts-207-,,0,0,0,,Not to mention\Nshe was a swordsman of all things.
+Dialogue: 50,0:15:22.45,0:15:26.28,Thoughts-207-,,0,0,0,,What a crazy world.\NI doubt I'll ever see her again.
+Dialogue: 50,0:15:34.17,0:15:35.97,Main-207-,,0,0,0,,I'd like to pick up some swords.
+Dialogue: 50,0:15:36.00,0:15:39.41,Main-207-,,0,0,0,,{\an8}Of course, of course, welcome.
+Dialogue: 50,0:15:39.48,0:15:41.18,Main-207-,,0,0,0,,{\an8}Have a look at anything you'd like.
+Dialogue: 50,0:15:41.18,0:15:44.65,Main-207-,,0,0,0,,{\an8}We have an extremely large\Nvariety to choose from.
+Dialogue: 50,0:15:44.71,0:15:46.54,Main-207-,,0,0,0,,I've got 100,000 berries.
+Dialogue: 50,0:15:46.58,0:15:49.38,Main-207-,,0,0,0,,For two swords. Can you do that?
+Dialogue: 50,0:15:49.41,0:15:51.58,Main-207-,,0,0,0,,Two for 100,000?
+Dialogue: 50,0:15:51.61,0:15:54.54,Thoughts-207-,,0,0,0,,Great. This guy is broke.
+Dialogue: 50,0:15:54.54,0:15:57.91,Main-207-,,0,0,0,,Eeeh. For 50,000 a piece\NI can only give you
+Dialogue: 0,0:15:57.98,0:15:59.38,Main-207-,,0,0,0,,two dull blades.
+Dialogue: 50,0:15:59.41,0:16:00.98,Main-207-,,0,0,0,,I can make do with whatever.
+Dialogue: 50,0:16:01.02,0:16:03.58,Main-207-,,0,0,0,,I just don't have the money right now.
+Dialogue: 50,0:16:03.65,0:16:05.48,Thoughts-207-,,0,0,0,,You can't make do with whatever
+Dialogue: 50,0:16:05.48,0:16:08.55,Thoughts-207-,,0,0,0,,unless you're an amateur. Wait!
+Dialogue: 50,0:16:08.62,0:16:11.35,Thoughts-207-,,0,0,0,,That sword. Could it be?
+Dialogue: 50,0:16:11.38,0:16:13.19,Main-207-,,0,0,0,,N... N... N... Now...\Nnow hold on a second.
+Dialogue: 50,0:16:13.22,0:16:15.86,Main-207-,,0,0,0,,I just wanna take a look\Nat that s... sword you got there.
+Dialogue: 50,0:16:15.89,0:16:17.89,Main-207-,,0,0,0,,Is that ok... k‐kay with you, pal?
+Dialogue: 50,0:16:17.96,0:16:20.03,Main-207-,,0,0,0,,You okay there, buddy?
+Dialogue: 50,0:16:20.06,0:16:21.16,Main-207-,,0,0,0,,Let me see!
+Dialogue: 50,0:16:21.18,0:16:23.15,Main-207-,,0,0,0,,Yeah, whatever...
+Dialogue: 50,0:16:25.12,0:16:28.19,Thoughts-207-,,0,0,0,,This is really it!
+Dialogue: 50,0:16:28.22,0:16:31.96,Thoughts-207-,,0,0,0,,Stay cool.\NPoker face. Poker face.
+Dialogue: 50,0:16:31.99,0:16:36.13,Thoughts-207-,,0,0,0,,A complete amateur just walked\Nin with a legendary sword.
+Dialogue: 50,0:16:36.16,0:16:38.23,Thoughts-207-,,0,0,0,,It's show time.
+Dialogue: 50,0:16:38.32,0:16:40.55,Main-207-,,0,0,0,,Wow, that's a pretty nice sword you got.
+Dialogue: 50,0:16:40.59,0:16:43.49,Main-207-,,0,0,0,,You wanna sell it? I'll give you\N200,000 berries for it.
+Dialogue: 50,0:16:43.52,0:16:46.26,Main-207-,,0,0,0,,Whaddya say? That will\Nleave you with 300,000
+Dialogue: 50,0:16:46.31,0:16:48.05,Main-207-,,0,0,0,,which should buy you\Nsome pretty good steel.
+Dialogue: 50,0:16:48.09,0:16:49.89,Main-207-,,0,0,0,,At 100,000 a piece,\Nthere are bound to be
+Dialogue: 50,0:16:49.92,0:16:51.99,Main-207-,,0,0,0,,three swords you like in here.
+Dialogue: 50,0:16:52.03,0:16:54.00,Main-207-,,0,0,0,,What? Are you kidding me?
+Dialogue: 50,0:16:54.03,0:16:55.27,Main-207-,,0,0,0,,All right.
+Dialogue: 50,0:16:55.33,0:17:00.27,Main-207-,,0,0,0,,I'll give you 250,000 berries.\NNo wait, 300,000.
+Dialogue: 50,0:17:00.34,0:17:02.21,Main-207-,,0,0,0,,Final offer: 500,000!
+Dialogue: 50,0:17:02.24,0:17:05.11,Main-207-,,0,0,0,,Just stop. I'm not selling.\NThe sword is mine.
+Dialogue: 50,0:17:05.14,0:17:09.28,Main-207-,,0,0,0,,Tough guy! I'll buy it\Nfrom you for 650,000 berries!
+Dialogue: 50,0:17:09.32,0:17:11.65,Main-207-,,0,0,0,,Errr! Okay! Fine, I give up.
+Dialogue: 50,0:17:11.72,0:17:14.63,Main-207-,,0,0,0,,How does 800,000 berries sound to you?
+Dialogue: 50,0:17:14.66,0:17:16.13,Main-207-,,0,0,0,,I'm back.
+Dialogue: 50,0:17:16.22,0:17:20.15,Main-207-,,0,0,0,,Did you finish\Npolishing my Shigure?
+Dialogue: 50,0:17:20.19,0:17:22.62,Main-207-,,0,0,0,,You're okay.\NI was worried about you.
+Dialogue: 50,0:17:22.66,0:17:24.44,Main-207-,,0,0,0,,See, some Marines\Nwere attacked earlier
+Dialogue: 50,0:17:24.44,0:17:26.54,Main-207-,,0,0,0,,right by where you had\Nbeen mopping the floors.
+Dialogue: 50,0:17:26.55,0:17:28.38,Main-207-,,0,0,0,,You were gone though,\Nso naturally I just assumed
+Dialogue: 50,0:17:28.44,0:17:30.21,Main-207-,,0,0,0,,that you had been kidnapped.
+Dialogue: 50,0:17:30.24,0:17:31.45,Thoughts-207-,,0,0,0,,Thank goodness\Nyou're okay though.
+Dialogue: 50,0:17:31.48,0:17:33.25,Thoughts-207-,,0,0,0,,She's not very bright.
+Dialogue: 50,0:17:33.28,0:17:35.58,Main-207-,,0,0,0,,The fact that you're here\Nmeans you must have run away.
+Dialogue: 50,0:17:35.60,0:17:38.10,Main-207-,,0,0,0,,Sad, you really must have\Nno idea how to accept love
+Dialogue: 50,0:17:38.14,0:17:40.04,Main-207-,,0,0,0,,when it comes your way, do you.
+Dialogue: 50,0:17:40.04,0:17:41.31,Main-207-,,0,0,0,,So here's your stupid money back.
+Dialogue: 50,0:17:41.34,0:17:45.25,Main-207-,,0,0,0,,I don't need it. I can't accept\Nmoney from a heartless ingrate.
+Dialogue: 50,0:17:45.32,0:17:48.80,Main-207-,,0,0,0,,Besides, look. I already\Ngot some new glasses.
+Dialogue: 50,0:17:48.80,0:17:52.50,Main-207-,,0,0,0,,That sword looks\Njust like the Wado Ichimonji.
+Dialogue: 50,0:17:54.89,0:17:57.16,Main-207-,,0,0,0,,Is this really the sword?
+Dialogue: 50,0:17:57.19,0:17:58.40,Thoughts-207-,,0,0,0,,Wado?!
+Dialogue: 50,0:17:58.44,0:18:01.17,Main-207-,,0,0,0,,Stop talking. Stop talking.
+Dialogue: 50,0:18:03.21,0:18:04.44,Main-207-,,0,0,0,,It's beautiful.
+Dialogue: 50,0:18:04.51,0:18:08.04,Main-207-,,0,0,0,,This has to be one of\Nthe 21 O‐Wazamono swords.
+Dialogue: 50,0:18:09.51,0:18:11.05,Main-207-,,0,0,0,,See... Look at this.
+Dialogue: 50,0:18:11.10,0:18:12.53,Main-207-,,0,0,0,,It says here\Nthat this sword is worth
+Dialogue: 50,0:18:12.63,0:18:15.03,Main-207-,,0,0,0,,no less than 10 million berries.
+Dialogue: 50,0:18:15.10,0:18:17.63,Main-207-,,0,0,0,,But you're broke; how do you\Nhave this legendary sword?
+Dialogue: 50,0:18:17.69,0:18:20.12,Main-207-,,0,0,0,,Damn! You just had to\Nkeep talking, didn't you?
+Dialogue: 50,0:18:20.12,0:18:22.92,Main-207-,,0,0,0,,I'm going to sue your ass\Nfor obstruction of business.
+Dialogue: 50,0:18:22.96,0:18:24.46,Main-207-,,0,0,0,,Obstruction of business?
+Dialogue: 50,0:18:24.56,0:18:28.16,Main-207-,,0,0,0,,I'm sorry. I don't know what\NI did, but please forgive me.
+Dialogue: 50,0:18:28.16,0:18:31.07,Main-207-,,0,0,0,,Here, I've finished polishing\Nyour precious Shigure for you.
+Dialogue: 50,0:18:31.11,0:18:32.34,Main-207-,,0,0,0,,Now just take it and get out.
+Dialogue: 50,0:18:32.34,0:18:34.24,Main-207-,,0,0,0,,I don't want to see you in my store again.
+Dialogue: 50,0:18:37.48,0:18:39.78,Main-207-,,0,0,0,,Just get out before\Nyou tear my store apart!
+Dialogue: 50,0:18:39.78,0:18:42.08,Main-207-,,0,0,0,,I... I'm so sorry.
+Dialogue: 50,0:18:42.16,0:18:44.39,Main-207-,,0,0,0,,Did she ever\Nhelp you dodge a bullet!
+Dialogue: 50,0:18:44.46,0:18:47.16,Main-207-,,0,0,0,,It is a complete waste\Nto have such a legendary sword
+Dialogue: 50,0:18:47.16,0:18:50.36,Main-207-,,0,0,0,,attached to someone who has\Nno idea of its true value.
+Dialogue: 50,0:18:50.40,0:18:52.07,Main-207-,,0,0,0,,You can pick from\Nour lovely selection
+Dialogue: 50,0:18:52.15,0:18:54.49,Main-207-,,0,0,0,,of barrel swords\Nfor 50,000 a piece.
+Dialogue: 50,0:18:54.53,0:18:56.53,Main-207-,,0,0,0,,Pick any two you like.
+Dialogue: 50,0:18:56.56,0:18:58.69,Main-207-,,0,0,0,,Ugh! What is that guy's problem?
+Dialogue: 50,0:18:58.72,0:19:00.43,Main-207-,,0,0,0,,You must lose\Na lot of swords if you think
+Dialogue: 50,0:19:00.49,0:19:02.56,Main-207-,,0,0,0,,you have to carry three of them around.
+Dialogue: 50,0:19:02.60,0:19:05.36,Main-207-,,0,0,0,,Unless of course you're like\Nthat famous pirate hunter.
+Dialogue: 50,0:19:05.40,0:19:07.07,Main-207-,,0,0,0,,Pirate hunter, yeah.
+Dialogue: 50,0:19:07.10,0:19:09.66,Main-207-,,0,0,0,,He's quite the legend.\NHis name is Roronoa.
+Dialogue: 50,0:19:09.66,0:19:11.17,Main-207-,,0,0,0,,Oh yeah, him.
+Dialogue: 50,0:19:11.17,0:19:13.04,Main-207-,,0,0,0,,Yeah. He's known\Nthroughout the East Blue
+Dialogue: 50,0:19:13.06,0:19:16.36,Main-207-,,0,0,0,,for his amazing sword skills.\NBut he's not a good person.
+Dialogue: 50,0:19:16.40,0:19:18.14,Main-207-,,0,0,0,,A swordsman who is just a bounty hunter
+Dialogue: 50,0:19:18.17,0:19:20.24,Main-207-,,0,0,0,,is no honorable swordsman at all.
+Dialogue: 50,0:19:20.31,0:19:21.54,Main-207-,,0,0,0,,Everything's backwards.
+Dialogue: 50,0:19:21.58,0:19:24.01,Main-207-,,0,0,0,,It's really too bad for real swordsmen.
+Dialogue: 50,0:19:24.05,0:19:26.25,Main-207-,,0,0,0,,Pirates and bounty hunters\Nas sword masters,
+Dialogue: 50,0:19:26.32,0:19:28.38,Main-207-,,0,0,0,,it just doesn't make any sense.
+Dialogue: 50,0:19:28.42,0:19:31.72,Main-207-,,0,0,0,,They have most of the world's\Nlegendary swords, too.
+Dialogue: 50,0:19:31.83,0:19:33.83,Main-207-,,0,0,0,,It's a real tragedy.
+Dialogue: 50,0:19:35.77,0:19:36.67,Main-207-,,0,0,0,,Oh, I don't know.
+Dialogue: 50,0:19:36.74,0:19:38.47,Main-207-,,0,0,0,,That's the kind of thing\Nyou have to look at
+Dialogue: 50,0:19:38.50,0:19:40.67,Main-207-,,0,0,0,,on a case by case basis I guess.
+Dialogue: 50,0:19:40.74,0:19:42.48,Main-207-,,0,0,0,,You never know what people are capable of.
+Dialogue: 50,0:19:42.51,0:19:43.68,Main-207-,,0,0,0,,This is my Shigure.
+Dialogue: 50,0:19:43.74,0:19:46.28,Main-207-,,0,0,0,,I am going to work as hard\Nas I can to perfect my skills
+Dialogue: 50,0:19:46.28,0:19:48.78,Main-207-,,0,0,0,,and then one day I'll take back\Nall the legendary swords,
+Dialogue: 50,0:19:48.82,0:19:50.35,Main-207-,,0,0,0,,because the filthy hands\Nthat hold them now
+Dialogue: 50,0:19:50.42,0:19:52.25,Main-207-,,0,0,0,,have no right to wield them.
+Dialogue: 50,0:19:52.28,0:19:55.15,Main-207-,,0,0,0,,Yes. The 21...\NTop O‐Wazamonos...
+Dialogue: 50,0:19:55.19,0:19:58.92,Main-207-,,0,0,0,,The 21 O‐Wazamonos, as well\Nas the Ryo‐Wazamonos...
+Dialogue: 50,0:19:58.96,0:20:00.86,Main-207-,,0,0,0,,I'll find them all.
+Dialogue: 50,0:20:00.93,0:20:03.30,Main-207-,,0,0,0,,And this one? My sword.
+Dialogue: 50,0:20:03.33,0:20:05.72,Main-207-,,0,0,0,,The Wado Ichimonji.
+Dialogue: 50,0:20:05.72,0:20:07.59,Main-207-,,0,0,0,,I'm not trying to get\Nthe legendary swords
+Dialogue: 0,0:20:09.66,0:20:11.45,Main-207-,,0,0,0,,back for my sake.
+Dialogue: 50,0:20:11.45,0:20:14.29,Main-207-,,0,0,0,,I just don't want criminals to have them.
+Dialogue: 50,0:20:18.82,0:20:21.13,Main-207-,,0,0,0,,This sword is...
+Dialogue: 50,0:20:21.77,0:20:23.84,Main-207-,,0,0,0,,I think that's... Let's see...
+Dialogue: 50,0:20:25.64,0:20:28.28,Main-207-,,0,0,0,,Just as I thought! Kitetsu!
+Dialogue: 50,0:20:28.31,0:20:29.81,Main-207-,,0,0,0,,Kitetsu the third!
+Dialogue: 50,0:20:29.83,0:20:31.86,Main-207-,,0,0,0,,Its predecessor,\NKitetsu the second,
+Dialogue: 50,0:20:31.88,0:20:34.88,Main-207-,,0,0,0,,is an O‐Wazamono sword and\NKitetsu the first before that
+Dialogue: 50,0:20:34.95,0:20:37.60,Main-207-,,0,0,0,,is listed as\Na Top O‐Wazamono sword!
+Dialogue: 50,0:20:37.60,0:20:39.64,Main-207-,,0,0,0,,Hey, are you really\Nonly selling this one
+Dialogue: 50,0:20:39.71,0:20:41.54,Main-207-,,0,0,0,,for 50,000 berries?
+Dialogue: 50,0:20:41.61,0:20:42.68,Main-207-,,0,0,0,,Yeah...
+Dialogue: 50,0:20:42.71,0:20:46.44,Main-207-,,0,0,0,,Unbelievable!\NThat's an authentic Wazamono.
+Dialogue: 50,0:20:46.44,0:20:49.45,Main-207-,,0,0,0,,Wow. You have to buy that sword.
+Dialogue: 50,0:20:49.48,0:20:51.82,Main-207-,,0,0,0,,It's worth at least\Na million berries or more.
+Dialogue: 50,0:20:51.85,0:20:54.52,Main-207-,,0,0,0,,You can't pass it up.\NIt's too valuable.
+Dialogue: 50,0:20:54.61,0:20:56.54,Main-207-,,0,0,0,,Aww, damn it. I can't sell it!
+Dialogue: 50,0:20:56.61,0:20:57.81,Main-207-,,0,0,0,,I didn't think so.
+Dialogue: 50,0:20:57.84,0:20:59.71,Main-207-,,0,0,0,,I knew there must have been some mistake.
+Dialogue: 50,0:20:59.78,0:21:01.35,Main-207-,,0,0,0,,This is a legendary\Nsword after...
+Dialogue: 50,0:21:01.38,0:21:03.22,Main-207-,,0,0,0,,It's not what you think.
+Dialogue: 50,0:21:12.23,0:21:15.20,Main-207-,,0,0,0,,This sword's cursed.
+Dialogue: 50,0:21:15.20,0:21:17.87,Main-207-,,0,0,0,,How do you know?
+Dialogue: 50,0:21:17.94,0:21:20.17,Main-207-,,0,0,0,,Just... do.
+Dialogue: 50,0:21:20.20,0:21:23.31,Main-207-,,0,0,0,,The Kitetsu swords\Nare superior in all respects,
+Dialogue: 50,0:21:23.34,0:21:25.14,Main-207-,,0,0,0,,but they've been cursed\Nsince their beginnings.
+Dialogue: 50,0:21:25.21,0:21:26.91,Main-207-,,0,0,0,,You have to believe me.
+Dialogue: 50,0:21:28.28,0:21:30.78,Main-207-,,0,0,0,,There are stories from\Nall over of master swordsmen
+Dialogue: 50,0:21:30.81,0:21:33.82,Main-207-,,0,0,0,,who have met their death after\Ntaking up a Kitetsu sword.
+Dialogue: 50,0:21:33.82,0:21:37.47,Main-207-,,0,0,0,,Nobody is stupid enough\Nto even touch them these days.
+Dialogue: 50,0:21:37.47,0:21:39.37,Main-207-,,0,0,0,,And you'll fall\Nto its curse as well
+Dialogue: 50,0:21:39.44,0:21:43.14,Main-207-,,0,0,0,,if you decide to take it.\NI'm scared to let you buy it.
+Dialogue: 50,0:21:43.19,0:21:47.16,Main-207-,,0,0,0,,I'm afraid it'll curse me too.\NJust leave it alone.
+Dialogue: 50,0:21:47.20,0:21:50.37,Main-207-,,0,0,0,,How horrible!\NI'm sorry I even brought it up.
+Dialogue: 50,0:21:50.40,0:21:53.17,Main-207-,,0,0,0,,It would be death to take that sword.
+Dialogue: 50,0:21:54.68,0:21:57.82,Main-207-,,0,0,0,,Sounds great.\NThink I'll take it.
+Dialogue: 50,0:21:57.85,0:21:59.69,Main-207-,,0,0,0,,I can't sell it, you fool!
+Dialogue: 50,0:21:59.72,0:22:01.72,Main-207-,,0,0,0,,'Cause if something happens\Nto you with that sword,
+Dialogue: 50,0:22:01.85,0:22:03.92,Main-207-,,0,0,0,,the curse could come back to me.
+Dialogue: 50,0:22:03.95,0:22:05.45,Main-207-,,0,0,0,,Now don't be an idiot!
+Dialogue: 50,0:22:05.47,0:22:06.94,Main-207-,,0,0,0,,Let him buy that sword,\Nya old fool.
+Dialogue: 50,0:22:06.97,0:22:08.44,Main-207-,,0,0,0,,Don't hit me.
+Dialogue: 50,0:22:08.44,0:22:10.84,Main-207-,,0,0,0,,Well, we'll see.
+Dialogue: 50,0:22:10.91,0:22:13.78,Main-207-,,0,0,0,,How about we find out\Nwhich one is stronger.
+Dialogue: 50,0:22:13.78,0:22:16.92,Main-207-,,0,0,0,,This sword's curse,\Nor my good luck.
+Dialogue: 50,0:22:19.85,0:22:21.42,Main-207-,,0,0,0,,No!
+Dialogue: 50,0:22:22.52,0:22:24.59,Main-207-,,0,0,0,,Stop it! You're going\Nto chop your arm off,
+Dialogue: 50,0:22:24.62,0:22:27.93,Main-207-,,0,0,0,,you fool! Don't!
+Dialogue: 50,0:22:45.70,0:22:48.24,Main-207-,,0,0,0,,I'll take it.
+Dialogue: 50,0:22:52.82,0:22:54.49,Main-207-,,0,0,0,,Hey. Pick out another.
+Dialogue: 50,0:22:54.51,0:22:56.98,Main-207-,,0,0,0,,Uhhh... 'Kay.
+Dialogue: 50,0:22:57.01,0:22:59.28,Main-207-,,0,0,0,,You! Wait here.
+Dialogue: 0,0:23:03.95,0:23:05.52,Main-207-,,0,0,0,,Aah!
+Dialogue: 50,0:23:06.85,0:23:09.96,Main-207-,,0,0,0,,It is covered in\Na black lacquer finish...
+Dialogue: 0,0:23:09.96,0:23:12.80,Main-207-,,0,0,0,,... with an uneven\Ntemper pattern.
+Dialogue: 0,0:23:14.40,0:23:16.54,Main-207-,,0,0,0,,My shop is small,
+Dialogue: 50,0:23:16.54,0:23:18.71,Main-207-,,0,0,0,,but this is the\Nfinest sword I have.
+Dialogue: 50,0:23:18.74,0:23:21.67,Main-207-,,0,0,0,,It is named the\NRyo‐Wazamono "Yubashiri"!
+Dialogue: 50,0:23:21.70,0:23:24.93,Main-207-,,0,0,0,,I told you, I'm flat broke.\NIt's too much.
+Dialogue: 50,0:23:25.00,0:23:26.03,Main-207-,,0,0,0,,No matter.
+Dialogue: 50,0:23:26.05,0:23:28.59,Main-207-,,0,0,0,,I'll give it to you free\Nof charge if you'll take it.
+Dialogue: 50,0:23:28.64,0:23:30.48,Main-207-,,0,0,0,,You're welcome to\Nthe Kitetsu as well.
+Dialogue: 50,0:23:30.51,0:23:31.71,Main-207-,,0,0,0,,You deserve it.
+Dialogue: 50,0:23:31.75,0:23:34.22,Main-207-,,0,0,0,,Haven't run across\Na real swordsman in awhile.
+Dialogue: 50,0:23:34.23,0:23:36.37,Main-207-,,0,0,0,,I'm sorry I tried to cheat you before.
+Dialogue: 50,0:23:36.38,0:23:38.85,Main-207-,,0,0,0,,You must have some damn good luck, friend.
+Dialogue: 0,0:23:38.90,0:23:44.91,Main-207-,,0,0,0,,{\fad(150,150)}{\i1}♪{\i0}
+Dialogue: 50,0:23:47.46,0:23:50.63,Thoughts-207-,,0,0,0,,I definitely feel better\Nhaving three swords again.
+Dialogue: 50,0:23:50.68,0:23:51.92,Main-207-,,0,0,0,,What the hell?
+Dialogue: 50,0:23:52.02,0:23:53.55,Main-207-,,0,0,0,,You can't buy me anything nice,
+Dialogue: 50,0:23:53.55,0:23:55.52,Main-207-,,0,0,0,,but you can give away\Nour best sword.
+Dialogue: 50,0:23:55.52,0:23:59.73,Main-207-,,0,0,0,,That sword belongs in the hands\Nof a true swordsman.
+Dialogue: 50,0:23:59.76,0:24:01.86,Main-207-,,0,0,0,,Here, why don't you take out the garbage?
+Dialogue: 50,0:24:01.86,0:24:03.40,Main-207-,,0,0,0,,Yes ma'am!
+Dialogue: 50,0:24:03.43,0:24:06.20,Main-207-,,0,0,0,,That's weird. Who was that guy?
+Dialogue: 50,0:24:14.73,0:24:15.76,Main-207-,,0,0,0,,What's that?
+Dialogue: 50,0:24:17.99,0:24:21.24,Main-207-,,0,0,0,,Let me see.
+Dialogue: 50,0:24:27.44,0:24:30.24,Main-207-,,0,0,0,,Why are you here?\NAnswer me Hawk‐Eye!
+Dialogue: 50,0:24:30.28,0:24:31.75,Main-207-,,0,0,0,,Just calm down.
+Dialogue: 50,0:24:31.78,0:24:35.65,Main-207-,,0,0,0,,Where is your leader?\NMy business is with him.
+Dialogue: 50,0:24:37.78,0:24:42.61,Main-207-,,0,0,0,,Camping out on an island.\NWhat a carefree man.
+Dialogue: 50,0:24:46.26,0:24:48.50,Main-207-,,0,0,0,,Boss!
+Dialogue: 50,0:24:59.31,0:25:01.78,Main-207-,,0,0,0,,H... H... H... Hawk‐Eye!
+Dialogue: 50,0:25:06.54,0:25:08.20,Main-207-,,0,0,0,,Hey there, Hawk‐Eye.
+Dialogue: 50,0:25:08.24,0:25:10.30,Main-207-,,0,0,0,,To what do I owe the pleasure?
+Dialogue: 50,0:25:10.37,0:25:11.77,Main-207-,,0,0,0,,Have you come to fight me?
+Dialogue: 50,0:25:11.81,0:25:14.88,Main-207-,,0,0,0,,'Cause you know, I'm not feelin'\Nso good at the moment.
+Dialogue: 50,0:25:14.88,0:25:15.63,Main-207-,,0,0,0,,Hmph.
+Dialogue: 50,0:25:15.63,0:25:18.17,Main-207-,,0,0,0,,Now that you've lost your left arm,
+Dialogue: 50,0:25:18.20,0:25:22.21,Main-207-,,0,0,0,,I have no intention of settling the score.
+Dialogue: 50,0:25:22.29,0:25:25.20,Main-207-,,0,0,0,,I recently found an interesting pirate.
+Dialogue: 50,0:25:25.23,0:25:29.20,Main-207-,,0,0,0,,Seeing him reminded me\Nof a story you used to tell.
+Dialogue: 50,0:25:29.23,0:25:33.77,Main-207-,,0,0,0,,A story about a boy... A strange\Nboy from a small village.
+Dialogue: 0,0:25:34.37,0:25:35.54,Main-207-,,0,0,0,,Huh?
+Dialogue: 50,0:25:42.73,0:25:45.50,Main-207-,,0,0,0,,Luffy... You made it.
+Dialogue: 50,0:25:47.26,0:25:50.23,Main-207-,,0,0,0,,All right then, Hawk‐Eye.\NIn that case...
+Dialogue: 50,0:25:51.84,0:25:56.17,Main-207-,,0,0,0,,... I'm afraid I can't let\Nyou just leave. Not now.
+Dialogue: 50,0:26:01.44,0:26:03.44,Main-207-,,0,0,0,,Hawk‐Eye! Drink up!
+Dialogue: 50,0:26:03.51,0:26:05.44,Main-207-,,0,0,0,,Go on! Tilt her back!
+Dialogue: 50,0:26:05.49,0:26:07.83,Main-207-,,0,0,0,,It's a celebration!
+Dialogue: 50,0:26:07.86,0:26:09.16,Main-207-,,0,0,0,,Weren't you hung‐over?
+Dialogue: 50,0:26:09.17,0:26:11.57,Main-207-,,0,0,0,,Aw, no way! Not anymore!
+Dialogue: 50,0:26:11.64,0:26:15.14,Main-207-,,0,0,0,,Drink! Drink! Drink! Drink it!
+Dialogue: 50,0:26:15.18,0:26:18.55,Main-207-,,0,0,0,,That's it! 
+Dialogue: 50,0:26:18.65,0:26:21.45,Main-207-,,0,0,0,,Everybody! Let's get drunk!
+Dialogue: 50,0:26:21.46,0:26:22.96,Main-207-,,0,0,0,,Yeah! But wait, Boss!
+Dialogue: 50,0:26:23.02,0:26:24.63,Main-207-,,0,0,0,,I thought you said you felt like crap
+Dialogue: 50,0:26:24.72,0:26:26.39,Main-207-,,0,0,0,,'cause you drank too\Nmuch last night?
+Dialogue: 50,0:26:26.42,0:26:27.62,Main-207-,,0,0,0,,Don't be stupid!
+Dialogue: 50,0:26:27.66,0:26:30.46,Main-207-,,0,0,0,,I can't not drink on a\Njoyous day like today!
+Dialogue: 50,0:26:30.49,0:26:31.60,Main-207-,,0,0,0,,But the sun is still high.
+Dialogue: 0,0:26:31.69,0:26:35.99,Main-207-,,0,0,0,,Ah, ha! Don't sweat it!\NTime to party! 
+Dialogue: 50,0:26:41.33,0:26:44.03,Main-207-,,0,0,0,,Did you hear the news?\NLuffy's a wanted man now!
+Dialogue: 50,0:26:44.07,0:26:45.74,Main-207-,,0,0,0,,Good for him!
+Dialogue: 50,0:26:45.78,0:26:46.72,Main-207-,,0,0,0,,Well I'll be.
+Dialogue: 50,0:26:46.78,0:26:49.02,Main-207-,,0,0,0,,A great pirate came\Nfrom our tiny little village.
+Dialogue: 50,0:26:49.08,0:26:50.72,Main-207-,,0,0,0,,Yeah. Who would have thought.
+Dialogue: 50,0:26:50.72,0:26:51.99,Main-207-,,0,0,0,,Shut up!
+Dialogue: 50,0:26:52.02,0:26:53.29,Main-207-,,0,0,0,,You boneheads!
+Dialogue: 50,0:26:53.32,0:26:54.52,Main-207-,,0,0,0,,Mr. Mayor!
+Dialogue: 50,0:26:54.52,0:26:56.82,Main-207-,,0,0,0,,What's so great about\Nsome no‐good criminal
+Dialogue: 50,0:26:56.86,0:26:58.43,Main-207-,,0,0,0,,coming from our little village?!
+Dialogue: 50,0:26:58.49,0:26:59.79,Main-207-,,0,0,0,,To Luffy!
+Dialogue: 50,0:27:02.31,0:27:03.81,Main-207-,,0,0,0,,Bunch of jerks.
+Dialogue: 50,0:27:03.85,0:27:05.62,Main-207-,,0,0,0,,All of 'em.
+Dialogue: 50,0:27:06.35,0:27:10.55,Main-207-,,0,0,0,,Just look at him,\NMayor. He looks so happy.
+Dialogue: 50,0:27:10.62,0:27:13.66,Main-207-,,0,0,0,,A pirate's a pirate!
+Dialogue: 50,0:27:13.70,0:27:15.50,Main-207-,,0,0,0,,I will make it as a pirate!
+Dialogue: 50,0:27:15.54,0:27:17.81,Flashbacks-207-,,0,0,0,,And then, I'll be King\Nof the Pirates!
+Dialogue: 50,0:27:17.84,0:27:21.81,Main-207-,,0,0,0,,You see. Luffy's\Nachieved his dream.
+Dialogue: 50,0:27:21.84,0:27:23.08,Main-207-,,0,0,0,,Hasn't he?
+Dialogue: 50,0:27:24.81,0:27:30.18,Main-207-,,0,0,0,,His dream...? Or fate...
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 50,0:09:01.52,0:09:07.27,Note-207-,,0,0,0,,"Justice"
+Dialogue: 50,0:12:10.29,0:12:12.54,Note-207-,,0,0,0,,"Love-Love Pirates"
+Dialogue: 0,0:01:50.33,0:01:57.26,Episode-Title-207-,,0,0,0,,{\fad(850,1200)\pos(720,805.5)}The Town of Beginnings and Endings
+Dialogue: 0,0:03:54.42,0:03:58.46,Episode-Captions-207-,,0,0,0,,{\fad(450,0)\fs67.5\pos(1224.7,577.24)}Marine HQ\N{\fs56.25}Operated by the\NWorld Government
+Dialogue: 0,0:04:37.13,0:04:46.01,Episode-Captions-207-,,0,0,0,,{\fad(700,600)\fs67.5\pos(728.01,708.75)}Commander Brannew\N{\fs56.25}Marine Headquarters
+Dialogue: 0,0:15:36.87,0:15:43.50,Episode-Captions-207-,,0,0,0,,{\fad(900,0)\fs67.5\pos(720,731.25)}Ipponmatsu\N{\fs56.25}Weapons Merchant
+Dialogue: 0,0:25:46.56,0:25:49.44,Episode-Captions-207-,,0,0,0,,{\fad(400,0)\fs56.25\pos(711.99,731.25)}Captain "Red-Haired" Shanks\NRed Hair Pirates
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:01.73,0:00:03.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Video Editing
+Dialogue: 1,0:00:01.73,0:00:03.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Video Editing
+Dialogue: 0,0:00:01.73,0:00:03.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Feeso
+Dialogue: 1,0:00:01.73,0:00:03.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Feeso
+Dialogue: 0,0:00:03.73,0:00:05.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Timing
+Dialogue: 1,0:00:03.73,0:00:05.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Timing
+Dialogue: 0,0:00:03.73,0:00:05.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}NateTheBird
+Dialogue: 1,0:00:03.73,0:00:05.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}NateTheBird
+Dialogue: 0,0:00:03.73,0:00:05.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,240)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Typesetting
+Dialogue: 1,0:00:03.73,0:00:05.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,240)\fad(600,200)\4a&HFF&}Typesetting
+Dialogue: 0,0:00:03.73,0:00:05.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,283)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}
+Dialogue: 1,0:00:03.73,0:00:05.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,283)\fad(600,200)\fscx115\fscy120\4a&HFF&}
+Dialogue: 0,0:00:05.73,0:00:09.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(3800,3845,\1a&HFF&)}Quality Control
+Dialogue: 1,0:00:05.73,0:00:09.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Quality Control
+Dialogue: 0,0:00:05.73,0:00:09.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(3800,3845,\1a&HFF&)}Galaxy 9000\NPepperjack\NSewil\NTheFVGuy\NZenef
+Dialogue: 1,0:00:05.73,0:00:09.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Galaxy 9000\NPepperjack\NSewil\NTheFVGuy\NZenef
+Dialogue: 0,0:00:09.73,0:00:11.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Soundtracking
+Dialogue: 1,0:00:09.73,0:00:11.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Soundtracking
+Dialogue: 0,0:00:09.73,0:00:11.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Halee
+Dialogue: 1,0:00:09.73,0:00:11.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Halee
+Dialogue: 0,0:00:11.73,0:00:13.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Graphics
+Dialogue: 1,0:00:11.73,0:00:13.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Graphics
+Dialogue: 0,0:00:11.73,0:00:13.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Datenshi
+Dialogue: 1,0:00:11.73,0:00:13.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Datenshi
+Dialogue: 0,0:00:13.73,0:00:15.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Karaoke
+Dialogue: 1,0:00:13.73,0:00:15.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Karaoke
+Dialogue: 0,0:00:13.73,0:00:15.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}KaitouYahiko
+Dialogue: 1,0:00:13.73,0:00:15.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}KaitouYahiko
+Dialogue: 0,0:00:15.73,0:00:17.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Dubtitles
+Dialogue: 1,0:00:15.73,0:00:17.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Dubtitles
+Dialogue: 0,0:00:15.73,0:00:17.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}NateTheBird
+Dialogue: 1,0:00:15.73,0:00:17.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}NateTheBird
+Dialogue: 0,0:00:17.73,0:00:19.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Translation
+Dialogue: 1,0:00:17.73,0:00:19.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Translation
+Dialogue: 0,0:00:17.73,0:00:19.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Funimation\NGaijin
+Dialogue: 1,0:00:17.73,0:00:19.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Funimation\NGaijin
+Dialogue: 0,0:00:19.73,0:00:22.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(2800,2845,\1a&HFF&)}Raws
+Dialogue: 1,0:00:19.73,0:00:22.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Raws
+Dialogue: 0,0:00:19.73,0:00:22.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(2800,2845,\1a&HFF&)}df68
+Dialogue: 1,0:00:19.73,0:00:22.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}df68
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;2
+Data: 3,_aegi_folddata,e1;1;2
+Data: 4,_aegi_folddata,e0;1;3
+Data: 5,_aegi_folddata,e1;1;3
+Data: 6,_aegi_folddata,e0;1;4
+Data: 7,_aegi_folddata,e1;1;4
