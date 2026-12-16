@@ -35,6 +35,7 @@ Style: Episode-Title-207-,M+ 1c,95,&H00FEFEFE,&H000019FF,&H00000000,&H00000000,-
 Style: Episode-Credits-207-,FOT-Greco Std B Strp,50,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,3,0,7,16,16,16,1
 Style: Karaoke-furigana,Duality,34,&H00292CC7,&H000019FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,4,0,1,3.4,0,2,23,23,23,1
 Style: RogerMonologue-furigana,Impress BT Pace,41,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,1.9,1.9,2,180,180,27,1
+Style: RogerMonologue,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -42,10 +43,20 @@ Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHA
 Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
 Comment: 0,0:01:49.92,0:01:49.94,Default,chptr,0,0,0,,{Episode}
 Comment: 0,0:26:34.53,0:26:34.55,Default,chptr,0,0,0,,{Ending}
-Comment: 0,0:00:13.32,0:00:13.34,Default,OP,0,0,0,,
+Comment: 0,0:00:41.10,0:00:41.12,Default,OP,0,0,0,,
 Comment: 0,0:26:34.51,0:26:34.53,Default,ED,0,0,0,,
 Dialogue: 50,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)}Your media player does not support the subtitle format used in this episode.\NSubtitles will likely not function properly.\NPlease use one of the recommended video players, preferably mpv:\Nhttps://mpv.io
 Dialogue: 50,0:01:49.92,0:01:59.91,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)}Your media player does not support the subtitle format used in this episode.\NSubtitles will likely not function properly.\NPlease use one of the recommended video players, preferably mpv:\Nhttps://mpv.io
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}============================= OPENING NARRATION ==============================
+Dialogue: 0,0:00:13.32,0:00:14.76,RogerMonologue,Gold Roger,0,0,0,,[GOLD ROGER]\NDestiny... {\alpha&HFF&}Fate... Dreams...
+Dialogue: 0,0:00:14.76,0:00:15.88,RogerMonologue,Gold Roger,0,0,0,,[GOLD ROGER]\NDestiny... Fate... {\alpha&HFF&}Dreams...
+Dialogue: 0,0:00:15.88,0:00:17.25,RogerMonologue,Gold Roger,0,0,0,,[GOLD ROGER]\NDestiny... Fate... Dreams...
+Dialogue: 0,0:00:17.25,0:00:21.87,RogerMonologue,Gold Roger,0,0,0,,These unstoppable ideals are\Nheld deep in the heart of man.
+Dialogue: 0,0:00:21.87,0:00:25.38,RogerMonologue,Gold Roger,0,0,0,,As long as there are people\Nwho seek freedom in this life,
+Dialogue: 0,0:00:25.38,0:00:28.05,RogerMonologue,Gold Roger,0,0,0,,{\fad(0,400)}these things shall not\Nvanish from the earth!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}================================== OPENING ===================================
 Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}========================CHAPTERS AND OPENINGS=====================
 Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}===============================DIALOGUE============================
 Dialogue: 105,0:02:09.36,0:02:10.44,Main-207-,Vivi,0,0,0,,[VIVI] What's the matter?
@@ -616,6 +627,10 @@ Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=13}==========================
 
 [Aegisub Extradata]
 Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e0;1;2
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 6,_aegi_folddata,e1;1;2
 Data: 7,_aegi_folddata,e1;1;1
 Data: 8,_aegi_folddata,e0;1;9
 Data: 9,_aegi_folddata,e1;1;9
