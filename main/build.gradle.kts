@@ -95,7 +95,7 @@ subs {
 
     val ensubs = getPrefix() + "ensubs"
     val endubsubs = getPrefix() + "endubsubs"
-    // val en_cc_subs = getPrefix() + "en_cc_subs"
+    val en_cc_subs = getPrefix() + "en_cc_subs"
     val frsubs = getPrefix() + "frsubs"
     val essubs = getPrefix() + "essubs"
     val esdubsubs = getPrefix() + "esdubsubs"
@@ -120,7 +120,7 @@ subs {
     val mergefile = getPrefix() + "mergefile"
     val mergefile_ar = getPrefix() + "mergefile_ar"
     val mergefile_endub = getPrefix() + "mergefile_endub"
-    // val mergefile_en_cc = getPrefix() + "mergefile_en_cc"
+    val mergefile_en_cc = getPrefix() + "mergefile_en_cc"
     val mergefile_de = getPrefix() + "mergefile_de"
     val mergefile_de_dub = getPrefix() + "mergefile_de_dub"
     val mergefile_pt = getPrefix() + "mergefile_pt"
@@ -198,7 +198,14 @@ subs {
         from(get(chapter))
     }
 
-    // val increaseLayer_en_cc by task<ASS> {createIncreaseLayerTask(en_cc_subs)} // CC Subs
+    // Register standalone CC merges only for cuts with a configured CC source.
+    tasks(episodes.get().filter { propertyExists(en_cc_subs, it) }) {
+        val increaseLayer_en_cc by task<ASS> { createIncreaseLayerTask(en_cc_subs) }
+        val merge_en_cc by task<Merge> {
+            createMergeKaraokeTask(increaseLayer_en_cc.item(), "OP_en_cc", "ED_en_cc", mergefile_en_cc)
+        }
+    }
+
     val increaseLayer_endub by task<ASS> {createIncreaseLayerTask(endubsubs)} // English Dubtitles
     val increaseLayer_de by task<ASS> {createIncreaseLayerTask(desubs)} // German Subs
     val increaseLayer_pt by task<ASS> {createIncreaseLayerTask(ptsubs)} // Portuguese Subs
@@ -215,7 +222,6 @@ subs {
     val increaseLayer_zh_hant by task<ASS> {createIncreaseLayerTask(zhhantsubs)} // Chinese (Traditional) Subs
 
     // Merge subs with karaoke
-    // val merge_en_cc by task<Merge> {createMergeKaraokeTask(increaseLayer_en_cc.item(), "OP_en_cc", "ED_en_cc", mergefile_en_cc)} // CC Subs
     val merge_endub by task<Merge> {createMergeKaraokeTask(increaseLayer_endub.item(), "OP_endub", "ED_endub", mergefile_endub)} // English Dubtitles
     val merge_de by task<Merge> {createMergeKaraokeTask(increaseLayer_de.item(), "OP_de", "ED_de", mergefile_de)} // German Subs
     val merge_de_no_op by task<Merge> {createMergeKaraokeTask(increaseLayer_de.item(), "noOp", "ED_de", mergefile_de_dub)} // German Subs without OP
