@@ -1,12 +1,12 @@
-[Script Info]
+﻿[Script Info]
 ScriptType: v4.00+
-WrapStyle: 0
-ScaledBorderAndShadow: yes
-LayoutResX: 1920
-LayoutResY: 1080
-YCbCr Matrix: TV.709
 PlayResX: 1920
 PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+LayoutResX: 1920
+LayoutResY: 1080
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -31,472 +31,449 @@ Style: Narrator-207-,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000
 Style: Title-207-,Agency FB,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,120,100,1.1,0,1,2.2,0,2,23,23,383,1
 Style: Captions-207-,Chinacat,99,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,-1,0,0,0,100,100,5,0,1,3.4,0,2,16,16,27,1
 Style: Credits-207-,FOT-Greco Std B Strp,43,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,5,0,7,16,16,16,1
+Style: Episode Title-207+,M+ 1c Pace,95,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,120,100,0.8,0,1,2.5,0,2,15,15,383,1
 Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
 Style: Note-207+,Impress BT Pace,57,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,-1,0,0,100,100,0,0,1,3.75,3.75,8,300,300,27,1
-Style: Karaoke,Hawaiian Aloha BTN Pace,80,&H00201E85,&H000000FF,&H00E6E6E6,&H00000000,0,0,0,0,100,100,0,0,1,3.5,0,8,15,15,30,1
-Style: Lyrics,Hawaiian Aloha BTN Pace,75,&H00201E85,&H000000FF,&H00E6E6E6,&H00000000,0,0,0,0,100,100,0,0,1,2.8,0,2,15,15,30,1
 Style: Episode-Title-207+,M+ 1c Pace,95,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,360,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:30.03,0:01:30.05,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:16.37,0:00:16.37,Default,OP,0,0,0,,
 Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)}Your media player does not support the subtitle format used in this episode.\NSubtitles will likely not function properly.\NPlease use one of the recommended video players, preferably mpv:\Nhttps://mpv.io
 Dialogue: 0,0:01:30.03,0:01:40.02,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)}Your media player does not support the subtitle format used in this episode.\NSubtitles will likely not function properly.\NPlease use one of the recommended video players, preferably mpv:\Nhttps://mpv.io
-Comment: 0,0:00:00.00,0:00:00.02,Main-207+,chptr,0,0,0,,{Opening}
-Comment: 0,0:01:30.03,0:01:30.07,Main-207+,chptr,0,0,0,,{Episode}
-Comment: 0,0:00:16.37,0:00:16.41,Main-207+,OP,0,0,0,,
 Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
 Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
-Dialogue: 50,0:01:30.70,0:01:32.29,Main-207+,,0,0,0,,I really should\Nget to those samurai
-Dialogue: 50,0:01:32.29,0:01:35.54,Main-207+,,0,0,0,,before someone else\Nsteals all the glory.
-Dialogue: 50,0:01:36.33,0:01:37.92,Main-207+,,0,0,0,,It's time to get serious.
-Dialogue: 50,0:01:37.92,0:01:41.26,Main-207+,,0,0,0,,A little hands-on time\Nand he'll melt in an instant.
-Dialogue: 50,0:01:42.96,0:01:45.09,Main-207+,,0,0,0,,Ready to broadcast his message
-Dialogue: 50,0:01:45.09,0:01:47.47,Main-207+,,0,0,0,,all over the island,\NCaiman Lady?
-Dialogue: 50,0:01:47.47,0:01:48.62,Main-207+,,0,0,0,,Yes, ma'am.
-Dialogue: 50,0:01:48.62,0:01:49.99,Main-207+,,0,0,0,,All right, Black Leg.
-Dialogue: 50,0:01:49.99,0:01:53.95,Main-207+,,0,0,0,,I'm very busy, so time\Nfor you to call Nico Robin.
-Dialogue: 50,0:01:54.73,0:01:55.98,Main-207+,,0,0,0,,Aw. You don't want\Nto keep my girls
-Dialogue: 50,0:01:56.35,0:01:58.75,Main-207+,,0,0,0,,waiting all night,\Ndo you? 
-Dialogue: 50,0:01:58.75,0:02:01.38,Main-207+,,0,0,0,,We've set up a very\Nelaborate trap, you see.
-Dialogue: 50,0:02:01.38,0:02:03.63,Main-207+,,0,0,0,,My webs,\N"Hard Gum," I call them,
-Dialogue: 50,0:02:03.63,0:02:06.43,Main-207+,,0,0,0,,are lining the\Nentrance in layers.
-Dialogue: 50,0:02:07.05,0:02:08.55,Main-207+,,0,0,0,,They're lining the floor, too,
-Dialogue: 50,0:02:08.55,0:02:11.77,Main-207+,,0,0,0,,so one step inside\Nand you're stuck.
-Dialogue: 50,0:02:11.77,0:02:14.60,Main-207+,,0,0,0,,My subordinates are waiting\Nwith tranquilizer guns
-Dialogue: 50,0:02:14.60,0:02:17.35,Main-207+,,0,0,0,,to fire on my prey.
-Dialogue: 50,0:02:18.56,0:02:20.94,Main-207+,,0,0,0,,The rest is up to you.
-Dialogue: 50,0:02:27.36,0:02:30.70,Main-207+,,0,0,0,,So, call Nico Robin\Nor I'll make you pay!
-Dialogue: 50,0:02:34.86,0:02:38.78,Main-207+,,0,0,0,,Come on. I'm in a hurry here.
-Dialogue: 50,0:02:39.07,0:02:41.99,Main-207+,,0,0,0,,I need to go finish off\Nthose samurai!
-Dialogue: 50,0:02:43.95,0:02:45.70,Thoughts-207+,,0,0,0,,Robin.
-Dialogue: 50,0:02:48.12,0:02:50.67,Flashbacks-207+,,0,0,0,,What I want is to join you.
-Dialogue: 50,0:03:27.12,0:03:28.25,Main-207+,,0,0,0,,No!
-Dialogue: 50,0:03:36.23,0:03:36.51,Main-207+,,0,0,0,,You want me to talk?
-Dialogue: 50,0:03:36.51,0:03:38.38,Main-207+,,0,0,0,,You want me to talk?
-Dialogue: 50,0:03:38.74,0:03:38.93,Main-207+,,0,0,0,,All right then,\NI've got a few words!
-Dialogue: 50,0:03:38.93,0:03:42.06,Main-207+,,0,0,0,,All right then,\NI've got a few words!
-Dialogue: 50,0:03:44.16,0:03:44.31,Main-207+,,0,0,0,,He's going to say something\Nlike "screw you," isn't he?
-Dialogue: 50,0:03:44.31,0:03:47.45,Main-207+,,0,0,0,,He's going to say something\Nlike "screw you," isn't he?
-Dialogue: 50,0:03:47.45,0:03:47.69,Main-207+,,0,0,0,,Black Leg!
-Dialogue: 50,0:03:47.69,0:03:48.66,Main-207+,,0,0,0,,Black Leg! Don't do it!
-Dialogue: 50,0:03:48.66,0:03:50.23,Main-207+,,0,0,0,,Don't do it! She'll really\Nmake you suffer!
-Dialogue: 50,0:03:50.23,0:03:52.29,Main-207+,,0,0,0,,She'll really make you suffer!
-Dialogue: 50,0:03:52.29,0:03:52.36,Main-207+,,0,0,0,,Robin.
-Dialogue: 50,0:03:52.36,0:03:55.11,Thoughts-207+,,0,0,0,,Robin. I'm sorry.
-Dialogue: 50,0:03:55.57,0:03:57.76,Thoughts-207+,,0,0,0,,It looks like this is it for me.
-Dialogue: 50,0:03:57.76,0:03:58.38,Main-207+,,0,0,0,,I wish I could have seen\Nyou smile one last time.
-Dialogue: 50,0:03:58.38,0:04:01.47,Thoughts-207+,,0,0,0,,I wish I could've seen\Nyou smile one last time.
-Dialogue: 50,0:04:07.02,0:04:08.00,Main-207+,,0,0,0,,Help me, Robin!
-Dialogue: 50,0:04:08.00,0:04:08.02,Main-207+,,0,0,0,,Help me, Robin! Help me! Please!
-Dialogue: 50,0:04:08.02,0:04:08.03,Main-207+,,0,0,0,,Help me, Robin! Help me! Please!
-Dialogue: 50,0:04:08.03,0:04:08.33,Main-207+,,0,0,0,,Help me, Robin! Help me! Please!
-Dialogue: 50,0:04:08.33,0:04:08.64,Main-207+,,0,0,0,,Help me, Robin!
-Dialogue: 50,0:04:08.64,0:04:08.73,Main-207+,,0,0,0,,Help me! Please!
-Dialogue: 50,0:04:08.73,0:04:13.20,Main-207+,,0,0,0,,Help me! Please!
-Dialogue: 50,0:04:15.28,0:04:17.12,Main-207+,,0,0,0,,What?!
-Dialogue: 50,0:04:17.12,0:04:21.45,Main-207+,,0,0,0,,He called her\Nfor help after all?!
-Dialogue: 50,0:04:24.00,0:04:27.71,Main-207+,,0,0,0,,I'm on the third floor!\NIn the Banquet Hall!
-Dialogue: 50,0:04:28.08,0:04:31.51,Main-207+,,0,0,0,,I've been taken hostage!\NI'm sorry!
-Dialogue: 50,0:04:31.51,0:04:33.05,Main-207+,,0,0,0,,Sanji.
-Dialogue: 50,0:04:33.38,0:04:36.64,Main-207+,,0,0,0,,They said if you don't\Ncome here soon, they'll kill me!
-Dialogue: 50,0:04:36.64,0:04:38.85,Main-207+,,0,0,0,,My life is in your hands!
-Dialogue: 50,0:04:38.85,0:04:41.31,Main-207+,,0,0,0,,Please come rescue me!
-Dialogue: 50,0:04:42.41,0:04:44.56,Main-207+,,0,0,0,,Pathetic! Put the bastard\Nout of his misery!
-Dialogue: 50,0:04:44.56,0:04:47.27,Main-207+,,0,0,0,,One of the Straw Hats\Nis in trouble! Oh no!
-Dialogue: 50,0:04:47.27,0:04:48.61,Main-207+,,0,0,0,,A broadcast?
-Dialogue: 50,0:04:48.61,0:04:51.19,Main-207+,,0,0,0,,They must want all of\NOnigashima to hear it.
-Dialogue: 50,0:04:55.78,0:04:59.16,Main-207+,,0,0,0,,Nico Robin is one of the most\Nimportant figures in the world.
-Dialogue: 50,0:04:59.16,0:05:04.96,Main-207+,,0,0,0,,Of course. It figures that\Nthey're after her knowledge.
-Dialogue: 50,0:05:04.96,0:05:06.21,Main-207+,,0,0,0,,Sounds like they're trying to
-Dialogue: 50,0:05:06.21,0:05:08.71,Main-207+,,0,0,0,,lead Robin into a trap.
-Dialogue: 50,0:05:09.38,0:05:12.71,Main-207+,,0,0,0,,It's one thing for a man to cry,\Nbut that's downright whiney.
-Dialogue: 50,0:05:20.19,0:05:22.85,Main-207+,,0,0,0,,Those Straw Hats\Nare one of kind!
-Dialogue: 50,0:05:22.85,0:05:25.64,Main-207+,,0,0,0,,I bet a woman got him\Nand he won't fight back.
-Dialogue: 50,0:05:25.64,0:05:27.06,Main-207+,,0,0,0,,Go figure.
-Dialogue: 50,0:05:27.06,0:05:30.65,Main-207+,,0,0,0,,Hey, Nami! Sanji's voice,\Nit's coming from that cat!
-Dialogue: 50,0:05:30.65,0:05:31.94,Main-207+,,0,0,0,,{\an8\i1}Be careful!
-Dialogue: 50,0:05:31.94,0:05:34.03,Main-207+,,0,0,0,,I saw one earlier.
-Dialogue: 50,0:05:34.28,0:05:35.99,Main-207+,,0,0,0,,They all have that\Nweird eye on their face.
-Dialogue: 50,0:05:35.99,0:05:39.57,Main-207+,,0,0,0,,I'm begging you! Robin!
-Dialogue: 50,0:05:49.02,0:05:50.68,Main-207+,,0,0,0,,I can't believe it.
-Dialogue: 50,0:05:54.23,0:05:56.40,Main-207+,,0,0,0,,All right, I called for Robin.
-Dialogue: 50,0:05:56.40,0:05:59.19,Main-207+,,0,0,0,,Keep your word. Untie me.
-Dialogue: 50,0:05:59.27,0:06:00.36,Main-207+,,0,0,0,,What the...?
-Dialogue: 50,0:06:03.32,0:06:04.40,Main-207+,,0,0,0,,Someone's here!
-Dialogue: 50,0:06:04.40,0:06:05.99,Main-207+,,0,0,0,,And it sounds like\Nwe're under attack!
-Dialogue: 50,0:06:05.99,0:06:08.08,Main-207+,,0,0,0,,Well! That was fast!
-Dialogue: 50,0:06:08.08,0:06:10.91,Main-207+,,0,0,0,,You're so naive.\NYou think I'd let you go?
-Dialogue: 50,0:06:12.29,0:06:15.00,Main-207+,,0,0,0,,If I recall, you said\Nyou loved me, right?
-Dialogue: 50,0:06:15.00,0:06:17.92,Main-207+,,0,0,0,,That means this matter\Nisn't business anymore.
-Dialogue: 50,0:06:17.92,0:06:19.83,Main-207+,,0,0,0,,It's personal.
-Dialogue: 50,0:06:19.83,0:06:21.42,Main-207+,,0,0,0,,You can be my precious pet.
-Dialogue: 50,0:06:21.42,0:06:23.79,Main-207+,,0,0,0,,You'll fit in with the rest\Nof them perfectly.
-Dialogue: 50,0:06:30.17,0:06:33.59,Main-207+,,0,0,0,,I'll make your\Nbody unable to live without me.
-Dialogue: 50,0:06:33.59,0:06:37.56,Main-207+,,0,0,0,,We love you and\Nyou alone, Lady Black Maria.
-Dialogue: 50,0:06:38.35,0:06:38.43,Main-207+,,0,0,0,,Impossible.
-Dialogue: 50,0:06:38.43,0:06:39.64,Main-207+,,0,0,0,,Impossible. 'Cause I\Nwanna love all the ladies!
-Dialogue: 50,0:06:39.64,0:06:42.06,Main-207+,,0,0,0,,'Cause I wanna love\Nall the ladies!
-Dialogue: 50,0:06:42.06,0:06:42.35,Main-207+,,0,0,0,,Being unfaithful already?
-Dialogue: 50,0:06:42.35,0:06:44.10,Main-207+,,0,0,0,,Being unfaithful already?
-Dialogue: 50,0:06:44.10,0:06:44.48,Main-207+,,0,0,0,,Then you'll have to punished!
-Dialogue: 50,0:06:44.48,0:06:45.98,Main-207+,,0,0,0,,Then you'll have to be punished!
-Dialogue: 50,0:06:45.98,0:06:46.31,Main-207+,,0,0,0,,Hold on!
-Dialogue: 50,0:06:46.31,0:06:47.02,Main-207+,,0,0,0,,Hold on!
-Dialogue: 50,0:06:47.02,0:06:47.35,Main-207+,,0,0,0,,I don't want to\Nhurt a lady's fist.
-Dialogue: 50,0:06:47.35,0:06:49.52,Main-207+,,0,0,0,,I don't want to\Nhurt a lady's fist.
-Dialogue: 50,0:06:49.52,0:06:49.86,Main-207+,,0,0,0,,I'll drop my Armament Haki!
-Dialogue: 50,0:06:49.86,0:06:52.65,Main-207+,,0,0,0,,I'll drop my Armament Haki!
-Dialogue: 50,0:06:52.99,0:06:54.94,Main-207+,,0,0,0,,{\fad(150,150)}Mil Fleurs, go!
-Dialogue: 50,0:06:54.94,0:06:55.69,Main-207+,,0,0,0,,go!
-Dialogue: 50,0:06:57.24,0:06:59.03,Main-207+,,0,0,0,,{\fad(150,150)}Gigantesco Mano!
-Dialogue: 50,0:06:58.84,0:07:00.12,Main-207+,,0,0,0,,{\fad(0,150)}Mano!
-Dialogue: 50,0:07:00.12,0:07:01.75,Main-207+,,0,0,0,,{\fad(75,75)}And Spank!
-Dialogue: 50,0:07:07.50,0:07:08.96,Main-207+,,0,0,0,,My lady!
-Dialogue: 50,0:07:18.76,0:07:21.26,Main-207+,,0,0,0,,How did you manage\Nto get in here?
-Dialogue: 50,0:07:24.01,0:07:27.01,Main-207+,,0,0,0,,My flowers can bloom anywhere.
-Dialogue: 50,0:07:28.44,0:07:28.56,Main-207+,,0,0,0,,You dare to slap my face?
-Dialogue: 50,0:07:28.56,0:07:30.81,Main-207+,,0,0,0,,You dare to slap my face?
-Dialogue: 50,0:07:31.15,0:07:31.18,Main-207+,,0,0,0,,That wasn't much of a plan.
-Dialogue: 50,0:07:31.18,0:07:32.98,Main-207+,,0,0,0,,That wasn't much of a plan.
-Dialogue: 50,0:07:32.98,0:07:32.99,Main-207+,,0,0,0,,You thought I'd walk\Nstraight into your trap
-Dialogue: 50,0:07:32.99,0:07:34.73,Main-207+,,0,0,0,,You thought I'd walk\Nstraight into your trap
-Dialogue: 50,0:07:34.73,0:07:34.74,Main-207+,,0,0,0,,just because Sanji called me?
-Dialogue: 50,0:07:34.74,0:07:37.11,Main-207+,,0,0,0,,just because Sanji called me?
-Dialogue: 50,0:07:37.11,0:07:37.12,Main-207+,,0,0,0,,I'm so glad you're here!
-Dialogue: 50,0:07:37.12,0:07:39.99,Main-207+,,0,0,0,,I'm so glad you're here!
-Dialogue: 50,0:07:46.69,0:07:50.39,Main-207+,,0,0,0,,I was part of an evil\Norganization for quite a while.
-Dialogue: 50,0:07:50.39,0:07:54.40,Main-207+,,0,0,0,,So I can't help but show\Nmy devilish side, sometimes.
-Dialogue: 50,0:07:54.81,0:07:58.94,Main-207+,,0,0,0,,Especially if someone is foolish\Nenough to harm my friends.
-Dialogue: 50,0:08:04.96,0:08:06.55,Main-207+,,0,0,0,,I beg your pardon.
-Dialogue: 50,0:08:06.55,0:08:09.42,Main-207+,,0,0,0,,Just passing through with the\Ncold gales of the underworld.
-Dialogue: 50,0:08:10.88,0:08:12.05,Main-207+,,0,0,0,,Brook!
-Dialogue: 50,0:08:16.30,0:08:19.68,Main-207+,,0,0,0,,Bad news! Our entire ambush unit\Nhas been taken out!
-Dialogue: 50,0:08:19.68,0:08:21.27,Main-207+,,0,0,0,,The traps were destroyed, too!
-Dialogue: 50,0:08:21.27,0:08:23.44,Main-207+,,0,0,0,,He froze the threads\Nand shattered them!
-Dialogue: 50,0:08:23.44,0:08:27.86,Main-207+,,0,0,0,,I'm a bit surprised\Nit turned out quite so well.
-Dialogue: 50,0:08:27.86,0:08:30.44,Main-207+,,0,0,0,,The wicked winds of hell\Nknow no bounds.
-Dialogue: 50,0:08:30.47,0:08:35.31,Main-207+,,0,0,0,,Oh... You're scary!
-Dialogue: 50,0:08:38.16,0:08:40.20,Main-207+,,0,0,0,,Oh, you're one to talk!
-Dialogue: 50,0:08:40.83,0:08:42.25,Main-207+,,0,0,0,,Thanks, Brook.
-Dialogue: 50,0:08:42.25,0:08:44.25,Main-207+,,0,0,0,,I think you mighta\Nsaved my life.
-Dialogue: 50,0:08:44.25,0:08:46.46,Main-207+,,0,0,0,,Any time, and any place.
-Dialogue: 50,0:08:46.46,0:08:47.71,Main-207+,,0,0,0,,Hate to say it.
-Dialogue: 50,0:08:47.71,0:08:49.38,Main-207+,,0,0,0,,I'd be better off\Nhelping Kin'emon
-Dialogue: 50,0:08:49.38,0:08:52.05,Main-207+,,0,0,0,,and the others on the roof.
-Dialogue: 50,0:08:53.18,0:08:54.30,Main-207+,,0,0,0,,For some reason,
-Dialogue: 50,0:08:54.30,0:08:56.60,Main-207+,,0,0,0,,I feel like I just\Ncan't win this one.
-Dialogue: 50,0:08:56.60,0:08:57.93,Main-207+,,0,0,0,,{\q2}– You're right about that.\N– You're right about that.
-Dialogue: 50,0:08:57.93,0:08:59.52,Main-207+,,0,0,0,,Come back, Black Leg!
-Dialogue: 50,0:08:59.52,0:09:01.60,Main-207+,,0,0,0,,You were meant to be my pet!
-Dialogue: 50,0:09:01.60,0:09:03.52,Main-207+,,0,0,0,,I won't let you go!
-Dialogue: 50,0:09:03.77,0:09:04.81,Main-207+,,0,0,0,,Any last words?
-Dialogue: 50,0:09:10.28,0:09:12.03,Main-207+,,0,0,0,,Or is that it?
-Dialogue: 50,0:09:17.53,0:09:21.41,Main-207+,,0,0,0,,Ugh. Why are you protecting\Nthat idiot when he sold you out?
-Dialogue: 50,0:09:21.41,0:09:23.62,Main-207+,,0,0,0,,You really think he's\Nworth your life?
-Dialogue: 50,0:09:23.62,0:09:26.29,Main-207+,,0,0,0,,How sad. You don't have friends.
-Dialogue: 50,0:09:26.29,0:09:29.09,Main-207+,,0,0,0,,If you did, you would\Nsurely understand.
-Dialogue: 50,0:09:32.42,0:09:35.55,Main-207+,,0,0,0,,It's a fine thing,\Ntrusting someone.
-Dialogue: 50,0:09:36.93,0:09:38.14,Main-207+,,0,0,0,,Sanji!
-Dialogue: 50,0:09:40.39,0:09:41.89,Main-207+,,0,0,0,,Thanks for counting on me.
-Dialogue: 50,0:09:41.89,0:09:44.98,Main-207+,,0,0,0,,I mean it. That made me happy.
-Dialogue: 50,0:09:47.19,0:09:49.05,Main-207+,,0,0,0,,Oh, wait! Watch the ice...
-Dialogue: 50,0:09:49.05,0:09:51.01,Main-207+,,0,0,0,,Yeah.
-Dialogue: 50,0:09:51.59,0:09:54.68,Main-207+,,0,0,0,,Huh? 
-Dialogue: 50,0:09:56.74,0:09:58.45,Main-207+,,0,0,0,,Good luck, you two!
-Dialogue: 50,0:10:05.43,0:10:07.85,Main-207+,,0,0,0,,Mice don't normally do that.
-Dialogue: 50,0:10:08.18,0:10:09.90,Main-207+,,0,0,0,,It's from Father's\Nsurveillance team.
-Dialogue: 50,0:10:09.90,0:10:11.15,Main-207+,,0,0,0,,They're known as "The Marys."
-Dialogue: 50,0:10:11.15,0:10:11.23,Main-207+,,0,0,0,,Cyborg?
-Dialogue: 50,0:10:11.23,0:10:13.90,Main-207+,,0,0,0,,It's a cyborg. Thus the smoke.
-Dialogue: 50,0:10:13.90,0:10:15.66,Main-207+,,0,0,0,,They're modified animals.
-Dialogue: 50,0:10:15.66,0:10:17.87,Main-207+,,0,0,0,,They've been fitted with\Nmechanical body parts.
-Dialogue: 50,0:10:17.87,0:10:19.41,Main-207+,,0,0,0,,How strange!
-Dialogue: 50,0:10:19.91,0:10:21.58,Main-207+,,0,0,0,,These creatures\Nwander around the island
-Dialogue: 50,0:10:21.58,0:10:23.29,Main-207+,,0,0,0,,without a particular objective,
-Dialogue: 50,0:10:23.29,0:10:25.29,Main-207+,,0,0,0,,but they can share\Nwhat they see,
-Dialogue: 50,0:10:25.29,0:10:26.92,Main-207+,,0,0,0,,and the human Marys take note.
-Dialogue: 50,0:10:28.03,0:10:29.53,Main-207+,,0,0,0,,But where else could we go?
-Dialogue: 50,0:10:35.70,0:10:37.96,Main-207+,,0,0,0,,Sure this is where they're at?
-Dialogue: 50,0:10:37.96,0:10:39.62,Main-207+,,0,0,0,,Hard to say,\Nsince no one's been to
-Dialogue: 50,0:10:39.62,0:10:41.42,Main-207+,,0,0,0,,this cursed place in ages.
-Dialogue: 50,0:10:41.42,0:10:43.54,Main-207+,,0,0,0,,Doesn't look\Nlike anyone's opened the door,
-Dialogue: 50,0:10:43.54,0:10:44.92,Main-207+,,0,0,0,,or broken in even.
-Dialogue: 50,0:10:44.92,0:10:47.26,Main-207+,,0,0,0,,Hey, we got\Nnothing else to go on.
-Dialogue: 50,0:10:47.26,0:10:49.09,Main-207+,,0,0,0,,Let's bust in there\Nand find out.
-Dialogue: 50,0:10:49.09,0:10:52.35,Main-207+,,0,0,0,,Kill the kid and Young Master\NYamato can be the next Shogun!
-Dialogue: 50,0:10:52.35,0:10:54.31,Main-207+,,0,0,0,,It sounds like they\Nsent a whole team.
-Dialogue: 50,0:10:54.31,0:10:57.23,Main-207+,,0,0,0,,And if we stay here long,\Nthey're only going to send more.
-Dialogue: 50,0:10:57.23,0:10:58.56,Main-207+,,0,0,0,,Let's run, Yamato!
-Dialogue: 50,0:10:58.56,0:11:00.10,Main-207+,,0,0,0,,Can you help us find\Na path that will
-Dialogue: 50,0:11:00.10,0:11:04.07,Main-207+,,0,0,0,,keep Lord Momonosuke\Nout of their sights?
-Dialogue: 50,0:11:04.57,0:11:07.24,Main-207+,,0,0,0,,We know you're in there!\NCome on out!
-Dialogue: 50,0:11:07.24,0:11:09.90,Main-207+,,0,0,0,,Don't make us\Nbreak the door down!
-Dialogue: 50,0:11:09.90,0:11:11.95,Main-207+,,0,0,0,,One, two!
-Dialogue: 50,0:11:14.78,0:11:16.16,Main-207+,,0,0,0,,We have to move, now!
-Dialogue: 50,0:11:16.16,0:11:17.41,Main-207+,,0,0,0,,I'm sorry, Momonosuke!
-Dialogue: 50,0:11:18.50,0:11:20.33,Main-207+,,0,0,0,,I need you to hide\Nin my clothes!
-Dialogue: 50,0:11:20.33,0:11:22.75,Main-207+,,0,0,0,,Huh? What?!
-Dialogue: 50,0:11:34.80,0:11:36.26,Main-207+,,0,0,0,,Time to go, Shinobu!
-Dialogue: 50,0:11:36.26,0:11:39.18,Main-207+,,0,0,0,,I thought the idea was\Nto stay hidden from the enemy!
-Dialogue: 50,0:11:41.02,0:11:42.44,Main-207+,,0,0,0,,Not to worry!
-Dialogue: 50,0:11:42.44,0:11:44.44,Main-207+,,0,0,0,,We'll keep Momonosuke hidden\Ntill we knock them out!
-Dialogue: 50,0:11:48.61,0:11:50.74,Main-207+,,0,0,0,,That is not what I meant at all!
-Dialogue: 50,0:11:55.39,0:11:57.56,Main-207+,,0,0,0,,Uhh, no need to worry,\NMaster Jack,
-Dialogue: 50,0:11:57.56,0:12:00.06,Main-207+,,0,0,0,,we're blocking\Nthis passage for you!
-Dialogue: 50,0:12:00.40,0:12:01.77,Main-207+,,0,0,0,,You really should get some rest.
-Dialogue: 50,0:12:01.77,0:12:05.48,Main-207+,,0,0,0,,Shut up! Outta my way!
-Dialogue: 50,0:12:07.32,0:12:11.20,Main-207+,,0,0,0,,Are the Akazaya samurai still\Nin the Treasure Repository?
-Dialogue: 50,0:12:18.00,0:12:19.96,Main-207+,,0,0,0,,They sure are!
-Dialogue: 50,0:12:20.54,0:12:23.50,Main-207+,,0,0,0,,Black Maria! Where are you?
-Dialogue: 50,0:12:23.50,0:12:26.00,Main-207+,,0,0,0,,I'm still in the Banquet Hall.
-Dialogue: 50,0:12:27.17,0:12:29.01,Main-207+,,0,0,0,,All right. Stay there and I'll
-Dialogue: 50,0:12:29.01,0:12:31.68,Main-207+,,0,0,0,,finish off the samurai myself!
-Dialogue: 50,0:12:33.34,0:12:34.54,Main-207+,,0,0,0,,Die!
-Dialogue: 50,0:12:36.00,0:12:38.72,Main-207+,,0,0,0,,Even if they're badly injured,
-Dialogue: 50,0:12:38.72,0:12:40.10,Main-207+,,0,0,0,,they're strong.
-Dialogue: 50,0:12:40.10,0:12:43.35,Main-207+,,0,0,0,,Too strong to fall to\None of the Tobi Roppo.
-Dialogue: 50,0:12:44.48,0:12:47.57,Main-207+,,0,0,0,,This is my battle, understand?
-Dialogue: 50,0:12:47.57,0:12:49.23,Main-207+,,0,0,0,,Really underestimating me,
-Dialogue: 50,0:12:49.23,0:12:51.03,Main-207+,,0,0,0,,aren't you, Jack?
-Dialogue: 50,0:12:56.70,0:13:01.16,Main-207+,,0,0,0,,But that's fine.\NIt works out this time.
-Dialogue: 50,0:13:08.34,0:13:11.55,Main-207+,,0,0,0,,The prey here\Nis far more interesting.
-Dialogue: 50,0:13:15.01,0:13:17.60,Main-207+,,0,0,0,,What is that thing? A weapon?
-Dialogue: 50,0:13:20.77,0:13:23.94,Main-207+,,0,0,0,,It won't be\Nlong now, Nico Robin.
-Dialogue: 50,0:13:23.94,0:13:26.56,Main-207+,,0,0,0,,Soon, you'll belong to Kaido.
-Dialogue: 50,0:13:27.61,0:13:30.15,Main-207+,,0,0,0,,I'll make sure of that.
-Dialogue: 50,0:13:30.74,0:13:35.49,Main-207+,,0,0,0,,Not likely.\NYou'd have to kill me first.
-Dialogue: 50,0:13:35.49,0:13:37.49,Thoughts-207+,,0,0,0,,She's so cool!
-Dialogue: 50,0:13:51.41,0:13:53.75,Main-207+,,0,0,0,,Candy Maiden!
-Dialogue: 50,0:14:01.73,0:14:02.05,Main-207+,,0,0,0,,A splendid effort,\Nwarriors of the full moon.
-Dialogue: 50,0:14:02.05,0:14:06.43,Main-207+,,0,0,0,,A splendid effort,\Nwarriors of the full moon.
-Dialogue: 50,0:14:06.85,0:14:08.97,Main-207+,,0,0,0,,Candy Armor!
-Dialogue: 50,0:14:13.50,0:14:13.66,Main-207+,,0,0,0,,A pity your power\Nis lickity-limited
-Dialogue: 50,0:14:13.66,0:14:15.76,Main-207+,,0,0,0,,A pity your power\Nis lickity-limited
-Dialogue: 50,0:14:15.76,0:14:15.92,Main-207+,,0,0,0,,by the whims of the weather!
-Dialogue: 50,0:14:15.92,0:14:17.96,Main-207+,,0,0,0,,by the whims of the weather!
-Dialogue: 50,0:14:19.11,0:14:21.61,Main-207+,,0,0,0,,It's melting!
-Dialogue: 50,0:14:29.04,0:14:33.88,Flashbacks-207+,,0,0,0,,{\t(2190,0,1,\3c&HFFFFFF&\4c&HFFFFFF&)}Listen! You-gara\Nmust keep moving forward!
-Dialogue: 50,0:14:34.38,0:14:34.63,Main-207+,,0,0,0,,I won't stop till\NI avenge Pedro!
-Dialogue: 50,0:14:34.63,0:14:35.92,Main-207+,,0,0,0,,I can't die.
-Dialogue: 50,0:14:41.97,0:14:43.97,Main-207+,,0,0,0,,What are you avenging, girl?
-Dialogue: 50,0:14:43.97,0:14:47.39,Main-207+,,0,0,0,,This is war! Pedro was\Nprepared to die!
-Dialogue: 50,0:14:48.27,0:14:51.73,Main-207+,,0,0,0,,Why did you come to Big Mom's\Nterritory in the first place?
-Dialogue: 50,0:14:51.73,0:14:55.07,Main-207+,,0,0,0,,'Cause it sure as hell\Nwasn't for a lickity-picnic!
-Dialogue: 50,0:14:55.73,0:14:58.49,Main-207+,,0,0,0,,If you wanna live that bad,\Nyou should stay home!
-Dialogue: 50,0:14:58.49,0:15:01.28,Main-207+,,0,0,0,,Go frolicking in\Nthe damned forest!
-Dialogue: 50,0:15:07.33,0:15:10.96,Main-207+,,0,0,0,,Your days of playing\Npirate are over, bunny.
-Dialogue: 50,0:15:13.58,0:15:15.00,Main-207+,,0,0,0,,All right.
-Dialogue: 50,0:15:15.00,0:15:16.96,Main-207+,,0,0,0,,I'm not fond of\Nthis lickity-alliance
-Dialogue: 50,0:15:16.96,0:15:19.51,Main-207+,,0,0,0,,with the Beast Pirates,\Nbut oh well!
-Dialogue: 50,0:15:19.55,0:15:22.89,Main-207+,,0,0,0,,If that's what Mama decided,\NI have no choice.
-Dialogue: 50,0:15:22.89,0:15:25.35,Main-207+,,0,0,0,,Besides, it's a good\Nchance to teach those
-Dialogue: 50,0:15:25.35,0:15:28.93,Main-207+,,0,0,0,,Worst Generation punks\Na lickity-lesson!
-Dialogue: 50,0:15:35.52,0:15:37.69,Main-207+,,0,0,0,,And they're running!
-Dialogue: 50,0:15:37.69,0:15:40.77,Main-207+,,0,0,0,,The enemy leader Momonosuke\Nis getting away!
-Dialogue: 50,0:15:40.77,0:15:46.24,Main-207+,,0,0,0,,If nobody stops him,\Nthere's gonna be trouble!
-Dialogue: 50,0:15:56.87,0:16:00.04,Main-207+,,0,0,0,,They must be\Nhiding Momonosuke somehow!
-Dialogue: 50,0:16:00.04,0:16:02.59,Main-207+,,0,0,0,,I haven't been able\Nto spot him yet,
-Dialogue: 50,0:16:02.59,0:16:03.98,Main-207+,,0,0,0,,but Momonosuke is there
-Dialogue: 50,0:16:03.98,0:16:04.38,Main-207+,,0,0,0,,He's with Young Master\NYamato and the kunoichi!
-Dialogue: 50,0:16:04.38,0:16:07.09,Main-207+,,0,0,0,,with Young Master Yamato\Nand the kunoichi.
-Dialogue: 50,0:16:07.09,0:16:09.18,Main-207+,,0,0,0,,I know it!
-Dialogue: 50,0:16:19.64,0:16:21.06,Thoughts-207+,,0,0,0,,It's cramped and difficult
-Dialogue: 50,0:16:21.06,0:16:23.73,Thoughts-207+,,0,0,0,,to breathe in here,\Nbut never mind that!
-Dialogue: 50,0:16:23.73,0:16:26.53,Thoughts-207+,,0,0,0,,For some reason,\Neven though my life is danger,
-Dialogue: 50,0:16:26.53,0:16:28.61,Thoughts-207+,,0,0,0,,I feel like I'm in heaven!
-Dialogue: 50,0:16:36.20,0:16:38.21,Main-207+,,0,0,0,,Quick, Shinobu, this way!
-Dialogue: 50,0:16:38.66,0:16:40.75,Main-207+,,0,0,0,,Curses! They keep coming!
-Dialogue: 50,0:16:44.70,0:16:44.75,Main-207+,,0,0,0,,Can you take us\Nsomewhere else, please?
-Dialogue: 50,0:16:44.75,0:16:46.50,Main-207+,,0,0,0,,Can you take us\Nsomewhere else, please?
-Dialogue: 50,0:16:46.50,0:16:46.62,Main-207+,,0,0,0,,We need to get out of sight!
-Dialogue: 50,0:16:46.62,0:16:47.96,Main-207+,,0,0,0,,We need to get out of sight!
-Dialogue: 50,0:16:47.96,0:16:48.08,Main-207+,,0,0,0,,It's under control!
-Dialogue: 50,0:16:48.08,0:16:49.38,Main-207+,,0,0,0,,It's under control!
-Dialogue: 50,0:16:49.38,0:16:49.50,Main-207+,,0,0,0,,They can't see us once\Nthey're unconscious, you know!
-Dialogue: 50,0:16:49.50,0:16:52.00,Main-207+,,0,0,0,,They can't see us once\Nthey're unconscious, you know!
-Dialogue: 50,0:16:52.00,0:16:52.05,Main-207+,,0,0,0,,If we could find\Na place to hide,
-Dialogue: 50,0:16:52.05,0:16:53.60,Main-207+,,0,0,0,,If we could find\Na place to hide,
-Dialogue: 50,0:16:53.60,0:16:53.63,Main-207+,,0,0,0,,then they would never\Nsee us in the first place!
-Dialogue: 50,0:16:53.63,0:16:56.42,Main-207+,,0,0,0,,then they would never\Nsee us in the first place!
-Dialogue: 50,0:17:13.28,0:17:15.03,Main-207+,,0,0,0,,Another broadcast, huh?
-Dialogue: 50,0:17:15.03,0:17:17.66,Main-207+,,0,0,0,,Now they're going after\NMomo and Shinobu.
-Dialogue: 50,0:17:18.41,0:17:22.29,Main-207+,,0,0,0,,But who is "Yamato"?\NWell, whatever.
-Dialogue: 50,0:17:22.29,0:17:25.34,Main-207+,,0,0,0,,Hey! Where is the\NForbidden Storehouse?
-Dialogue: 50,0:17:25.34,0:17:27.55,Main-207+,,0,0,0,,I'll never tell you!
-Dialogue: 50,0:17:28.09,0:17:29.59,Main-207+,,0,0,0,,Yeah?
-Dialogue: 50,0:17:29.59,0:17:32.80,Main-207+,,0,0,0,,Uh, the front of the Skull Dome.
-Dialogue: 50,0:17:32.80,0:17:36.26,Main-207+,,0,0,0,,It's right near\Nthe front entrance.
-Dialogue: 50,0:17:36.93,0:17:40.52,Main-207+,,0,0,0,,Kin'emon's group should be\Nat the back of the castle tower.
-Dialogue: 50,0:17:40.52,0:17:43.56,Main-207+,,0,0,0,,What a pain.\NThat's the opposite way.
-Dialogue: 50,0:17:44.81,0:17:47.94,Main-207+,,0,0,0,,Kin'emon and the others are\Ninjured from fighting Kaido.
-Dialogue: 50,0:17:48.23,0:17:51.74,Main-207+,,0,0,0,,Momo and Shinobu are\Nbeing chased by Gifters.
-Dialogue: 50,0:17:51.74,0:17:53.99,Main-207+,,0,0,0,,I don't know who needs me more!
-Dialogue: 50,0:17:54.74,0:17:57.53,Main-207+,,0,0,0,,How do I decide?
-Dialogue: 50,0:18:01.45,0:18:03.37,Main-207+,,0,0,0,,No time to think about it!
-Dialogue: 50,0:18:03.37,0:18:04.75,Main-207+,,0,0,0,,Let's see.
-Dialogue: 50,0:18:04.75,0:18:07.96,Main-207+,,0,0,0,,Whoever needs me the most\Nhas got to be this way!
-Dialogue: 50,0:18:20.54,0:18:21.83,Main-207+,,0,0,0,,I can't.
-Dialogue: 50,0:18:28.16,0:18:32.30,Main-207+,,0,0,0,,This blue flame\Ndraws out my strength,
-Dialogue: 50,0:18:32.30,0:18:34.18,Main-207+,,0,0,0,,but it's all spent.
-Dialogue: 50,0:18:36.60,0:18:38.35,Main-207+,,0,0,0,,There's nothing left.
-Dialogue: 50,0:18:42.15,0:18:43.27,Main-207+,,0,0,0,,Keep fighting!
-Dialogue: 50,0:18:43.27,0:18:45.32,Main-207+,,0,0,0,,Dig deeper than\Nyou ever have before!
-Dialogue: 50,0:18:45.32,0:18:48.36,Main-207+,,0,0,0,,If you don't, the next time\Nyou turn into an Ice Oni,
-Dialogue: 50,0:18:48.36,0:18:50.70,Main-207+,,0,0,0,,you'll run wild till you die!
-Dialogue: 50,0:18:52.86,0:18:55.91,Main-207+,,0,0,0,,This is no time\Nto despair, young man.
-Dialogue: 50,0:18:55.91,0:18:58.54,Main-207+,,0,0,0,,Stand up and show some courage.
-Dialogue: 50,0:18:58.96,0:19:02.37,Main-207+,,0,0,0,,Mister Raccoon is enduring\Nthe same pain as you,
-Dialogue: 50,0:19:02.37,0:19:04.92,Main-207+,,0,0,0,,but he's still working\Non those antidotes.
-Dialogue: 50,0:19:04.92,0:19:07.25,Main-207+,,0,0,0,,We can't give up before he does.
-Dialogue: 50,0:19:08.30,0:19:11.80,Main-207+,,0,0,0,,Boss? What happened to you?
-Dialogue: 50,0:19:15.30,0:19:19.35,Main-207+,,0,0,0,,I've still got some fight left,\Neven if I'm old!
-Dialogue: 50,0:19:21.81,0:19:24.31,Main-207+,,0,0,0,,A true samurai\Nfights to the end!
-Dialogue: 50,0:19:24.31,0:19:27.73,Main-207+,,0,0,0,,Stand back.\NI'll show you how it's done!
-Dialogue: 50,0:19:31.61,0:19:32.61,Main-207+,,0,0,0,,Help, Apoo!
-Dialogue: 50,0:19:32.61,0:19:34.78,Main-207+,,0,0,0,,Please, we can't win\Nwithout you!
-Dialogue: 50,0:19:34.78,0:19:35.99,Main-207+,,0,0,0,,The antibody is right there,
-Dialogue: 50,0:19:35.99,0:19:37.74,Main-207+,,0,0,0,,but we can't break\Nthrough their defense
-Dialogue: 50,0:19:37.74,0:19:39.58,Main-207+,,0,0,0,,no matter what we try!
-Dialogue: 50,0:19:39.58,0:19:41.54,Main-207+,,0,0,0,,We're all going to\Ndie at this rate!
-Dialogue: 50,0:19:41.54,0:19:44.42,Main-207+,,0,0,0,,But why? We're on\NMaster Queen's side!
-Dialogue: 50,0:19:44.42,0:19:46.42,Main-207+,,0,0,0,,No point in whining about it.
-Dialogue: 50,0:19:46.42,0:19:48.04,Main-207+,,0,0,0,,He doesn't give a damn.
-Dialogue: 50,0:19:48.04,0:19:49.21,Main-207+,,0,0,0,,We're so close!
-Dialogue: 50,0:19:49.21,0:19:51.17,Main-207+,,0,0,0,,All we gotta do is\Nkill one measly raccoon
-Dialogue: 50,0:19:51.17,0:19:53.63,Main-207+,,0,0,0,,and the antibody is ours!
-Dialogue: 50,0:19:53.97,0:19:55.43,Main-207+,,0,0,0,,Damn it, Drake!
-Dialogue: 50,0:19:55.43,0:19:58.85,Main-207+,,0,0,0,,This is all your fault,\Nyou stinkin' traitor!
-Dialogue: 50,0:19:59.22,0:20:02.31,Main-207+,,0,0,0,,Stop pretending you're\Nsome kinda hero!
-Dialogue: 50,0:20:02.31,0:20:03.69,Main-207+,,0,0,0,,Drake isn't the only problem
-Dialogue: 50,0:20:03.69,0:20:05.90,Main-207+,,0,0,0,,we're dealing with right now.
-Dialogue: 50,0:20:05.90,0:20:08.27,Main-207+,,0,0,0,,The withered old man\Ngot his strength back!
-Dialogue: 50,0:20:08.27,0:20:10.94,Main-207+,,0,0,0,,Don't ask me how\Nhe pulled that one off!
-Dialogue: 50,0:20:11.94,0:20:14.11,Main-207+,,0,0,0,,Everyone in Wano\Neither respected
-Dialogue: 50,0:20:14.11,0:20:16.07,Main-207+,,0,0,0,,{\fad(0,523)}or feared this man.
-Dialogue: 50,0:20:16.07,0:20:18.37,Main-207+,,0,0,0,,Hyogoro the Flower.
-Dialogue: 50,0:20:20.58,0:20:23.54,Main-207+,,0,0,0,,That's an iron-tight defense\Nif I've ever seen one.
-Dialogue: 50,0:20:23.54,0:20:25.58,Main-207+,,0,0,0,,We're not getting anywhere\Nnear that raccoon
-Dialogue: 50,0:20:25.58,0:20:27.88,Main-207+,,0,0,0,,with both of them guarding him.
-Dialogue: 50,0:20:28.59,0:20:30.05,Main-207+,,0,0,0,,What happened to Hyogoro?
-Dialogue: 50,0:20:30.05,0:20:32.80,Main-207+,,0,0,0,,He was just a little old man\Na second ago!
-Dialogue: 50,0:20:33.46,0:20:35.47,Main-207+,,0,0,0,,That's what he\Nlooked like back in his prime,
-Dialogue: 50,0:20:35.47,0:20:38.68,Main-207+,,0,0,0,,when Kaido was pounding down\Nhis door, trying to recruit him!
-Dialogue: 50,0:20:40.88,0:20:43.18,Main-207+,,0,0,0,,I can't stop shaking!
-Dialogue: 50,0:20:43.18,0:20:46.52,Main-207+,,0,0,0,,Are you all right, Boss?\NIt's still you in there?
-Dialogue: 50,0:20:47.06,0:20:51.98,Main-207+,,0,0,0,,Yes. I can feel the chill,\Nbut that's fine!
-Dialogue: 50,0:20:51.98,0:20:55.78,Main-207+,,0,0,0,,My mind is sharp\Nand my body is ready!
-Dialogue: 50,0:20:57.66,0:21:00.83,Main-207+,,0,0,0,,The virus got me,\Nbut not how I expected.
-Dialogue: 50,0:21:00.83,0:21:02.91,Main-207+,,0,0,0,,It's drawn out all my strength.
-Dialogue: 50,0:21:02.91,0:21:06.46,Main-207+,,0,0,0,,Down to the last inch\Nof my life!
-Dialogue: 50,0:21:08.54,0:21:11.38,Main-207+,,0,0,0,,If that's what it's\Ncome to, fine.
-Dialogue: 50,0:21:12.11,0:21:16.11,Main-207+,,0,0,0,,I can put this final burst\Nof power to good use.
-Dialogue: 50,0:21:20.95,0:21:23.95,Main-207+,,0,0,0,,In exchange for\Nthis life that I give,
-Dialogue: 50,0:21:23.95,0:21:27.41,Main-207+,,0,0,0,,I'll cut down all of\Ntheir strongest fighters.
-Dialogue: 50,0:21:29.54,0:21:31.38,Main-207+,,0,0,0,,Now, come at me if you dare!
-Dialogue: 50,0:21:34.63,0:21:37.05,Main-207+,,0,0,0,,Friends, listen closely.
-Dialogue: 50,0:21:37.05,0:21:39.13,Main-207+,,0,0,0,,{\q2}– Yes, we're ready, Boss!\N– Yes, we're ready, Boss!
-Dialogue: 50,0:21:42.80,0:21:46.56,Main-207+,,0,0,0,,Win or lose, I can tell\NI don't have much time left.
-Dialogue: 50,0:21:48.98,0:21:51.14,Main-207+,,0,0,0,,There's a chance\NMister Raccoon's cure
-Dialogue: 50,0:21:51.14,0:21:53.06,Main-207+,,0,0,0,,won't make it to me in time.
-Dialogue: 50,0:21:53.06,0:21:56.07,Main-207+,,0,0,0,,In other words,\NI might turn into an Ice Oni.
-Dialogue: 50,0:21:56.69,0:21:58.48,Main-207+,,0,0,0,,We can't have that.
-Dialogue: 50,0:21:59.24,0:22:04.37,Main-207+,,0,0,0,,If it happens, cut me down\Nwithout hesitation.
-Dialogue: 50,0:22:05.83,0:22:07.49,Main-207+,,0,0,0,,That's the only way.
-Dialogue: 50,0:22:07.49,0:22:10.54,Main-207+,,0,0,0,,Otherwise,\NI'll go after you all,
-Dialogue: 50,0:22:10.54,0:22:12.67,Main-207+,,0,0,0,,attacking like a wild animal.
-Dialogue: 50,0:22:12.67,0:22:16.34,Main-207+,,0,0,0,,And I won't stop until\Nyou're dead at my feet.
-Dialogue: 50,0:22:17.00,0:22:18.55,Main-207+,,0,0,0,,I could never.
-Dialogue: 50,0:22:18.55,0:22:21.09,Main-207+,,0,0,0,,We must. And we must\Ndo it the instant
-Dialogue: 50,0:22:21.09,0:22:23.72,Main-207+,,0,0,0,,he begins to lose himself\Nto the plague.
-Dialogue: 50,0:22:25.68,0:22:28.47,Main-207+,,0,0,0,,If he becomes an oni,\Nhe'll be unstoppable.
-Dialogue: 50,0:22:33.31,0:22:35.77,Main-207+,,0,0,0,,I'm counting on you.
-Dialogue: 50,0:22:36.76,0:22:39.22,Main-207+,,0,0,0,,Don't worry, we'll handle him.
-Dialogue: 50,0:22:39.22,0:22:40.93,Main-207+,,0,0,0,,We have a reputation to uphold.
-Dialogue: 50,0:22:40.93,0:22:44.10,Main-207+,,0,0,0,,We were the Mimawari-gumi,\Nafter all.
-Dialogue: 50,0:22:45.23,0:22:47.90,Main-207+,,0,0,0,,As for your tales of glory.
-Dialogue: 50,0:22:47.90,0:22:50.29,Main-207+,,0,0,0,,We'll consign them to\Nthe pages of history.
-Dialogue: 50,0:22:50.29,0:22:50.87,Main-207+,,0,0,0,,Move it or die! Here we come!
-Dialogue: 50,0:22:50.87,0:22:53.63,Main-207+,,0,0,0,,Move it or die!
-Dialogue: 50,0:22:53.92,0:22:56.05,Main-207+,,0,0,0,,Here we come!
-Dialogue: 50,0:23:14.52,0:23:17.11,Main-207+,,0,0,0,,{\fad(150,150)}One Sword Style of the Flower!
-Dialogue: 50,0:23:29.23,0:23:31.28,Main-207+,,0,0,0,,{\fad(150,0)}Special Technique.
-Dialogue: 50,0:23:38.28,0:23:43.29,Main-207+,,0,0,0,,{\fad(150,150)}Flaming Hair of Holy Rage!
-Dialogue: 50,0:24:06.10,0:24:08.94,Main-207+,,0,0,0,,Everyone attack at once!\NLet's go!
-Dialogue: 50,0:24:15.86,0:24:20.70,Thoughts-207+,,0,0,0,,It's funny, Oden.
-Dialogue: 50,0:24:23.58,0:24:26.37,Thoughts-207+,,0,0,0,,I always think of\Nwhat could have been.
-Dialogue: 50,0:24:30.25,0:24:31.50,Thoughts-207+,,0,0,0,,I can't help but wonder
-Dialogue: 50,0:24:31.50,0:24:33.30,Thoughts-207+,,0,0,0,,if we might have beaten Kaido,
-Dialogue: 50,0:24:33.30,0:24:36.13,Thoughts-207+,,0,0,0,,if we'd challenged him\Nback when I was young.
-Dialogue: 50,0:24:48.90,0:24:51.44,Thoughts-207+,,0,0,0,,But there's\Nno need for regrets.
-Dialogue: 50,0:24:51.44,0:24:55.36,Thoughts-207+,,0,0,0,,Kin'emon and the others\Nhave executed a perfect raid!
-Dialogue: 50,0:24:57.86,0:25:00.70,Thoughts-207+,,0,0,0,,And I met a fascinating man.
-Dialogue: 50,0:25:00.70,0:25:04.20,Thoughts-207+,,0,0,0,,One who became my disciple,\Nin a sense.
-Dialogue: 50,0:25:11.63,0:25:13.13,Flashbacks-207+,,0,0,0,,Listen, Mister Straw Hat.
-Dialogue: 50,0:25:13.13,0:25:16.05,Flashbacks-207+,,0,0,0,,You have much more\Npotential to unlock.
-Dialogue: 50,0:25:16.05,0:25:19.42,Flashbacks-207+,,0,0,0,,I'm certain that\Nyou'll see it in time.
-Dialogue: 50,0:25:19.42,0:25:23.10,Flashbacks-207+,,0,0,0,,Remember, in the\Nmidst of danger
-Dialogue: 50,0:25:24.05,0:25:26.81,Flashbacks-207+,,0,0,0,,is when true power blossoms!
-Dialogue: 50,0:25:33.23,0:25:36.28,Flashbacks-207+,,0,0,0,,If we team up, we can win this.
-Dialogue: 50,0:25:39.44,0:25:41.03,Flashbacks-207+,,0,0,0,,'Course we can!
-Dialogue: 50,0:25:41.03,0:25:44.16,Flashbacks-207+,,0,0,0,,I can punch through anything\Nnow that you've taught me Ryuo!
-Dialogue: 50,0:25:44.16,0:25:47.62,Flashbacks-207+,,0,0,0,,{\t(2187,0,1,\3c&HFFFFFF&\4c&HFFFFFF&)}This time I'll kick\NKaido's sorry ass!
-Dialogue: 50,0:25:49.71,0:25:52.54,Thoughts-207+,,0,0,0,,Those were words\Nof unshakeable conviction,
-Dialogue: 50,0:25:52.54,0:25:54.54,Thoughts-207+,,0,0,0,,and I still believe them.
-Dialogue: 50,0:25:54.54,0:25:59.51,Thoughts-207+,,0,0,0,,He'll achieve mastery\Nof Ryuo and become stronger.
-Dialogue: 50,0:26:00.17,0:26:02.97,Thoughts-207+,,0,0,0,,Kaido will fall!
-Dialogue: 50,0:26:02.97,0:26:05.85,Thoughts-207+,,0,0,0,,Your dream yet lives, Oden.
-Dialogue: 50,0:26:10.27,0:26:13.65,Thoughts-207+,,0,0,0,,The Land of Wano will be reborn.
-Dialogue: 50,0:26:13.65,0:26:17.19,Thoughts-207+,,0,0,0,,A new dawn will come at last!
-Dialogue: 50,0:26:18.82,0:26:20.44,Main-207+,,0,0,0,,Aw hell no!
-Dialogue: 50,0:26:20.44,0:26:23.62,Main-207+,,0,0,0,,He's gonna wipe out\Nthe whole floor!
-Dialogue: 50,0:26:25.58,0:26:26.66,Main-207+,,0,0,0,,Huh?
-Dialogue: 50,0:26:26.66,0:26:31.58,Main-207+,,0,0,0,,Suck on this, you old fart!
-Dialogue: 50,0:26:31.58,0:26:36.92,Main-207+,,0,0,0,,{\fad(150,150)}Phoenix Brand!
-Dialogue: 50,0:26:41.05,0:26:42.93,Main-207+,,0,0,0,,He's not your only enemy here!
-Dialogue: 50,0:26:42.93,0:26:44.18,Main-207+,,0,0,0,,Watch your back!
-Dialogue: 50,0:26:47.05,0:26:48.19,Main-207+,,0,0,0,,Marco!\NThe hell did you do to me?
-Dialogue: 50,0:26:48.19,0:26:50.27,Main-207+,,0,0,0,,What the hell did you do to me?
-Dialogue: 50,0:26:50.27,0:26:51.94,Main-207+,,0,0,0,,Was that a shockwave?
-Dialogue: 50,0:26:51.94,0:26:55.02,Main-207+,,0,0,0,,I dunno, keep fighting\Nme and maybe you'll find out!
-Dialogue: 50,0:26:55.02,0:26:57.94,Main-207+,,0,0,0,,You won't lay a finger on\Nthose samurai on my watch.
-Dialogue: 50,0:26:57.94,0:27:00.90,Main-207+,,0,0,0,,If you want my head,\Nyou'd better get to chopping!
-Dialogue: 50,0:27:00.90,0:27:03.49,Main-207+,,0,0,0,,You wanna\Njump in the frying pan?
-Dialogue: 50,0:27:03.49,0:27:06.74,Main-207+,,0,0,0,,Fine, help yourself!
-Dialogue: 50,0:27:08.03,0:27:13.66,Main-207+,,0,0,0,,Go to hell,\Nyou stupid chicken!
-Dialogue: 50,0:27:27.35,0:27:29.60,Main-207+,,0,0,0,,{\fad(150,150)}Bluebird!
-Dialogue: 50,0:27:51.58,0:27:54.83,Main-207+,,0,0,0,,You bastard.\NYou've had enough fun.
-Dialogue: 50,0:27:54.83,0:27:57.08,Main-207+,,0,0,0,,I'm putting you down!
-Dialogue: 50,0:27:57.08,0:28:02.55,Main-207+,,0,0,0,,I'll use your feathers\Nto pick my teeth.
-Dialogue: 50,0:28:02.55,0:28:05.47,Main-207+,,0,0,0,,{\fad(150,150)}Crane Talons!
-Dialogue: 50,0:28:20.02,0:28:20.98,Main-207+,,0,0,0,,This ain't easy!
-Dialogue: 50,0:28:20.98,0:28:23.44,Main-207+,,0,0,0,,Both these guys have bounties\Nworth over a billion.
-Dialogue: 50,0:28:23.44,0:28:26.86,Main-207+,,0,0,0,,There's a limit to how long\NI can keep holding them off!
-Dialogue: 50,0:28:30.87,0:28:35.37,Main-207+,,0,0,0,,You're gonna pay!
-Dialogue: 50,0:28:45.62,0:28:52.63,Main-207+,,0,0,0,,You better\Nhurry, Raccoon!
-Dialogue: 50,0:28:53.56,0:28:55.48,Main-207+,,0,0,0,,Hot lickity-damn.
-Dialogue: 50,0:28:55.48,0:28:58.35,Main-207+,,0,0,0,,Why, I do believe\Nthat's Marco over there.
-Dialogue: 50,0:28:58.78,0:29:01.83,Main-207+,,0,0,0,,Lickity-looks like\Nhe's seen better days!
-Dialogue: 50,0:29:03.82,0:29:06.61,Main-207+,,0,0,0,,They're turning back into oni,
-Dialogue: 50,0:29:06.61,0:29:08.61,Main-207+,,0,0,0,,one after another!
-Dialogue: 50,0:29:24.79,0:29:27.67,Main-207+,,0,0,0,,Do it! I'm not afraid!
-Dialogue: 50,0:29:35.68,0:29:36.06,Main-207+,,0,0,0,,This is a blessing.\NA parting gift, you might say.
-Dialogue: 50,0:29:36.06,0:29:39.85,Main-207+,,0,0,0,,This is a blessing.\NA parting gift, you might say.
-Dialogue: 50,0:29:39.85,0:29:40.06,Main-207+,,0,0,0,,I thought that all I had left\Nto do was wait for death,
-Dialogue: 50,0:29:40.06,0:29:43.69,Main-207+,,0,0,0,,I thought that all I had left\Nto do was wait for death,
-Dialogue: 50,0:29:43.69,0:29:43.73,Main-207+,,0,0,0,,and yet I came this far.
-Dialogue: 50,0:29:43.73,0:29:45.77,Main-207+,,0,0,0,,and yet I came this far.
-Dialogue: 50,0:29:51.49,0:29:51.55,Main-207+,,0,0,0,,But this is enough.
-Dialogue: 50,0:29:51.55,0:29:53.66,Main-207+,,0,0,0,,But this is enough.
-Dialogue: 50,0:29:53.66,0:29:53.80,Main-207+,,0,0,0,,I won't put your lives at risk\Nbecause I was careless.
-Dialogue: 50,0:29:53.80,0:29:56.99,Main-207+,,0,0,0,,I won't put your lives at risk\Nbecause I was careless.
-Dialogue: 50,0:29:56.99,0:29:57.18,Main-207+,,0,0,0,,I'm sorry to give you\Nsuch a grisly task,
-Dialogue: 50,0:29:57.18,0:30:00.62,Main-207+,,0,0,0,,I'm sorry to give you\Nsuch a grisly task,
-Dialogue: 50,0:30:00.62,0:30:00.68,Main-207+,,0,0,0,,but please do this for me.
-Dialogue: 50,0:30:00.68,0:30:03.56,Main-207+,,0,0,0,,but please do this for me.
-Dialogue: 50,0:30:12.47,0:30:16.22,Thoughts-207+,,0,0,0,,I leave Wano's\Nfuture in your hands.
-Dialogue: 50,0:30:17.18,0:30:20.68,Thoughts-207+,,0,0,0,,So ends Hyogoro the Flower.
-Dialogue: 50,0:30:23.69,0:30:28.65,Thoughts-207+,,0,0,0,,I have no regrets.\NI am at peace.
+Dialogue: 50,0:01:30.53,0:01:32.40,Main-207+,Black Maria,0,0,0,,I really should get to those samurai
+Dialogue: 50,0:01:32.40,0:01:35.03,Main-207+,Black Maria,0,0,0,,before someone else\Nsteals all the glory.
+Dialogue: 50,0:01:35.95,0:01:37.99,Main-207+,Black Maria,0,0,0,,It's time to get serious.
+Dialogue: 50,0:01:37.99,0:01:41.25,Main-207+,Black Maria,0,0,0,,A little hands-on time\Nand he'll melt in an instant.
+Dialogue: 50,0:01:42.62,0:01:44.71,Main-207+,Black Maria,0,0,0,,Ready to broadcast his message
+Dialogue: 50,0:01:44.71,0:01:47.09,Main-207+,Black Maria,0,0,0,,all over the island, Caiman Lady?
+Dialogue: 50,0:01:47.09,0:01:48.13,Main-207+,Caiman Lady,0,0,0,,Yes, ma'am.
+Dialogue: 50,0:01:48.13,0:01:50.01,Main-207+,Black Maria,0,0,0,,All right, Black Leg.
+Dialogue: 50,0:01:50.01,0:01:53.26,Main-207+,Black Maria,0,0,0,,I'm very busy, so time\Nfor you to call Nico Robin.
+Dialogue: 50,0:01:54.80,0:01:56.10,Main-207+,Black Maria,0,0,0,,Aw. You don't want to keep my girls
+Dialogue: 50,0:01:56.10,0:01:58.01,Main-207+,Black Maria,0,0,0,,waiting all night, do you?
+Dialogue: 50,0:01:58.64,0:02:01.48,Main-207+,Black Maria,0,0,0,,We've set up a very\Nelaborate trap, you see.
+Dialogue: 50,0:02:01.48,0:02:03.81,Main-207+,Black Maria,0,0,0,,My webs, "Hard Gum," I call them,
+Dialogue: 50,0:02:03.81,0:02:06.06,Main-207+,Black Maria,0,0,0,,are lining the entrance in layers.
+Dialogue: 50,0:02:06.94,0:02:08.82,Main-207+,Black Maria,0,0,0,,They're lining the floor, too,
+Dialogue: 50,0:02:08.82,0:02:11.99,Main-207+,Black Maria,0,0,0,,so one step inside and you're stuck.
+Dialogue: 50,0:02:11.99,0:02:14.74,Main-207+,Black Maria,0,0,0,,My subordinates are waiting\Nwith tranquilizer guns
+Dialogue: 50,0:02:14.74,0:02:16.95,Main-207+,Black Maria,0,0,0,,to fire on my prey.
+Dialogue: 50,0:02:18.37,0:02:20.54,Main-207+,Black Maria,0,0,0,,The rest is up to you.
+Dialogue: 50,0:02:27.13,0:02:30.42,Main-207+,Black Maria,0,0,0,,So, call Nico Robin\Nor I'll make you pay!
+Dialogue: 50,0:02:35.43,0:02:39.06,Main-207+,Black Maria,0,0,0,,Come on. I'm in a hurry here.
+Dialogue: 50,0:02:39.06,0:02:42.14,Main-207+,Black Maria,0,0,0,,I need to go finish\Noff those samurai!
+Dialogue: 50,0:02:44.48,0:02:45.23,Thoughts-207+,Sanji,0,0,0,,Robin.
+Dialogue: 50,0:02:48.23,0:02:50.57,Flashbacks-207+,Robin,0,0,0,,What I want is to join you.
+Dialogue: 50,0:03:04.50,0:03:06.42,Main-207+,Black Maria,0,0,0,,Stubborn, aren't you?
+Dialogue: 50,0:03:26.98,0:03:28.31,Main-207+,Sanji,0,0,0,,No!
+Dialogue: 50,0:03:36.24,0:03:38.38,Main-207+,Sanji,0,0,0,,You want me to talk?
+Dialogue: 50,0:03:39.12,0:03:42.03,Main-207+,Sanji,0,0,0,,All right then, I've got a few words!
+Dialogue: 50,0:03:42.03,0:03:44.16,Main-207+,Sanji,0,0,0,,He knows that he'll die!
+Dialogue: 50,0:03:44.16,0:03:47.46,Main-207+,Sanji,0,0,0,,He's going to say something\Nlike "screw you," isn't he?
+Dialogue: 50,0:03:47.46,0:03:48.67,Main-207+,Yamanba,0,0,0,,Black Leg! Don't do it!
+Dialogue: 50,0:03:48.67,0:03:50.21,Main-207+,Yamanba,0,0,0,,Don't do it! She'll really\Nmake you suffer!
+Dialogue: 50,0:03:50.21,0:03:52.29,Main-207+,Sanji,0,0,0,,She'll really make you suffer!
+Dialogue: 50,0:03:52.29,0:03:52.80,Main-207+,Sanji,0,0,0,,Robin.
+Dialogue: 50,0:03:52.80,0:03:54.30,Thoughts-207+,Sanji,0,0,0,,Robin. I'm sorry.
+Dialogue: 50,0:03:55.05,0:03:57.80,Thoughts-207+,Sanji,0,0,0,,It looks like this is it for me.
+Dialogue: 50,0:04:01.39,0:04:01.89,Main-207+,Sanji,0,0,0,,I wish I could have seen\Nyou smile one last time.
+Dialogue: 50,0:03:58.38,0:04:01.39,Thoughts-207+,Sanji,0,0,0,,I wish I could've seen\Nyou smile one last time.
+Dialogue: 50,0:04:14.02,0:04:14.52,Main-207+,Sanji,0,0,0,,Help me, Robin!
+Dialogue: 50,0:04:08.02,0:04:08.52,Main-207+,Sanji,0,0,0,,Help me, Robin! Help me! Please!
+Dialogue: 50,0:04:08.52,0:04:09.02,Main-207+,Sanji,0,0,0,,Help me, Robin! Help me! Please!
+Dialogue: 50,0:04:09.02,0:04:14.02,Main-207+,Sanji,0,0,0,,Help me, Robin! Help me! Please!
+Dialogue: 50,0:04:14.52,0:04:15.03,Main-207+,Sanji,0,0,0,,Help me, Robin!
+Dialogue: 50,0:04:15.03,0:04:15.53,Main-207+,Sanji,0,0,0,,Help me! Please!
+Dialogue: 50,0:04:16.19,0:04:18.24,Main-207+,Gifters,0,0,0,,What?!
+Dialogue: 50,0:04:18.24,0:04:20.28,Main-207+,Sarahebi,0,0,0,,{\an8}He called her for help after all?!
+Dialogue: 50,0:04:24.03,0:04:27.46,Main-207+,Sanji,0,0,0,,I'm on the third floor!\NIn the Banquet Hall!
+Dialogue: 50,0:04:27.96,0:04:31.54,Main-207+,Sanji,0,0,0,,I've been taken hostage!\NI'm sorry!
+Dialogue: 50,0:04:31.54,0:04:32.67,Main-207+,Chopper,0,0,0,,Sanji.
+Dialogue: 50,0:04:33.25,0:04:36.80,Main-207+,Sanji,0,0,0,,They said if you don't\Ncome here soon, they'll kill me!
+Dialogue: 50,0:04:36.80,0:04:38.97,Main-207+,Sanji,0,0,0,,My life is in your hands!
+Dialogue: 50,0:04:38.97,0:04:41.89,Main-207+,Sanji,0,0,0,,Please come rescue me!
+Dialogue: 50,0:04:41.89,0:04:44.64,Main-207+,Sanji,0,0,0,,Pathetic! Put the bastard\Nout of his misery!
+Dialogue: 50,0:04:44.64,0:04:47.27,Main-207+,Bepo,0,0,0,,One of the Straw Hats\Nis in trouble! Oh no!
+Dialogue: 50,0:04:47.27,0:04:48.77,Main-207+,Jinbe,0,0,0,,A broadcast?
+Dialogue: 50,0:04:48.77,0:04:51.48,Main-207+,Jinbe,0,0,0,,They must want all\Nof Onigashima to hear it.
+Dialogue: 50,0:04:55.44,0:04:59.32,Main-207+,Jinbe,0,0,0,,Nico Robin is one of the most\Nimportant figures in the world.
+Dialogue: 50,0:04:59.32,0:05:02.32,Main-207+,Jinbe,0,0,0,,Of course. It figures that they're\Nafter her knowledge.
+Dialogue: 50,0:05:04.99,0:05:06.12,Main-207+,Franky,0,0,0,,Sounds like they're trying to
+Dialogue: 50,0:05:06.12,0:05:08.20,Main-207+,Franky,0,0,0,,lead Robin into a trap.
+Dialogue: 50,0:05:09.12,0:05:12.75,Main-207+,Franky,0,0,0,,It's one thing for a man to cry,\Nbut that's downright whiney.
+Dialogue: 50,0:05:20.34,0:05:22.47,Main-207+,Marco,0,0,0,,Those Straw Hats are one of kind!
+Dialogue: 50,0:05:22.47,0:05:25.14,Main-207+,Nami,0,0,0,,I bet a woman got him\Nand he won't fight back.
+Dialogue: 50,0:05:25.47,0:05:26.93,Main-207+,Nami,0,0,0,,Go figure.
+Dialogue: 50,0:05:26.93,0:05:30.81,Main-207+,Usopp,0,0,0,,Hey, Nami! Sanji's voice,\Nit's coming from that cat!
+Dialogue: 50,0:05:30.81,0:05:32.02,Main-207+,Sanji,0,0,0,,{\an8\i1}Be careful!{\i0}
+Dialogue: 50,0:05:32.02,0:05:33.60,Main-207+,Sanji,0,0,0,,I saw one earlier.
+Dialogue: 50,0:05:34.23,0:05:36.06,Main-207+,Sanji,0,0,0,,They all have that weird\Neye on their face.
+Dialogue: 50,0:05:36.06,0:05:40.32,Main-207+,Sanji,0,0,0,,I'm begging you! Robin!
+Dialogue: 50,0:05:49.16,0:05:50.29,Main-207+,Black Maria,0,0,0,,I can't believe it.
+Dialogue: 50,0:05:55.04,0:05:56.50,Main-207+,Sanji,0,0,0,,All right, I called for Robin.
+Dialogue: 50,0:05:56.50,0:05:58.63,Main-207+,Sanji,0,0,0,,Keep your word. Untie me.
+Dialogue: 50,0:05:58.63,0:06:00.01,Main-207+,Sarahebi,0,0,0,,What the...?
+Dialogue: 50,0:06:03.05,0:06:04.43,Main-207+,Sarahebi,0,0,0,,Someone's here!
+Dialogue: 50,0:06:04.43,0:06:06.10,Main-207+,Sarahebi,0,0,0,,And it sounds like\Nwe're under attack!
+Dialogue: 50,0:06:06.10,0:06:07.97,Main-207+,Black Maria,0,0,0,,Well! That was fast!
+Dialogue: 50,0:06:07.97,0:06:10.85,Main-207+,Black Maria,0,0,0,,You're so naive.\NYou think I'd let you go?
+Dialogue: 50,0:06:12.02,0:06:14.73,Main-207+,Black Maria,0,0,0,,If I recall, you said\Nyou loved me, right?
+Dialogue: 50,0:06:14.73,0:06:17.94,Main-207+,Black Maria,0,0,0,,That means this matter\Nisn't business anymore.
+Dialogue: 50,0:06:17.94,0:06:19.44,Main-207+,Black Maria,0,0,0,,It's personal.
+Dialogue: 50,0:06:19.78,0:06:21.65,Main-207+,Black Maria,0,0,0,,You can be my precious pet.
+Dialogue: 50,0:06:21.65,0:06:24.07,Main-207+,Black Maria,0,0,0,,You'll fit in with the rest\Nof them perfectly.
+Dialogue: 50,0:06:30.24,0:06:33.87,Main-207+,Black Maria,0,0,0,,I'll make your body\Nunable to live without me.
+Dialogue: 50,0:06:33.87,0:06:37.38,Main-207+,Samurai,0,0,0,,We love you and you alone,\NLady Black Maria.
+Dialogue: 50,0:06:38.34,0:06:39.64,Main-207+,Sanji,0,0,0,,Impossible. 'Cause I\Nwanna love all the ladies!
+Dialogue: 50,0:06:39.64,0:06:42.21,Main-207+,Sanji,0,0,0,,'Cause I wanna love all the ladies!
+Dialogue: 50,0:06:42.21,0:06:44.09,Main-207+,Black Maria,0,0,0,,Being unfaithful already?
+Dialogue: 50,0:06:44.09,0:06:44.59,Main-207+,Black Maria,0,0,0,,Then you'll have to punished!
+Dialogue: 50,0:06:44.59,0:06:46.18,Main-207+,Black Maria,0,0,0,,Then you'll have to be punished!
+Dialogue: 50,0:06:46.68,0:06:47.22,Main-207+,Sanji,0,0,0,,Hold on!
+Dialogue: 50,0:06:46.18,0:06:46.68,Main-207+,Sanji,0,0,0,,Hold on!
+Dialogue: 50,0:06:47.22,0:06:47.72,Main-207+,Sanji,0,0,0,,I don't want to hurt a lady's fist.
+Dialogue: 50,0:06:47.72,0:06:49.60,Main-207+,Sanji,0,0,0,,I don't want to hurt a lady's fist.
+Dialogue: 50,0:06:49.60,0:06:50.10,Main-207+,Sanji,0,0,0,,I'll drop my Armament Haki!
+Dialogue: 50,0:06:50.10,0:06:52.64,Main-207+,Sanji,0,0,0,,I'll drop my Armament Haki!
+Dialogue: 50,0:06:53.02,0:06:54.14,Main-207+,Robin,0,0,0,,{\fad(150,150)}Mil Fleurs, go!
+Dialogue: 50,0:06:54.14,0:06:55.02,Main-207+,Robin,0,0,0,,go!
+Dialogue: 50,0:06:57.48,0:06:58.40,Main-207+,Robin,0,0,0,,{\fad(150,150)}Gigantesco Mano!
+Dialogue: 50,0:06:58.40,0:06:59.32,Main-207+,Robin,0,0,0,,{\fad(0,150)}Mano!
+Dialogue: 50,0:06:59.98,0:07:00.65,Main-207+,Robin,0,0,0,,{\fad(75,75)}And Spank!
+Dialogue: 50,0:07:07.32,0:07:08.74,Main-207+,Caiman Lady,0,0,0,,My lady!
+Dialogue: 50,0:07:18.75,0:07:21.00,Main-207+,Black Maria,0,0,0,,How did you manage to get in here?
+Dialogue: 50,0:07:24.26,0:07:26.51,Main-207+,Robin,0,0,0,,My flowers can bloom anywhere.
+Dialogue: 50,0:07:28.43,0:07:30.51,Main-207+,Black Maria,0,0,0,,You dare to slap my face?
+Dialogue: 50,0:07:31.14,0:07:32.97,Main-207+,Robin,0,0,0,,That wasn't much of a plan.
+Dialogue: 50,0:07:32.97,0:07:34.72,Main-207+,Robin,0,0,0,,You thought I'd walk\Nstraight into your trap
+Dialogue: 50,0:07:34.72,0:07:36.44,Main-207+,Robin,0,0,0,,just because Sanji called me?
+Dialogue: 50,0:07:37.10,0:07:39.48,Main-207+,Sanji,0,0,0,,I'm so glad you're here!
+Dialogue: 50,0:07:46.90,0:07:50.82,Main-207+,Robin,0,0,0,,I was part of an evil\Norganization for quite a while.
+Dialogue: 50,0:07:50.82,0:07:54.58,Main-207+,Robin,0,0,0,,So I can't help but show\Nmy devilish side, sometimes.
+Dialogue: 50,0:07:55.16,0:07:59.25,Main-207+,Robin,0,0,0,,Especially if someone is foolish\Nenough to harm my friends.
+Dialogue: 50,0:08:05.09,0:08:06.46,Main-207+,Brook,0,0,0,,I beg your pardon.
+Dialogue: 50,0:08:06.46,0:08:09.26,Main-207+,Brook,0,0,0,,Just passing through with the cold\Ngales of the underworld.
+Dialogue: 50,0:08:10.93,0:08:12.05,Main-207+,Sanji,0,0,0,,Brook!
+Dialogue: 50,0:08:16.39,0:08:19.69,Main-207+,Sarahebi,0,0,0,,Bad news! Our entire ambush unit\Nhas been taken out!
+Dialogue: 50,0:08:19.69,0:08:21.40,Main-207+,Sarahebi,0,0,0,,The traps were destroyed, too!
+Dialogue: 50,0:08:21.40,0:08:23.94,Main-207+,Sarahebi,0,0,0,,He froze the threads\Nand shattered them!
+Dialogue: 50,0:08:25.57,0:08:27.94,Main-207+,Brook,0,0,0,,I'm a bit surprised\Nit turned out quite so well.
+Dialogue: 50,0:08:27.94,0:08:30.53,Main-207+,Brook,0,0,0,,The wicked winds of hell\Nknow no bounds.
+Dialogue: 50,0:08:32.66,0:08:33.99,Main-207+,Brook,0,0,0,,Oh... You're scary!
+Dialogue: 50,0:08:38.16,0:08:39.75,Main-207+,Gifters,0,0,0,,Oh, you're one to talk!
+Dialogue: 50,0:08:40.96,0:08:42.38,Main-207+,Sanji,0,0,0,,Thanks, Brook.
+Dialogue: 50,0:08:42.38,0:08:44.13,Main-207+,Sanji,0,0,0,,I think you mighta saved my life.
+Dialogue: 50,0:08:44.13,0:08:46.55,Main-207+,Brook,0,0,0,,Any time, and any place.
+Dialogue: 50,0:08:46.55,0:08:47.88,Main-207+,Sanji,0,0,0,,Hate to say it.
+Dialogue: 50,0:08:47.88,0:08:49.51,Main-207+,Sanji,0,0,0,,I'd be better off helping Kin'emon
+Dialogue: 50,0:08:49.51,0:08:51.22,Main-207+,Sanji,0,0,0,,and the others on the roof.
+Dialogue: 50,0:08:53.22,0:08:54.43,Main-207+,Sanji,0,0,0,,For some reason,
+Dialogue: 50,0:08:54.43,0:08:56.31,Main-207+,Sanji,0,0,0,,I feel like I just can't win this one.
+Dialogue: 50,0:08:56.81,0:08:57.85,Main-207+,Both,0,0,0,,{\q2}– You're right about that.\N– You're right about that.
+Dialogue: 50,0:08:57.85,0:08:59.68,Main-207+,Black Maria,0,0,0,,Come back, Black Leg!
+Dialogue: 50,0:08:59.68,0:09:01.73,Main-207+,Black Maria,0,0,0,,You were meant to be my pet!
+Dialogue: 50,0:09:01.73,0:09:03.90,Main-207+,Black Maria,0,0,0,,I won't let you go!
+Dialogue: 50,0:09:03.90,0:09:04.94,Main-207+,Robin,0,0,0,,Any last words?
+Dialogue: 50,0:09:10.03,0:09:11.49,Main-207+,Robin,0,0,0,,Or is that it?
+Dialogue: 50,0:09:17.12,0:09:21.08,Main-207+,Black Maria,0,0,0,,Ugh. Why are you protecting\Nthat idiot when he sold you out?
+Dialogue: 50,0:09:21.08,0:09:23.17,Main-207+,Black Maria,0,0,0,,You really think he's\Nworth your life?
+Dialogue: 50,0:09:23.17,0:09:26.04,Main-207+,Robin,0,0,0,,How sad. You don't have friends.
+Dialogue: 50,0:09:26.04,0:09:28.84,Main-207+,Robin,0,0,0,,If you did, you would\Nsurely understand.
+Dialogue: 50,0:09:32.13,0:09:34.51,Main-207+,Robin,0,0,0,,It's a fine thing, trusting someone.
+Dialogue: 50,0:09:36.76,0:09:37.76,Main-207+,Robin,0,0,0,,Sanji!
+Dialogue: 50,0:09:40.14,0:09:41.77,Main-207+,Robin,0,0,0,,Thanks for counting on me.
+Dialogue: 50,0:09:41.77,0:09:44.15,Main-207+,Robin,0,0,0,,I mean it. That made me happy.
+Dialogue: 50,0:09:46.98,0:09:50.74,Main-207+,Brook,0,0,0,,Oh, wait! Watch the ice...
+Dialogue: 50,0:09:50.74,0:09:51.70,Main-207+,Brook,0,0,0,,Yeah.
+Dialogue: 50,0:09:52.90,0:09:53.40,Main-207+,Sanji,0,0,0,,Huh?
+Dialogue: 50,0:09:56.49,0:09:57.91,Main-207+,Sanji,0,0,0,,Good luck, you two!
+Dialogue: 50,0:10:05.29,0:10:08.21,Main-207+,Shinobu,0,0,0,,Mice don't normally do that.
+Dialogue: 50,0:10:08.21,0:10:09.92,Main-207+,Yamato,0,0,0,,It's from Father's surveillance team.
+Dialogue: 50,0:10:09.92,0:10:11.51,Main-207+,Yamato,0,0,0,,They're known as "The Marys."
+Dialogue: 50,0:10:12.26,0:10:12.76,Main-207+,Yamato,0,0,0,,Cyborg?
+Dialogue: 50,0:10:11.51,0:10:12.26,Main-207+,Yamato,0,0,0,,It's a cyborg. Thus the smoke.
+Dialogue: 50,0:10:13.80,0:10:15.72,Main-207+,Yamato,0,0,0,,They're modified animals.
+Dialogue: 50,0:10:15.72,0:10:17.85,Main-207+,Yamato,0,0,0,,They've been fitted\Nwith mechanical body parts.
+Dialogue: 50,0:10:17.85,0:10:19.76,Main-207+,Yamato,0,0,0,,How strange!
+Dialogue: 50,0:10:19.76,0:10:21.68,Main-207+,Yamato,0,0,0,,These creatures\Nwander around the island
+Dialogue: 50,0:10:21.68,0:10:23.44,Main-207+,Yamato,0,0,0,,without a particular objective,
+Dialogue: 50,0:10:23.44,0:10:25.35,Main-207+,Yamato,0,0,0,,but they can share what they see,
+Dialogue: 50,0:10:25.35,0:10:27.31,Main-207+,Yamato,0,0,0,,and the human Marys take note.
+Dialogue: 50,0:10:28.19,0:10:29.94,Main-207+,Yamato,0,0,0,,But where else could we go?
+Dialogue: 50,0:10:35.82,0:10:37.99,Main-207+,Beast Pirate A,0,0,0,,Sure this is where they're at?
+Dialogue: 50,0:10:37.99,0:10:39.78,Main-207+,Beast Pirate A,0,0,0,,Hard to say, since no one's been to
+Dialogue: 50,0:10:39.78,0:10:41.45,Main-207+,Beast Pirate A,0,0,0,,this cursed place in ages.
+Dialogue: 50,0:10:41.45,0:10:43.62,Main-207+,Beast Pirate C,0,0,0,,Doesn't look like anyone's\Nopened the door,
+Dialogue: 50,0:10:43.62,0:10:44.92,Main-207+,Beast Pirate A,0,0,0,,or broken in even.
+Dialogue: 50,0:10:44.92,0:10:47.33,Main-207+,Beast Pirate D,0,0,0,,Hey, we got nothing else to go on.
+Dialogue: 50,0:10:47.33,0:10:49.21,Main-207+,Beast Pirate A,0,0,0,,Let's bust in there and find out.
+Dialogue: 50,0:10:49.21,0:10:52.38,Main-207+,Beast Pirate A,0,0,0,,Kill the kid and Young Master\NYamato can be the next Shogun!
+Dialogue: 50,0:10:52.38,0:10:54.42,Main-207+,Momonosuke,0,0,0,,It sounds like they\Nsent a whole team.
+Dialogue: 50,0:10:54.42,0:10:56.97,Main-207+,Yamato,0,0,0,,And if we stay here long,\Nthey're only going to send more.
+Dialogue: 50,0:10:56.97,0:10:58.22,Main-207+,Shinobu,0,0,0,,Let's run, Yamato!
+Dialogue: 50,0:10:58.22,0:10:59.85,Main-207+,Shinobu,0,0,0,,Can you help us find a path that will
+Dialogue: 50,0:10:59.85,0:11:02.43,Main-207+,Shinobu,0,0,0,,keep Lord Momonosuke\Nout of their sights?
+Dialogue: 50,0:11:04.02,0:11:07.02,Main-207+,Beast Pirate A,0,0,0,,We know you're in there!\NCome on out!
+Dialogue: 50,0:11:07.02,0:11:09.52,Main-207+,Beast Pirate B,0,0,0,,Don't make us break the door down!
+Dialogue: 50,0:11:09.52,0:11:11.44,Main-207+,Beast Pirates,0,0,0,,One, two!
+Dialogue: 50,0:11:14.11,0:11:15.45,Main-207+,Momonosuke,0,0,0,,We have to move, now!
+Dialogue: 50,0:11:15.45,0:11:17.74,Main-207+,Momonosuke,0,0,0,,I'm sorry, Momonosuke!
+Dialogue: 50,0:11:17.74,0:11:19.74,Main-207+,Momonosuke,0,0,0,,I need you to hide in my clothes!
+Dialogue: 50,0:11:19.74,0:11:21.87,Main-207+,Momonosuke,0,0,0,,Huh? What?!
+Dialogue: 50,0:11:34.09,0:11:36.13,Main-207+,Yamato,0,0,0,,Time to go, Shinobu!
+Dialogue: 50,0:11:36.13,0:11:38.84,Main-207+,Shinobu,0,0,0,,I thought the idea was to stay\Nhidden from the enemy!
+Dialogue: 50,0:11:40.47,0:11:41.80,Main-207+,Yamato,0,0,0,,Not to worry!
+Dialogue: 50,0:11:41.80,0:11:44.68,Main-207+,Yamato,0,0,0,,We'll keep Momonosuke hidden\Ntill we knock them out!
+Dialogue: 50,0:11:47.94,0:11:49.81,Main-207+,Beast Pirates,0,0,0,,That is not what I meant at all!
+Dialogue: 50,0:11:55.53,0:11:57.82,Main-207+,Black Maria,0,0,0,,Uhh, no need to worry,\NMaster Jack,
+Dialogue: 50,0:11:57.82,0:11:59.62,Main-207+,Jack,0,0,0,,we're blocking this passage for you!
+Dialogue: 50,0:12:00.32,0:12:02.08,Main-207+,Jack,0,0,0,,You really should get some rest.
+Dialogue: 50,0:12:02.08,0:12:05.87,Main-207+,Jack,0,0,0,,Shut up! Outta my way!
+Dialogue: 50,0:12:07.25,0:12:10.50,Main-207+,Jack,0,0,0,,Are the Akazaya samurai still\Nin the Treasure Repository?
+Dialogue: 50,0:12:18.13,0:12:20.14,Main-207+,Bao Huang,0,0,0,,They sure are!
+Dialogue: 50,0:12:20.14,0:12:22.89,Main-207+,Jack,0,0,0,,Black Maria! Where are you?
+Dialogue: 50,0:12:23.43,0:12:25.60,Main-207+,Black Maria,0,0,0,,I'm still in the Banquet Hall.
+Dialogue: 50,0:12:27.10,0:12:28.94,Main-207+,Jack,0,0,0,,All right. Stay there and I'll
+Dialogue: 50,0:12:28.94,0:12:31.44,Main-207+,Jack,0,0,0,,finish off the samurai myself!
+Dialogue: 50,0:12:32.69,0:12:33.19,Main-207+,Sanji,0,0,0,,Die!
+Dialogue: 50,0:12:36.44,0:12:38.61,Main-207+,Jack,0,0,0,,Even if they're badly injured,
+Dialogue: 50,0:12:38.61,0:12:39.99,Main-207+,Jack,0,0,0,,they're strong.
+Dialogue: 50,0:12:39.99,0:12:42.82,Main-207+,Jack,0,0,0,,Too strong to fall to one\Nof the Tobi Roppo.
+Dialogue: 50,0:12:44.45,0:12:47.62,Main-207+,Jack,0,0,0,,This is my battle, understand?
+Dialogue: 50,0:12:47.62,0:12:49.21,Main-207+,Black Maria,0,0,0,,Really underestimating me,
+Dialogue: 50,0:12:49.21,0:12:50.79,Main-207+,Black Maria,0,0,0,,aren't you, Jack?
+Dialogue: 50,0:12:56.67,0:13:00.93,Main-207+,Black Maria,0,0,0,,But that's fine.\NIt works out this time.
+Dialogue: 50,0:13:08.27,0:13:11.98,Main-207+,Black Maria,0,0,0,,The prey here is far\Nmore interesting.
+Dialogue: 50,0:13:14.73,0:13:17.61,Main-207+,Brook,0,0,0,,What is that thing? A weapon?
+Dialogue: 50,0:13:20.65,0:13:23.91,Main-207+,Black Maria,0,0,0,,It won't be long now, Nico Robin.
+Dialogue: 50,0:13:23.91,0:13:26.20,Main-207+,Black Maria,0,0,0,,Soon, you'll belong to Kaido.
+Dialogue: 50,0:13:27.62,0:13:29.62,Main-207+,Black Maria,0,0,0,,I'll make sure of that.
+Dialogue: 50,0:13:30.87,0:13:34.29,Main-207+,Robin,0,0,0,,Not likely.\NYou'd have to kill me first.
+Dialogue: 50,0:13:35.54,0:13:37.00,Thoughts-207+,Brook,0,0,0,,She's so cool!
+Dialogue: 50,0:13:50.89,0:13:54.48,Main-207+,Perospero,0,0,0,,Candy Maiden!
+Dialogue: 50,0:14:02.40,0:14:05.87,Main-207+,Perospero,0,0,0,,A splendid effort,\Nwarriors of the full moon.
+Dialogue: 50,0:14:01.90,0:14:02.40,Main-207+,Perospero,0,0,0,,A splendid effort,\Nwarriors of the full moon.
+Dialogue: 50,0:14:06.87,0:14:08.97,Main-207+,Perospero,0,0,0,,Candy Armor!
+Dialogue: 50,0:14:13.50,0:14:15.75,Main-207+,Perospero,0,0,0,,A pity your power is lickity-limited
+Dialogue: 50,0:14:15.75,0:14:17.96,Main-207+,Perospero,0,0,0,,by the whims of the weather!
+Dialogue: 50,0:14:18.59,0:14:20.26,Main-207+,Perospero,0,0,0,,It's melting!
+Dialogue: 50,0:14:29.04,0:14:33.85,Flashbacks-207+,Pedro,0,0,0,,{\t(3580,4810,1,\3c&HFFFFFF&\4c&HFFFFFF&)}Listen! You-gara\Nmust keep moving forward!
+Dialogue: 50,0:14:34.14,0:14:34.52,Main-207+,Perospero,0,0,0,,I won't stop till I avenge Pedro!
+Dialogue: 50,0:14:34.52,0:14:35.92,Main-207+,Perospero,0,0,0,,I can't die.
+Dialogue: 50,0:14:41.98,0:14:43.99,Main-207+,Perospero,0,0,0,,What are you avenging, girl?
+Dialogue: 50,0:14:43.99,0:14:47.37,Main-207+,Perospero,0,0,0,,This is war! Pedro\Nwas prepared to die!
+Dialogue: 50,0:14:48.20,0:14:51.70,Main-207+,Perospero,0,0,0,,Why did you come to Big Mom's\Nterritory in the first place?
+Dialogue: 50,0:14:51.70,0:14:55.00,Main-207+,Perospero,0,0,0,,'Cause it sure as hell\Nwasn't for a lickity-picnic!
+Dialogue: 50,0:14:55.75,0:14:58.54,Main-207+,Perospero,0,0,0,,If you wanna live that bad,\Nyou should stay home!
+Dialogue: 50,0:14:58.54,0:15:01.34,Main-207+,Perospero,0,0,0,,Go frolicking in the damned forest!
+Dialogue: 50,0:15:07.39,0:15:10.51,Main-207+,Perospero,0,0,0,,Your days of playing\Npirate are over, bunny.
+Dialogue: 50,0:15:13.48,0:15:15.02,Main-207+,Perospero,0,0,0,,All right.
+Dialogue: 50,0:15:15.02,0:15:17.10,Main-207+,Perospero,0,0,0,,I'm not fond of this lickity-alliance
+Dialogue: 50,0:15:17.10,0:15:19.48,Main-207+,Perospero,0,0,0,,with the Beast Pirates, but oh well!
+Dialogue: 50,0:15:19.48,0:15:22.98,Main-207+,Perospero,0,0,0,,If that's what Mama decided,\NI have no choice.
+Dialogue: 50,0:15:22.98,0:15:25.45,Main-207+,Perospero,0,0,0,,Besides, it's a good\Nchance to teach those
+Dialogue: 50,0:15:25.45,0:15:28.91,Main-207+,Perospero,0,0,0,,Worst Generation punks\Na lickity-lesson!
+Dialogue: 50,0:15:35.75,0:15:37.87,Main-207+,Bao Huang,0,0,0,,And they're running!
+Dialogue: 50,0:15:37.87,0:15:41.00,Main-207+,Bao Huang,0,0,0,,The enemy leader Momonosuke\Nis getting away!
+Dialogue: 50,0:15:41.00,0:15:46.30,Main-207+,Bao Huang,0,0,0,,If nobody stops him,\Nthere's gonna be trouble!
+Dialogue: 50,0:15:56.81,0:16:00.27,Main-207+,Bao Huang,0,0,0,,They must be hiding\NMomonosuke somehow!
+Dialogue: 50,0:16:00.27,0:16:02.73,Main-207+,Bao Huang,0,0,0,,I haven't been able to spot him yet,
+Dialogue: 50,0:16:02.73,0:16:04.61,Main-207+,Bao Huang,0,0,0,,but Momonosuke is there
+Dialogue: 50,0:16:04.61,0:16:07.36,Main-207+,Bao Huang,0,0,0,,He's with Young Master\NYamato and the kunoichi!
+Dialogue: 50,0:16:07.36,0:16:07.78,Main-207+,Bao Huang,0,0,0,,with Young Master Yamato\Nand the kunoichi.
+Dialogue: 50,0:16:07.78,0:16:08.99,Main-207+,Bao Huang,0,0,0,,I know it!
+Dialogue: 50,0:16:19.71,0:16:20.79,Thoughts-207+,Momonosuke,0,0,0,,It's cramped and difficult
+Dialogue: 50,0:16:20.79,0:16:23.59,Thoughts-207+,Momonosuke,0,0,0,,to breathe in here,\Nbut never mind that!
+Dialogue: 50,0:16:23.59,0:16:26.30,Thoughts-207+,Momonosuke,0,0,0,,For some reason,\Neven though my life is danger,
+Dialogue: 50,0:16:26.30,0:16:28.13,Thoughts-207+,Momonosuke,0,0,0,,I feel like I'm in heaven!
+Dialogue: 50,0:16:36.22,0:16:38.48,Main-207+,Yamato,0,0,0,,Quick, Shinobu, this way!
+Dialogue: 50,0:16:39.23,0:16:40.69,Main-207+,Shinobu,0,0,0,,Curses! They keep coming!
+Dialogue: 50,0:16:44.69,0:16:46.48,Main-207+,Shinobu,0,0,0,,Can you take us\Nsomewhere else, please?
+Dialogue: 50,0:16:46.48,0:16:47.94,Main-207+,Shinobu,0,0,0,,We need to get out of sight!
+Dialogue: 50,0:16:47.94,0:16:49.36,Main-207+,Yamato,0,0,0,,It's under control!
+Dialogue: 50,0:16:49.36,0:16:51.86,Main-207+,Yamato,0,0,0,,They can't see us once\Nthey're unconscious, you know!
+Dialogue: 50,0:16:51.86,0:16:53.62,Main-207+,Yamato,0,0,0,,If we could find a place to hide,
+Dialogue: 50,0:16:53.62,0:16:56.41,Main-207+,Yamato,0,0,0,,then they would never\Nsee us in the first place!
+Dialogue: 50,0:17:00.00,0:17:02.54,Main-207+,Bao Huang,0,0,0,,{\i1}Did you get that, everybody?{\i0}
+Dialogue: 50,0:17:13.26,0:17:14.97,Main-207+,Sanji,0,0,0,,Another broadcast, huh?
+Dialogue: 50,0:17:14.97,0:17:17.27,Main-207+,Sanji,0,0,0,,Now they're going after\NMomo and Shinobu.
+Dialogue: 50,0:17:18.48,0:17:21.69,Main-207+,Sanji,0,0,0,,But who is "Yamato"?\NWell, whatever.
+Dialogue: 50,0:17:22.40,0:17:25.44,Main-207+,Sanji,0,0,0,,Hey! Where is the Forbidden\NStorehouse?
+Dialogue: 50,0:17:25.44,0:17:26.98,Main-207+,Beast Pirate A,0,0,0,,I'll never tell you!
+Dialogue: 50,0:17:28.28,0:17:28.94,Main-207+,Beast Pirate A,0,0,0,,Yeah?
+Dialogue: 50,0:17:29.24,0:17:32.91,Main-207+,Beast Pirate A,0,0,0,,Uh, the front of the Skull Dome.
+Dialogue: 50,0:17:32.91,0:17:35.03,Main-207+,Beast Pirate A,0,0,0,,It's right near the front entrance.
+Dialogue: 50,0:17:37.04,0:17:40.62,Main-207+,Sanji,0,0,0,,Kin'emon's group should be\Nat the back of the castle tower.
+Dialogue: 50,0:17:40.62,0:17:43.46,Main-207+,Sanji,0,0,0,,What a pain.\NThat's the opposite way.
+Dialogue: 50,0:17:44.83,0:17:47.80,Main-207+,Sanji,0,0,0,,Kin'emon and the others\Nare injured from fighting Kaido.
+Dialogue: 50,0:17:48.42,0:17:51.47,Main-207+,Sanji,0,0,0,,Momo and Shinobu\Nare being chased by Gifters.
+Dialogue: 50,0:17:51.84,0:17:54.05,Main-207+,Sanji,0,0,0,,I don't know who needs me more!
+Dialogue: 50,0:17:55.34,0:17:57.39,Main-207+,Sanji,0,0,0,,How do I decide?
+Dialogue: 50,0:18:01.68,0:18:03.52,Main-207+,Sanji,0,0,0,,No time to think about it!
+Dialogue: 50,0:18:03.52,0:18:04.60,Main-207+,Sanji,0,0,0,,Let's see.
+Dialogue: 50,0:18:04.60,0:18:07.65,Main-207+,Sanji,0,0,0,,Whoever needs me the most\Nhas got to be this way!
+Dialogue: 50,0:18:20.54,0:18:21.83,Main-207+,Kojuro,0,0,0,,I can't.
+Dialogue: 50,0:18:29.13,0:18:32.26,Main-207+,Kojuro,0,0,0,,This blue flame\Ndraws out my strength,
+Dialogue: 50,0:18:32.26,0:18:33.92,Main-207+,Kojuro,0,0,0,,but it's all spent.
+Dialogue: 50,0:18:36.47,0:18:38.14,Main-207+,Kojuro,0,0,0,,There's nothing left.
+Dialogue: 50,0:18:41.98,0:18:43.10,Main-207+,Dotaku,0,0,0,,Keep fighting!
+Dialogue: 50,0:18:43.10,0:18:45.35,Main-207+,Dotaku,0,0,0,,Dig deeper than\Nyou ever have before!
+Dialogue: 50,0:18:45.35,0:18:48.23,Main-207+,Dotaku,0,0,0,,If you don't, the next time\Nyou turn into an Ice Oni,
+Dialogue: 50,0:18:48.23,0:18:50.28,Main-207+,Dotaku,0,0,0,,you'll run wild till you die!
+Dialogue: 50,0:18:52.78,0:18:55.53,Main-207+,Hyogoro,0,0,0,,This is no time\Nto despair, young man.
+Dialogue: 50,0:18:55.53,0:18:58.24,Main-207+,Hyogoro,0,0,0,,Stand up and show some courage.
+Dialogue: 50,0:18:59.45,0:19:02.37,Main-207+,Hyogoro,0,0,0,,Mister Raccoon is enduring\Nthe same pain as you,
+Dialogue: 50,0:19:02.37,0:19:04.83,Main-207+,Hyogoro,0,0,0,,but he's still working\Non those antidotes.
+Dialogue: 50,0:19:04.83,0:19:07.08,Main-207+,Hyogoro,0,0,0,,We can't give up before he does.
+Dialogue: 50,0:19:08.21,0:19:11.50,Main-207+,Kojuro,0,0,0,,Boss? What happened to you?
+Dialogue: 50,0:19:15.34,0:19:18.47,Main-207+,Hyogoro,0,0,0,,I've still got some fight left,\Neven if I'm old!
+Dialogue: 50,0:19:21.81,0:19:24.31,Main-207+,Hyogoro,0,0,0,,A true samurai fights to the end!
+Dialogue: 50,0:19:24.31,0:19:27.65,Main-207+,Hyogoro,0,0,0,,Stand back.\NI'll show you how it's done!
+Dialogue: 50,0:19:31.61,0:19:32.40,Main-207+,Goon #5,0,0,0,,Help, Apoo!
+Dialogue: 50,0:19:32.40,0:19:34.74,Main-207+,Goon #5,0,0,0,,Please, we can't win without you!
+Dialogue: 50,0:19:34.74,0:19:35.99,Main-207+,Goon #5,0,0,0,,The antibody is right there,
+Dialogue: 50,0:19:35.99,0:19:37.70,Main-207+,Goon #5,0,0,0,,but we can't break\Nthrough their defense
+Dialogue: 50,0:19:37.70,0:19:39.57,Main-207+,Goon #5,0,0,0,,no matter what we try!
+Dialogue: 50,0:19:39.57,0:19:41.58,Main-207+,Beast Pirate A,0,0,0,,We're all going to die at this rate!
+Dialogue: 50,0:19:41.58,0:19:44.16,Main-207+,Beast Pirate A,0,0,0,,But why? We're\Non Master Queen's side!
+Dialogue: 50,0:19:44.58,0:19:46.33,Main-207+,Apoo,0,0,0,,No point in whining about it.
+Dialogue: 50,0:19:46.33,0:19:48.04,Main-207+,Apoo,0,0,0,,He doesn't give a damn.
+Dialogue: 50,0:19:48.04,0:19:49.08,Main-207+,Apoo,0,0,0,,We're so close!
+Dialogue: 50,0:19:49.08,0:19:51.25,Main-207+,Apoo,0,0,0,,All we gotta do is kill\None measly raccoon
+Dialogue: 50,0:19:51.25,0:19:53.88,Main-207+,Apoo,0,0,0,,and the antibody is ours!
+Dialogue: 50,0:19:53.88,0:19:55.13,Main-207+,Apoo,0,0,0,,Damn it, Drake!
+Dialogue: 50,0:19:55.46,0:19:58.64,Main-207+,Apoo,0,0,0,,This is all your fault,\Nyou stinkin' traitor!
+Dialogue: 50,0:19:59.18,0:20:01.01,Main-207+,Apoo,0,0,0,,Stop pretending you're\Nsome kinda hero!
+Dialogue: 50,0:20:02.22,0:20:03.72,Main-207+,Daikoku,0,0,0,,Drake isn't the only problem
+Dialogue: 50,0:20:03.72,0:20:05.93,Main-207+,Daikoku,0,0,0,,we're dealing with right now.
+Dialogue: 50,0:20:05.93,0:20:08.31,Main-207+,Daikoku,0,0,0,,The withered old man\Ngot his strength back!
+Dialogue: 50,0:20:08.31,0:20:10.56,Main-207+,Daikoku,0,0,0,,Don't ask me how\Nhe pulled that one off!
+Dialogue: 50,0:20:11.94,0:20:14.11,Main-207+,Daikoku,0,0,0,,Everyone in Wano either respected
+Dialogue: 50,0:20:14.11,0:20:16.03,Main-207+,Daikoku,0,0,0,,{\fad(0,523)}or feared this man.
+Dialogue: 50,0:20:16.78,0:20:18.11,Main-207+,Daikoku,0,0,0,,Hyogoro the Flower.
+Dialogue: 50,0:20:20.62,0:20:23.45,Main-207+,Daikoku,0,0,0,,That's an iron-tight defense\Nif I've ever seen one.
+Dialogue: 50,0:20:23.45,0:20:25.62,Main-207+,Daikoku,0,0,0,,We're not getting anywhere\Nnear that raccoon
+Dialogue: 50,0:20:25.62,0:20:27.66,Main-207+,Daikoku,0,0,0,,with both of them guarding him.
+Dialogue: 50,0:20:28.62,0:20:30.21,Main-207+,Henzo,0,0,0,,What happened to Hyogoro?
+Dialogue: 50,0:20:30.21,0:20:32.75,Main-207+,Henzo,0,0,0,,He was just a little old\Nman a second ago!
+Dialogue: 50,0:20:33.34,0:20:35.55,Main-207+,Henzo,0,0,0,,That's what he looked\Nlike back in his prime,
+Dialogue: 50,0:20:35.55,0:20:38.72,Main-207+,Henzo,0,0,0,,when Kaido was pounding down\Nhis door, trying to recruit him!
+Dialogue: 50,0:20:41.51,0:20:42.80,Main-207+,Hyogoro,0,0,0,,I can't stop shaking!
+Dialogue: 50,0:20:43.30,0:20:46.27,Main-207+,Cho,0,0,0,,Are you all right, Boss?\NIt's still you in there?
+Dialogue: 50,0:20:47.06,0:20:51.56,Main-207+,Hyogoro,0,0,0,,Yes. I can feel the chill,\Nbut that's fine!
+Dialogue: 50,0:20:52.02,0:20:55.52,Main-207+,Hyogoro,0,0,0,,My mind is sharp\Nand my body is ready!
+Dialogue: 50,0:20:57.40,0:21:00.82,Main-207+,Hyogoro,0,0,0,,The virus got me,\Nbut not how I expected.
+Dialogue: 50,0:21:00.82,0:21:02.95,Main-207+,Hyogoro,0,0,0,,It's drawn out all my strength.
+Dialogue: 50,0:21:02.95,0:21:06.24,Main-207+,Hyogoro,0,0,0,,Down to the last inch of my life!
+Dialogue: 50,0:21:08.54,0:21:10.79,Main-207+,Hyogoro,0,0,0,,If that's what it's come to, fine.
+Dialogue: 50,0:21:12.21,0:21:16.21,Main-207+,Hyogoro,0,0,0,,I can put this final burst\Nof power to good use.
+Dialogue: 50,0:21:20.93,0:21:24.01,Main-207+,Hyogoro,0,0,0,,In exchange for this life that I give,
+Dialogue: 50,0:21:24.01,0:21:26.97,Main-207+,Hyogoro,0,0,0,,I'll cut down all of their\Nstrongest fighters.
+Dialogue: 50,0:21:29.60,0:21:31.98,Main-207+,Hyogoro,0,0,0,,Now, come at me if you dare!
+Dialogue: 50,0:21:34.36,0:21:36.61,Main-207+,Hyogoro,0,0,0,,Friends, listen closely.
+Dialogue: 50,0:21:36.61,0:21:38.53,Main-207+,All,0,0,0,,{\q2}– Yes, we're ready, Boss!\N– Yes, we're ready, Boss!
+Dialogue: 50,0:21:42.78,0:21:46.78,Main-207+,Hyogoro,0,0,0,,Win or lose, I can tell\NI don't have much time left.
+Dialogue: 50,0:21:49.00,0:21:51.12,Main-207+,Hyogoro,0,0,0,,There's a chance\NMister Raccoon's cure
+Dialogue: 50,0:21:51.12,0:21:53.04,Main-207+,Hyogoro,0,0,0,,won't make it to me in time.
+Dialogue: 50,0:21:53.04,0:21:55.96,Main-207+,Hyogoro,0,0,0,,In other words,\NI might turn into an Ice Oni.
+Dialogue: 50,0:21:56.71,0:21:58.38,Main-207+,Hyogoro,0,0,0,,We can't have that.
+Dialogue: 50,0:21:59.34,0:22:04.09,Main-207+,Hyogoro,0,0,0,,If it happens, cut me down\Nwithout hesitation.
+Dialogue: 50,0:22:05.55,0:22:07.18,Main-207+,Hyogoro,0,0,0,,That's the only way.
+Dialogue: 50,0:22:07.51,0:22:10.52,Main-207+,Hyogoro,0,0,0,,Otherwise, I'll go after you all,
+Dialogue: 50,0:22:10.52,0:22:12.64,Main-207+,Hyogoro,0,0,0,,attacking like a wild animal.
+Dialogue: 50,0:22:12.64,0:22:16.11,Main-207+,Hyogoro,0,0,0,,And I won't stop until\Nyou're dead at my feet.
+Dialogue: 50,0:22:17.06,0:22:18.36,Main-207+,Yatappe,0,0,0,,I could never.
+Dialogue: 50,0:22:18.36,0:22:21.15,Main-207+,Cho,0,0,0,,We must. And we must\Ndo it the instant
+Dialogue: 50,0:22:21.15,0:22:23.45,Main-207+,Cho,0,0,0,,he begins to lose himself\Nto the plague.
+Dialogue: 50,0:22:25.70,0:22:28.37,Main-207+,Cho,0,0,0,,If he becomes an oni,\Nhe'll be unstoppable.
+Dialogue: 50,0:22:33.71,0:22:35.54,Main-207+,Hyogoro,0,0,0,,I'm counting on you.
+Dialogue: 50,0:22:36.79,0:22:39.09,Main-207+,Hotei,0,0,0,,Don't worry, we'll handle him.
+Dialogue: 50,0:22:39.09,0:22:41.09,Main-207+,Hotei,0,0,0,,We have a reputation to uphold.
+Dialogue: 50,0:22:41.09,0:22:43.63,Main-207+,Hotei,0,0,0,,We were the Mimawari-gumi,\Nafter all.
+Dialogue: 50,0:22:45.05,0:22:47.80,Main-207+,Hotei,0,0,0,,As for your tales of glory.
+Dialogue: 50,0:22:47.80,0:22:50.18,Main-207+,Hotei,0,0,0,,We'll consign them\Nto the pages of history.
+Dialogue: 50,0:22:50.18,0:22:50.68,Main-207+,Hotei,0,0,0,,Move it or die! Here we come!
+Dialogue: 50,0:22:51.06,0:22:53.73,Main-207+,Hotei,0,0,0,,Move it or die!
+Dialogue: 50,0:22:53.73,0:22:56.06,Main-207+,Hotei,0,0,0,,Here we come!
+Dialogue: 50,0:23:14.62,0:23:16.54,Main-207+,Hyogoro,0,0,0,,{\fad(150,150)}One Sword Style of the Flower!
+Dialogue: 50,0:23:31.18,0:23:33.18,Main-207+,Hyogoro,0,0,0,,{\fad(150,0)}Special Technique.
+Dialogue: 50,0:23:40.27,0:23:44.61,Main-207+,Hyogoro,0,0,0,,{\fad(150,150)}Flaming Hair of Holy Rage!
+Dialogue: 50,0:24:06.17,0:24:09.30,Main-207+,Apoo,0,0,0,,Everyone attack at once!\NLet's go!
+Dialogue: 50,0:24:18.69,0:24:19.81,Thoughts-207+,Hyogoro,0,0,0,,It's funny, Oden.
+Dialogue: 50,0:24:23.52,0:24:26.03,Thoughts-207+,Hyogoro,0,0,0,,I always think of what\Ncould have been.
+Dialogue: 50,0:24:30.41,0:24:31.53,Thoughts-207+,Hyogoro,0,0,0,,I can't help but wonder
+Dialogue: 50,0:24:31.53,0:24:33.45,Thoughts-207+,Hyogoro,0,0,0,,if we might have beaten Kaido,
+Dialogue: 50,0:24:33.45,0:24:36.08,Thoughts-207+,Hyogoro,0,0,0,,if we'd challenged him\Nback when I was young.
+Dialogue: 50,0:24:48.80,0:24:51.59,Thoughts-207+,Hyogoro,0,0,0,,But there's no need for regrets.
+Dialogue: 50,0:24:52.14,0:24:55.26,Thoughts-207+,Hyogoro,0,0,0,,Kin'emon and the others\Nhave executed a perfect raid!
+Dialogue: 50,0:24:57.93,0:25:00.73,Thoughts-207+,Hyogoro,0,0,0,,And I met a fascinating man.
+Dialogue: 50,0:25:00.73,0:25:03.44,Thoughts-207+,Hyogoro,0,0,0,,One who became my\Ndisciple, in a sense.
+Dialogue: 50,0:25:11.36,0:25:13.37,Flashbacks-207+,Hyogoro,0,0,0,,Listen, Mister Straw Hat.
+Dialogue: 50,0:25:13.37,0:25:16.29,Flashbacks-207+,Hyogoro,0,0,0,,You have much more\Npotential to unlock.
+Dialogue: 50,0:25:16.29,0:25:19.04,Flashbacks-207+,Hyogoro,0,0,0,,I'm certain that you'll see it in time.
+Dialogue: 50,0:25:19.50,0:25:22.67,Flashbacks-207+,Hyogoro,0,0,0,,Remember, in the midst of danger
+Dialogue: 50,0:25:23.96,0:25:26.17,Flashbacks-207+,Hyogoro,0,0,0,,is when true power blossoms!
+Dialogue: 50,0:25:33.14,0:25:36.14,Flashbacks-207+,Hyogoro,0,0,0,,If we team up, we can win this.
+Dialogue: 50,0:25:39.98,0:25:40.77,Flashbacks-207+,Luffy,0,0,0,,'Course we can!
+Dialogue: 50,0:25:40.77,0:25:44.15,Flashbacks-207+,Luffy,0,0,0,,I can punch through anything\Nnow that you've taught me Ryuo!
+Dialogue: 50,0:25:44.16,0:25:47.62,Flashbacks-207+,Luffy,0,0,0,,{\t(2467,3990,1,\3c&HFFFFFF&\4c&HFFFFFF&)}This time I'll kick Kaido's sorry ass!
+Dialogue: 50,0:25:49.78,0:25:52.82,Thoughts-207+,Hyogoro,0,0,0,,Those were words\Nof unshakeable conviction,
+Dialogue: 50,0:25:52.82,0:25:54.82,Thoughts-207+,Hyogoro,0,0,0,,and I still believe them.
+Dialogue: 50,0:25:54.82,0:25:59.37,Thoughts-207+,Hyogoro,0,0,0,,He'll achieve mastery\Nof Ryuo and become stronger.
+Dialogue: 50,0:26:00.12,0:26:02.08,Thoughts-207+,Hyogoro,0,0,0,,Kaido will fall!
+Dialogue: 50,0:26:02.92,0:26:05.04,Thoughts-207+,Hyogoro,0,0,0,,Your dream yet lives, Oden.
+Dialogue: 50,0:26:10.13,0:26:13.80,Thoughts-207+,Hyogoro,0,0,0,,The Land of Wano will be reborn.
+Dialogue: 50,0:26:13.80,0:26:16.89,Thoughts-207+,Hyogoro,0,0,0,,A new dawn will come at last!
+Dialogue: 50,0:26:18.85,0:26:20.48,Main-207+,Queen,0,0,0,,Aw hell no!
+Dialogue: 50,0:26:20.48,0:26:22.39,Main-207+,Queen,0,0,0,,He's gonna wipe out the whole floor!
+Dialogue: 50,0:26:25.52,0:26:26.44,Main-207+,Queen,0,0,0,,Huh?
+Dialogue: 50,0:26:26.94,0:26:30.11,Main-207+,Queen,0,0,0,,Suck on this, you old fart!
+Dialogue: 50,0:26:31.53,0:26:32.61,Main-207+,Marco,0,0,0,,{\fad(150,150)}Phoenix Brand!
+Dialogue: 50,0:26:41.08,0:26:43.00,Main-207+,Marco,0,0,0,,He's not your only enemy here!
+Dialogue: 50,0:26:43.00,0:26:44.46,Main-207+,Marco,0,0,0,,Watch your back!
+Dialogue: 50,0:26:46.63,0:26:48.17,Main-207+,Queen,0,0,0,,Marco!\NThe hell did you do to me?
+Dialogue: 50,0:26:48.17,0:26:50.25,Main-207+,Queen,0,0,0,,What the hell did you do to me?
+Dialogue: 50,0:26:50.25,0:26:51.92,Main-207+,Queen,0,0,0,,Was that a shockwave?
+Dialogue: 50,0:26:52.76,0:26:54.97,Main-207+,Marco,0,0,0,,I dunno, keep fighting\Nme and maybe you'll find out!
+Dialogue: 50,0:26:54.97,0:26:58.05,Main-207+,Marco,0,0,0,,You won't lay a finger on those\Nsamurai on my watch.
+Dialogue: 50,0:26:58.05,0:27:00.85,Main-207+,Marco,0,0,0,,If you want my head,\Nyou'd better get to chopping!
+Dialogue: 50,0:27:00.85,0:27:03.52,Main-207+,Queen,0,0,0,,You wanna jump in the frying pan?
+Dialogue: 50,0:27:03.52,0:27:06.19,Main-207+,Queen,0,0,0,,Fine, help yourself!
+Dialogue: 50,0:27:07.60,0:27:10.61,Main-207+,Queen,0,0,0,,Go to hell, you stupid chicken!
+Dialogue: 50,0:27:27.50,0:27:28.96,Main-207+,Marco,0,0,0,,{\fad(150,150)}Bluebird!
+Dialogue: 50,0:27:51.73,0:27:54.94,Main-207+,Queen,0,0,0,,You bastard.\NYou've had enough fun.
+Dialogue: 50,0:27:54.94,0:27:57.28,Main-207+,Queen,0,0,0,,I'm putting you down!
+Dialogue: 50,0:27:57.28,0:27:59.95,Main-207+,Queen,0,0,0,,I'll use your feathers\Nto pick my teeth.
+Dialogue: 50,0:28:02.03,0:28:05.20,Main-207+,Marco,0,0,0,,{\fad(150,150)}Crane Talons!
+Dialogue: 50,0:28:19.51,0:28:21.14,Main-207+,Marco,0,0,0,,This ain't easy!
+Dialogue: 50,0:28:21.14,0:28:23.60,Main-207+,Marco,0,0,0,,Both these guys have bounties\Nworth over a billion.
+Dialogue: 50,0:28:23.60,0:28:26.73,Main-207+,Marco,0,0,0,,There's a limit to how long\NI can keep holding them off!
+Dialogue: 50,0:28:32.65,0:28:34.78,Main-207+,Queen,0,0,0,,You're gonna pay!
+Dialogue: 50,0:28:47.54,0:28:49.37,Main-207+,Marco,0,0,0,,You better hurry, Raccoon!
+Dialogue: 50,0:28:53.63,0:28:55.55,Main-207+,Perospero,0,0,0,,Hot lickity-damn.
+Dialogue: 50,0:28:55.55,0:28:58.47,Main-207+,Perospero,0,0,0,,Why, I do believe\Nthat's Marco over there.
+Dialogue: 50,0:28:59.30,0:29:01.97,Main-207+,Perospero,0,0,0,,Lickity-looks like\Nhe's seen better days!
+Dialogue: 50,0:29:06.22,0:29:07.81,Main-207+,Samurai,0,0,0,,They're turning back into oni,
+Dialogue: 50,0:29:07.81,0:29:09.35,Main-207+,Samurai,0,0,0,,one after another!
+Dialogue: 50,0:29:11.98,0:29:13.69,Main-207+,Samurai,0,0,0,,The fire went away!
+Dialogue: 50,0:29:24.41,0:29:26.70,Main-207+,Hyogoro,0,0,0,,Do it! I'm not afraid!
+Dialogue: 50,0:29:35.54,0:29:36.04,Main-207+,Hyogoro,0,0,0,,This is a blessing.\NA parting gift, you might say.
+Dialogue: 50,0:29:36.04,0:29:39.84,Main-207+,Hyogoro,0,0,0,,This is a blessing.\NA parting gift, you might say.
+Dialogue: 50,0:29:39.84,0:29:43.68,Main-207+,Hyogoro,0,0,0,,I thought that all I had left\Nto do was wait for death,
+Dialogue: 50,0:29:43.68,0:29:45.60,Main-207+,Hyogoro,0,0,0,,and yet I came this far.
+Dialogue: 50,0:29:52.14,0:29:53.65,Main-207+,Hyogoro,0,0,0,,But this is enough.
+Dialogue: 50,0:29:53.65,0:29:57.36,Main-207+,Hyogoro,0,0,0,,I won't put your lives at risk\Nbecause I was careless.
+Dialogue: 50,0:29:57.36,0:30:00.61,Main-207+,Hyogoro,0,0,0,,I'm sorry to give you\Nsuch a grisly task,
+Dialogue: 50,0:30:00.61,0:30:02.95,Main-207+,Hyogoro,0,0,0,,but please do this for me.
+Dialogue: 50,0:30:12.08,0:30:15.50,Thoughts-207+,Hyogoro,0,0,0,,I leave Wano's future in your hands.
+Dialogue: 50,0:30:16.84,0:30:20.13,Thoughts-207+,Hyogoro,0,0,0,,So ends Hyogoro the Flower.
+Dialogue: 50,0:30:23.30,0:30:28.10,Thoughts-207+,Hyogoro,0,0,0,,I have no regrets.\NI am at peace.
 Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
 Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
 Dialogue: 0,0:01:30.03,0:01:35.95,Captions-207+,,0,0,0,,{\an7\blur1\bord0\c&HF8F8F8&\p1\pos(1236.82,-225.61)\clip(m 1432 497 b 1432 497 1431.4 486 1431.4 486 1431.4 486 1431.9 470 1431.9 470 1431.9 470 1431.1 463 1431.1 463 1431.1 463 1431.7 440 1431.7 440 1431.7 440 1430.3 411 1430.3 411 1430.3 411 1430.3 400 1430.3 400 1430.3 400 1431.1 391 1431.1 391 1431.1 391 1431.1 370 1431.1 370 1431.1 370 1430.1 353 1430.1 353 1430.1 353 1430.1 340 1430.1 340 1430.1 340 1431 333.7 1431 333.7 1431 333.7 1430.4 326 1430.4 326 1430.4 326 1430.4 315 1430.4 315 1430.4 315 1430.4 304 1430.4 304 1430.4 304 1430.4 295 1430.4 295 1430.4 295 1432.5 274 1432.5 274 1432.5 274 1431.2 266.3 1431.2 266.3 1431.2 266.3 1431.9 253 1431.9 253 1431.9 253 1430.4 245 1430.4 245 1431.1 251.2 1430.2 224.6 1430.4 230 1430.4 230 1431.4 222 1431.4 222 1431.4 222 1430.4 206 1430.4 206 1430.4 206 1430.4 193 1430.4 193 1430.4 193 1429.4 185 1429.4 185 1429.4 185 1429.4 174 1429.4 174 1429.2 172.5 1429.1 169.6 1429.4 168.2 1431.2 164.4 1442.2 158.8 1446 156.7 1452.3 153.3 1452.3 151.9 1457 148.7 1461.9 145.3 1465.8 144 1470.9 139.5 1470.9 139.5 1477.8 132.7 1477.8 132.7 1477.8 132.7 1486.8 124.7 1486.8 124.7 1486.8 124.7 1502.5 106.8 1502.5 106.8 1505.4 102.9 1510.6 90.4 1514.2 88.7 1517.2 87.4 1531 88.7 1535 88.7 1535 88.7 1546 88.1 1546 88.1 1546 88.1 1585 88.1 1585 88.1 1585 88.1 1595 88.1 1595 88.1 1595 88.1 1603 87.3 1603 87.3 1603 87.3 1610 87.3 1610 87.3 1610 87.3 1617 87.3 1617 87.3 1617 87.3 1636 87.3 1636 87.3 1636 87.3 1654 87.3 1654 87.3 1654 87.3 1661 87.3 1661 87.3 1661 87.3 1679 87.3 1679 87.3 1679 87.3 1688 87.3 1688 87.3 1688 87.3 1710 87.3 1710 87.3 1710 87.3 1722 87.3 1722 87.3 1722 87.3 1729 87.3 1729 87.3 1729 87.3 1746 87.3 1746 87.3 1749.9 87.5 1755.3 86.1 1758.9 88.2 1761.7 89.9 1764.5 98.6 1766.4 102 1769 106.8 1779.7 122.8 1783.2 126.6 1790.9 134.8 1803.5 145.8 1813.7 150.4 1813.7 150.4 1819 151.9 1819 151.9 1825.7 154.3 1832.9 156.6 1839 160 1839 160 1838.4 171 1838.4 171 1838.4 171 1839.5 178 1839.5 178 1839.5 178 1839 188 1839 188 1839 188 1839.8 201 1839.8 201 1840.1 204.8 1839.3 206.6 1839.2 210 1839.2 210 1839.2 218 1839.2 218 1839.2 218 1838.4 226 1838.4 226 1838.4 226 1838.4 232 1838.4 232 1838.4 232 1838.4 245 1838.4 245 1838.4 245 1838.4 253 1838.4 253 1838.4 253 1836.5 291 1836.5 291 1836.5 291 1837.5 302 1837.5 302 1837.5 302 1835.9 318.4 1835.9 318.4 1835.9 318.4 1836.7 326 1836.7 326 1836.7 326 1835.5 347 1835.5 347 1835.5 347 1835.5 358 1835.5 358 1835.5 358 1835.5 364 1835.5 364 1835.5 364 1834.1 386 1834.1 386 1834.1 386 1835.6 399 1835.6 399 1835.6 399 1835.6 411 1835.6 411 1835.6 411 1834.5 417 1834.5 417 1834.5 417 1835.5 431 1835.5 431 1835.5 431 1834.8 436 1834.8 436 1834.8 436 1834.8 442 1834.8 442 1834.8 442 1834.8 452 1834.8 452 1834.8 452 1834.8 459 1834.8 459 1834.8 459 1834.8 465 1834.8 465 1834.3 473.1 1835 481.2 1837 489 1831.6 491.5 1830.7 490.6 1827 492.3 1817.1 496.8 1796.6 508.6 1788.3 515.2 1788.3 515.2 1773.1 530.2 1773.1 530.2 1773.1 530.2 1765.4 536.5 1765.4 536.5 1762.7 539.4 1763.5 541.9 1762.3 544.8 1762.3 544.8 1759.1 550.1 1759.1 550.1 1757.4 553.4 1757.3 557.8 1753.7 560 1751.4 561.3 1738.5 561 1735 561.1 1735 561.1 1726 561.9 1726 561.9 1726 561.9 1719.7 561.1 1719.7 561.1 1719.7 561.1 1710 562.3 1710 562.3 1710 562.3 1691 561.7 1691 561.7 1691 561.7 1682 561.7 1682 561.7 1682 561.7 1676 561.7 1676 561.7 1673.1 561.6 1672 560.6 1667 560.7 1667 560.7 1648 562 1648 562 1648 562 1637 561.2 1637 561.2 1637 561.2 1624 562 1624 562 1624 562 1609 560.9 1609 560.9 1609 560.9 1594 561.7 1594 561.7 1594 561.7 1582 560.6 1582 560.6 1582 560.6 1553 561.8 1553 561.8 1553 561.8 1531 561.8 1531 561.8 1531 561.8 1525 560.9 1525 560.9 1521.3 560.6 1518.8 562.2 1516.3 560.9 1513.5 559.4 1512.4 555 1510.6 552.4 1510.6 552.4 1506 547 1506 547 1506 547 1508 544 1508 544 1501.3 542.6 1502.2 540.7 1497.9 536.2 1497.9 536.2 1484 522.3 1484 522.3 1484 522.3 1476 517.1 1476 517.1 1476 517.1 1467 510.6 1467 510.6 1457.5 504.4 1443.3 498.6 1432 497)}m 356.5 952.1 l 278.23 950.41 267.4 949.2 263.75 945.76 258.31 938.5 248.96 921.79 246.71 916.27 227.29 888.54 200.02 860.52 187.23 849.2 164.63 831.71 131.26 817.97 126.39 814.71 124.57 811.24 122.86 800.05 122.52 761.75 121.22 745.93 122.25 734.2 123.72 673.82 124.7 660.6 123.25 656.78 124.8 649.16 124.08 641.01 124.21 576.91 122.4 552.91 123.35 505.08 125.6 482.28 124.5 473.11 124.1 388.8 122.04 306.5 123.19 251.64 124.07 242.94 125.85 237.54 129.5 234.6 142.46 228.59 152.99 224.71 158.21 221.63 164.83 219.59 194.67 195.71 203.2 187.66 228.81 160.85 244.68 137.9 259.77 109.91 264.12 104.08 267.4 101.6 282.16 100.38 356 99.28 522 99.3 523.42 105.81 523.25 116.53 527.71 122.96 528.41 127.02 534.37 143.92 544.46 161.35 561.03 181.84 566.82 190.55 587.9 212.44 599.26 222.14 608.92 228.74 632.59 239.15 633.36 239.78 633.46 241.54 637.96 241.7 647.1 247.4 649.03 353.54 646.38 503.29 647.52 510.81 646.48 515.53 647.36 519.06 646.6 526.82 646.94 602.55 648.8 668.5 649.06 724.5 646.92 803.26 646 805 640.31 807.87 628.77 811.45 600.97 828.29 589.6 837.8 567.21 861.25 563.51 866.8 543.71 891.07 534.9 906.46 527.36 928.82 523 936.2 522.58 940.03 523.74 943.6 356.5 952.1
@@ -563,9 +540,9 @@ Dialogue: 1,0:00:22.71,0:00:28.88,Credits-207+,,0,0,0,,{\pos(200,175)\fad(200,20
 Dialogue: 0,0:00:22.71,0:00:28.88,Credits-207+,,0,0,0,,{\pos(250,225)\fad(200,200)\blur0.3\bord4\fscx130\fscy130\c&H000000&}Gab\NGalaxy 9000\NGol D. Rocks
 Dialogue: 1,0:00:22.71,0:00:28.88,Credits-207+,,0,0,0,,{\pos(250,225)\fad(200,200)\blur0.4\bord0\fscx130\fscy130\4a&HFF&}Gab\NGalaxy 9000\NGol D. Rocks
 Dialogue: 2,0:00:22.71,0:00:28.88,Credits-207+,,0,0,0,,{\pos(250,225)\fad(200,200)\blur0.4\bord0\fscx130\fscy130\4a&HFF&}Gab\NGalaxy 9000\NGol D. Rocks
-Dialogue: 0,0:00:22.71,0:00:28.88,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,200)\blur0.3\bord4\fscx130\fscy130\c&H000000&}Pepperjack\NWestfal\NZenef
-Dialogue: 1,0:00:22.71,0:00:28.88,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,200)\blur0.4\bord0\fscx130\fscy130\4a&HFF&}Pepperjack\NWestfal\NZenef
-Dialogue: 2,0:00:22.71,0:00:28.88,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,200)\blur0.4\bord0\fscx130\fscy130\4a&HFF&}Pepperjack\NWestfal\NZenef
+Dialogue: 0,0:00:22.71,0:00:28.88,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,200)\blur0.3\bord4\fscx130\fscy130\c&H000000&}Pepperjack\NWestfal\NZenef\NNateTheBird
+Dialogue: 1,0:00:22.71,0:00:28.88,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,200)\blur0.4\bord0\fscx130\fscy130\4a&HFF&}Pepperjack\NWestfal\NZenef\NNateTheBird
+Dialogue: 2,0:00:22.71,0:00:28.88,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,200)\blur0.4\bord0\fscx130\fscy130\4a&HFF&}Pepperjack\NWestfal\NZenef\NNateTheBird
 Dialogue: 0,0:00:28.88,0:00:35.81,Credits-207+,,0,0,0,,{\pos(200,175)\fad(200,200)\blur0.3\bord3.4\fscx83\fscy88\fsp2\c&H000000&}Dubtitles
 Dialogue: 1,0:00:28.88,0:00:35.81,Credits-207+,,0,0,0,,{\pos(200,175)\fad(200,200)\blur0.4\bord0\fscx83\fscy88\fsp2\4a&HFF&}Dubtitles
 Dialogue: 0,0:00:28.88,0:00:35.81,Credits-207+,,0,0,0,,{\pos(250,212)\fad(200,200)\blur0.3\bord4\fscx130\fscy130\c&H000000&}NateTheBird
@@ -583,12 +560,13 @@ Dialogue: 1,0:00:38.60,0:00:42.23,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,0
 Dialogue: 2,0:00:38.60,0:00:42.23,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,0)\blur0.4\bord0\fscx120\fscy120\4a&HFF&}Crunchyroll\NghostDunk\NPamkinPinguin
 Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
 
+
 [Aegisub Extradata]
 Data: 0,_aegi_folddata,e0;1;1
 Data: 1,_aegi_folddata,e1;1;1
-Data: 2,_aegi_folddata,e0;1;2
-Data: 3,_aegi_folddata,e1;1;2
-Data: 4,_aegi_folddata,e0;1;3
-Data: 5,_aegi_folddata,e1;1;3
-Data: 6,_aegi_folddata,e0;1;4
-Data: 7,_aegi_folddata,e1;1;4
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7

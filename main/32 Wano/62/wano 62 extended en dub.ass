@@ -1,12 +1,12 @@
-[Script Info]
+﻿[Script Info]
 ScriptType: v4.00+
-WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
 ScaledBorderAndShadow: yes
 YCbCr Matrix: TV.709
-PlayResX: 1920
+WrapStyle: 0
 LayoutResX: 1920
 LayoutResY: 1080
-PlayResY: 1080
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -36,15 +36,15 @@ Style: Episode-Title-207+,M+ 1c,95,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=32}========================CHAPTERS AND OPENINGS=====================
-Comment: 0,0:00:00.00,0:00:00.02,Main-207+,chptr,0,0,0,,{Part A}
-Comment: 0,0:03:39.70,0:03:39.74,Main-207+,chptr,0,0,0,,{Opening}
-Comment: 0,0:05:09.75,0:05:09.79,Main-207+,chptr,0,0,0,,{Part B}
-Comment: 0,0:03:56.09,0:03:56.13,Main-207+,OP,0,0,0,,
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Part A}
+Comment: 0,0:03:39.70,0:03:39.72,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:05:09.75,0:05:09.77,Default,chptr,0,0,0,,{Part B}
+Comment: 0,0:03:56.09,0:03:56.09,Default,OP,0,0,0,,
 Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)}Your media player does not support the subtitle format used in this episode.\NSubtitles will likely not function properly.\NPlease use one of the recommended video players, preferably mpv:\Nhttps://mpv.io
 Dialogue: 0,0:05:09.75,0:05:19.74,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)}Your media player does not support the subtitle format used in this episode.\NSubtitles will likely not function properly.\NPlease use one of the recommended video players, preferably mpv:\Nhttps://mpv.io
-Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=33}========================CHAPTERS AND OPENINGS=====================
-Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=34}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
 Dialogue: 0,0:00:02.19,0:00:03.94,Main-207+,Ulti,0,0,0,,Pay-Pay!
 Dialogue: 0,0:00:03.94,0:00:08.03,Main-207+,Beast Pirates,0,0,0,,– Whoa, did she just smack her own ally?!\N– Whoa, did she just smack her own ally?!
 Dialogue: 0,0:00:09.66,0:00:11.82,Main-207+,Big Mom,0,0,0,,So was it you? Were you
@@ -129,11 +129,11 @@ Dialogue: 0,0:06:09.43,0:06:11.60,Main-207+,Gifter,0,0,0,,Sorry, but you're not 
 Dialogue: 0,0:06:11.60,0:06:13.52,Main-207+,Kid,0,0,0,,Glad you guys showed up.
 Dialogue: 0,0:06:13.52,0:06:16.73,Main-207+,Kid,0,0,0,,{\fad(150,150)}I need some more scrap metal! Punk Rotten!
 Dialogue: 0,0:06:24.57,0:06:29.77,Main-207+,Kid,0,0,0,,You, on the other hand... I don't need!
-Dialogue: 0,0:06:34.93,0:06:38.34,Main-207+,Gifter,0,0,0,,Suck on this! You're done!
+Dialogue: 0,0:06:35.00,0:06:38.34,Main-207+,Gifter,0,0,0,,Suck on this! You're done!
 Dialogue: 0,0:06:46.76,0:06:50.45,Main-207+,Kid,0,0,0,,Big Mom! Where are you?!
 Dialogue: 0,0:06:52.98,0:06:54.14,Main-207+,Sanji,0,0,0,,Good luck, I guess.
 Dialogue: 0,0:06:54.73,0:06:55.90,Main-207+,Law,0,0,0,,Damn it!
-Dialogue: 0,0:06:55.90,0:06:58.31,Main-207+,Law,0,0,0,,He must have swapped us\Nwith something in the air.
+Dialogue: 0,0:06:55.90,0:06:58.36,Main-207+,Law,0,0,0,,He must have swapped us\Nwith something in the air.
 Dialogue: 0,0:06:58.35,0:07:00.32,Main-207+,Law,0,0,0,,Huh? Black Leg?
 Dialogue: 0,0:07:00.32,0:07:02.90,Main-207+,Sanji,0,0,0,,Is that Traffy and Moss Head?
 Dialogue: 0,0:07:02.90,0:07:04.74,Main-207+,Law,0,0,0,,Don't let us fall!
@@ -242,7 +242,7 @@ Dialogue: 0,0:14:00.99,0:14:05.03,Main-207+,Napoleon,0,0,0,,I agree. So let's wo
 Dialogue: 0,0:14:05.37,0:14:07.41,Thoughts-207+,Zeus,0,0,0,,Napoleon?
 Dialogue: 0,0:14:07.41,0:14:12.21,Main-207+,Big Mom,0,0,0,,Glad I threw Zeus out with the trash. Seems\Nyou three will make a much better team.
 Dialogue: 0,0:14:12.21,0:14:15.50,Thoughts-207+,Zeus,0,0,0,,This is messed up. Who is that girl?
-Dialogue: 0,0:14:15.63,0:14:19.13,Main-207+,Hera,0,0,0,,Indeed. Zeus set a good example\Nof what {\i1}not{\i0} to do.
+Dialogue: 0,0:14:15.50,0:14:19.13,Main-207+,Hera,0,0,0,,Indeed. Zeus set a good example\Nof what {\i1}not{\i0} to do.
 Dialogue: 0,0:14:19.13,0:14:20.96,Thoughts-207+,Zeus,0,0,0,,She's mean.
 Dialogue: 0,0:14:20.96,0:14:24.34,Thoughts-207+,Zeus,0,0,0,,Why is she taking my place?
 Dialogue: 0,0:14:24.39,0:14:28.56,Thoughts-207+,Zeus,0,0,0,,Does this mean... I'm gonna\Nbe all alone from now on?
@@ -280,7 +280,7 @@ Dialogue: 0,0:17:55.10,0:17:57.60,Main-207+,Kaido,0,0,0,,You're just indulging i
 Dialogue: 0,0:17:57.60,0:18:01.52,Main-207+,Kaido,0,0,0,,This country will bend to my will.
 Dialogue: 0,0:18:01.52,0:18:07.48,Main-207+,Kaido,0,0,0,,The Kozuki Clan will be destroyed.\NWano will become New Onigashima.
 Dialogue: 0,0:18:07.48,0:18:11.53,Main-207+,Kaido,0,0,0,,And I'll be bored again,\Nalone with my strength.
-Dialogue: 0,0:18:11.91,0:18:12.97,Main-207+,,0,0,0,,Hm?
+Dialogue: 0,0:18:11.91,0:18:13.07,Main-207+,Kaido,0,0,0,,Hm?
 Dialogue: 0,0:18:23.25,0:18:26.71,Main-207+,Luffy,0,0,0,,The Kozuki Clan's not going anywhere.
 Dialogue: 0,0:18:30.55,0:18:32.34,Main-207+,Luffy,0,0,0,,The Land of Wano
 Dialogue: 0,0:18:32.34,0:18:34.59,Main-207+,Luffy,0,0,0,,will be free!
@@ -332,7 +332,7 @@ Dialogue: 0,0:21:51.58,0:21:54.38,Main-207+,Zeus,0,0,0,,I shouldn't've tried to 
 Dialogue: 0,0:21:54.46,0:21:57.17,Flashbacks-207+,Zeus,0,0,0,,{\3c&HFFFFFF&\4c&HFFFFFF&\t(0,771,1,\3c&H525252&\4c&H000000&)}I am really sorry, Nami!
 Dialogue: 0,0:21:57.17,0:21:59.88,Flashbacks-207+,Zeus,0,0,0,,Been nice knowing you and all!
 Dialogue: 0,0:21:59.88,0:22:02.05,Flashbacks-207+,Nami,0,0,0,,You pathetic little coward!
-Dialogue: 0,0:22:02.05,0:22:04.39,Flashbacks-207+,Nami,0,0,0,,{\t(1689,0,1,\c&HFFFFFF&\3c&HFFFFFF&\4c&HFFFFFF&)}I am {\i0}so{\i1} over you!
+Dialogue: 0,0:22:02.05,0:22:04.14,Flashbacks-207+,Nami,0,0,0,,{\t(1689,0,1,\c&HFFFFFF&\3c&HFFFFFF&\4c&HFFFFFF&)}I am {\i0}so{\i1} over you!
 Dialogue: 0,0:22:04.39,0:22:07.35,Main-207+,Zeus,0,0,0,,I failed you, I know!
 Dialogue: 0,0:22:07.35,0:22:11.02,Main-207+,Zeus,0,0,0,,I couldn't say no to Mama!
 Dialogue: 0,0:22:12.55,0:22:19.48,Main-207+,Zeus,0,0,0,,{\q2}I was afraid of what she might do,\Nso I betrayed you even though you were so nice to me!
@@ -342,7 +342,7 @@ Dialogue: 0,0:22:28.03,0:22:29.74,Main-207+,Nami,0,0,0,,I told you we're done, d
 Dialogue: 0,0:22:29.74,0:22:31.12,Main-207+,Usopp,0,0,0,,Come on!
 Dialogue: 0,0:22:31.12,0:22:32.37,Main-207+,Zeus,0,0,0,,Yeah, I know,
 Dialogue: 0,0:22:32.37,0:22:39.21,Main-207+,Zeus,0,0,0,,and now, Mama and everybody else hates me,\Ntoo! I-I don't have anywhere else to go!
-Dialogue: 0,0:22:42.04,0:22:45.16,Main-207+,,0,0,0,,Ma, ma, ma, ma, ma!
+Dialogue: 0,0:22:42.04,0:22:45.16,Main-207+,Zeus,0,0,0,,Ma, ma, ma, ma, ma!
 Dialogue: 0,0:22:45.76,0:22:49.22,Main-207+,Zeus,0,0,0,,I'm doomed. I'll die, just like I deserve to!
 Dialogue: 0,0:22:49.22,0:22:52.77,Main-207+,Zeus,0,0,0,,But I don't wanna die\Nwith everyone hating me!
 Dialogue: 0,0:22:52.77,0:22:55.98,Main-207+,Zeus,0,0,0,,I want you to see this! That's enough!
@@ -404,7 +404,7 @@ Dialogue: 0,0:28:43.91,0:28:45.70,Main-207+,Kaido,0,0,0,,You've reached your lim
 Dialogue: 0,0:29:17.40,0:29:19.32,Main-207+,Kaido,0,0,0,,Still grinning, are ya?
 Dialogue: 0,0:29:19.32,0:29:20.74,Main-207+,Kaido,0,0,0,,Good.
 Dialogue: 0,0:29:20.74,0:29:21.91,Main-207+,Kaido,0,0,0,,Come on!
-Dialogue: 0,0:29:21.91,0:29:25.67,Main-207+,Kaido,0,0,0,,I'll knock you down again and again!
+Dialogue: 0,0:29:21.91,0:29:25.45,Main-207+,Kaido,0,0,0,,I'll knock you down again and again!
 Dialogue: 0,0:30:19.21,0:30:20.63,Main-207+,Kaido,0,0,0,,That idiot!
 Dialogue: 0,0:30:20.63,0:30:23.01,Main-207+,Kaido,0,0,0,,Over in an instant.
 Dialogue: 0,0:30:23.01,0:30:27.51,Main-207+,Kaido,0,0,0,,Though I shouldn't be surprised.\NThe outcome was clear from the start.
@@ -417,8 +417,8 @@ Dialogue: 0,0:30:57.75,0:31:02.42,Main-207+,Kaido,0,0,0,,It's been a long time s
 Dialogue: 0,0:31:02.42,0:31:07.01,Main-207+,Kaido,0,0,0,,I should've chopped your head off\Nand shown it to your friends.
 Dialogue: 0,0:31:07.01,0:31:09.50,Main-207+,Kaido,0,0,0,,They have to know you've lost.
 Dialogue: 0,0:31:14.19,0:31:20.86,Main-207+,Kaido,0,0,0,,Otherwise, they'll keep holding\Non to the foolish hope that you'll return.
-Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=35}===============================DIALOGUE============================
-Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=36}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
 Dialogue: 2,0:05:22.05,0:05:27.18,Episode-Title-207+,,0,0,0,,{\fscx65\fscy65\bord0\c&HE5E6E6&\blur0.6\fad(481,0)\pos(1532.5,675)}Big Mom
 Dialogue: 1,0:05:22.05,0:05:27.18,Episode-Title-207+,,0,0,0,,{\fscx65\fscy65\1c&H010101&\3c&H010101&\1a&HFF&\blur0.6\bord1.7\fad(481,0)\t(439,481,\1a&H00&)\pos(1532.5,675)}Big Mom
 Dialogue: 0,0:05:11.04,0:05:14.59,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord4\blur0.8\fscx75\fscy75\pos(1620,600)\c&HCAE8E6&\3c&HCAE8E6&}Second Floor\N\NInside the Castle
@@ -609,8 +609,8 @@ Dialogue: 1,0:06:01.00,0:06:01.04,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-
 Dialogue: 1,0:06:01.04,0:06:01.09,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8\fscx65\fscy65\pos(941.95,200.38)\fade(255,0,255,-3330,-3330,-972,130)}A short while ago...
 Dialogue: 1,0:06:01.09,0:06:01.13,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8\fscx65\fscy65\pos(941.95,200.38)\fade(255,0,255,-3380,-3380,-1022,80)}A short while ago...
 Dialogue: 1,0:06:01.13,0:06:01.17,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8\fscx65\fscy65\pos(941.95,200.38)\fade(255,0,255,-3420,-3420,-1062,40)}A short while ago...
-Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=37}============================SIGNS AND TITLE=========================
-Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=38}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
 Dialogue: 0,0:03:56.09,0:03:59.55,Credits-207+,,0,0,0,,{\pos(200,175)\fad(200,200)\blur0.3\bord3.4\fscx83\fscy88\fsp2\c&H000000&}Video Editing
 Dialogue: 1,0:03:56.09,0:03:59.55,Credits-207+,,0,0,0,,{\pos(200,175)\fad(200,200)\blur0.4\bord0\fscx83\fscy88\fsp2\4a&HFF&}Video Editing
 Dialogue: 0,0:03:56.09,0:03:59.55,Credits-207+,,0,0,0,,{\pos(250,225)\fad(200,200)\blur0.3\bord4\fscx130\fscy130\c&H000000&}fedew
@@ -636,9 +636,9 @@ Dialogue: 1,0:04:02.43,0:04:08.60,Credits-207+,,0,0,0,,{\pos(200,175)\fad(200,20
 Dialogue: 0,0:04:02.43,0:04:08.60,Credits-207+,,0,0,0,,{\pos(250,225)\fad(200,200)\blur0.3\bord4\fscx130\fscy130\c&H000000&}Gab\NGalaxy 9000\NGol D. Rocks
 Dialogue: 1,0:04:02.43,0:04:08.60,Credits-207+,,0,0,0,,{\pos(250,225)\fad(200,200)\blur0.4\bord0\fscx130\fscy130\4a&HFF&}Gab\NGalaxy 9000\NGol D. Rocks
 Dialogue: 2,0:04:02.43,0:04:08.60,Credits-207+,,0,0,0,,{\pos(250,225)\fad(200,200)\blur0.4\bord0\fscx130\fscy130\4a&HFF&}Gab\NGalaxy 9000\NGol D. Rocks
-Dialogue: 0,0:04:02.43,0:04:08.60,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,200)\blur0.3\bord4\fscx130\fscy130\c&H000000&}Pepperjack\NZenef
-Dialogue: 1,0:04:02.43,0:04:08.60,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,200)\blur0.4\bord0\fscx130\fscy130\4a&HFF&}Pepperjack\NZenef
-Dialogue: 2,0:04:02.43,0:04:08.60,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,200)\blur0.4\bord0\fscx130\fscy130\4a&HFF&}Pepperjack\NZenef
+Dialogue: 0,0:04:02.43,0:04:08.60,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,200)\blur0.3\bord4\fscx130\fscy130\c&H000000&}Pepperjack\NZenef\NNateTheBird
+Dialogue: 1,0:04:02.43,0:04:08.60,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,200)\blur0.4\bord0\fscx130\fscy130\4a&HFF&}Pepperjack\NZenef\NNateTheBird
+Dialogue: 2,0:04:02.43,0:04:08.60,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,200)\blur0.4\bord0\fscx130\fscy130\4a&HFF&}Pepperjack\NZenef\NNateTheBird
 Dialogue: 0,0:04:08.60,0:04:15.53,Credits-207+,,0,0,0,,{\pos(200,175)\fad(200,200)\blur0.3\bord3.4\fscx83\fscy88\fsp2\c&H000000&}Dubtitle Editor
 Dialogue: 1,0:04:08.60,0:04:15.53,Credits-207+,,0,0,0,,{\pos(200,175)\fad(200,200)\blur0.4\bord0\fscx83\fscy88\fsp2\4a&HFF&}Dubtitle Editor
 Dialogue: 0,0:04:08.60,0:04:15.53,Credits-207+,,0,0,0,,{\pos(250,212)\fad(200,200)\blur0.3\bord4\fscx130\fscy130\c&H000000&}NateTheBird
@@ -659,36 +659,15 @@ Dialogue: 1,0:04:18.32,0:04:21.95,Credits-207+,,0,0,0,,{\pos(1350,175)\fad(200,0
 Dialogue: 0,0:04:18.32,0:04:21.95,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,0)\blur0.3\bord4\fscx120\fscy120\c&H000000&}Gab
 Dialogue: 1,0:04:18.32,0:04:21.95,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,0)\blur0.4\bord0\fscx120\fscy120\4a&HFF&}Gab
 Dialogue: 2,0:04:18.32,0:04:21.95,Credits-207+,,0,0,0,,{\pos(1400,225)\fad(200,0)\blur0.4\bord0\fscx120\fscy120\4a&HFF&}Gab
-Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=39}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+
 
 [Aegisub Extradata]
-Data: 8,_aegi_folddata,e0;0;1
-Data: 9,_aegi_folddata,e1;0;1
-Data: 10,_aegi_folddata,e0;0;2
-Data: 11,_aegi_folddata,e1;0;2
-Data: 12,_aegi_folddata,e0;0;3
-Data: 13,_aegi_folddata,e1;0;3
-Data: 14,_aegi_folddata,e0;0;4
-Data: 15,_aegi_folddata,e1;0;4
-Data: 18,_aegi_folddata,e0;1;4
-Data: 19,_aegi_folddata,e1;1;4
-Data: 20,_aegi_folddata,e0;1;3
-Data: 21,_aegi_folddata,e1;1;3
-Data: 22,_aegi_folddata,e0;1;1
-Data: 23,_aegi_folddata,e1;1;1
-Data: 24,_aegi_folddata,e0;1;2
-Data: 25,_aegi_folddata,e1;1;2
-Data: 26,_aegi_folddata,e1;1;5
-Data: 27,_aegi_folddata,e0;1;5
-Data: 28,_aegi_folddata,e1;1;6
-Data: 29,_aegi_folddata,e0;1;6
-Data: 30,_aegi_folddata,e0;0;6
-Data: 31,_aegi_folddata,e1;0;6
-Data: 32,_aegi_folddata,e0;1;7
-Data: 33,_aegi_folddata,e1;1;7
-Data: 34,_aegi_folddata,e0;1;8
-Data: 35,_aegi_folddata,e1;1;8
-Data: 36,_aegi_folddata,e0;1;9
-Data: 37,_aegi_folddata,e1;1;9
-Data: 38,_aegi_folddata,e0;1;10
-Data: 39,_aegi_folddata,e1;1;10
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7

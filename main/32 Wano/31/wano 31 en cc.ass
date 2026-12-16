@@ -1,12 +1,12 @@
-[Script Info]
+﻿[Script Info]
 ScriptType: v4.00+
-WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
 ScaledBorderAndShadow: yes
 YCbCr Matrix: TV.709
-PlayResX: 1920
+WrapStyle: 0
 LayoutResX: 1920
 LayoutResY: 1080
-PlayResY: 1080
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -31,441 +31,397 @@ Style: Narrator-207-,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000
 Style: Title-207-,Agency FB,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,120,100,1.1,0,1,2.2,0,2,23,23,383,1
 Style: Captions-207-,Chinacat,99,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,-1,0,0,0,100,100,5,0,1,3.4,0,2,16,16,27,1
 Style: Credits-207-,FOT-Greco Std B Strp,43,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,5,0,7,16,16,16,1
+Style: Episode Title-207+,M+ 1c,95,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,120,100,0.8,0,1,2.5,0,2,15,15,383,1
 Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
 Style: Episode-Title-207+,M+ 1c,95,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,360,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Episode}
 Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)}Your media player does not support the subtitle format used in this episode.\NSubtitles will likely not function properly.\NPlease use one of the recommended video players, preferably mpv:\Nhttps://mpv.io
-Comment: 0,0:00:00.00,0:00:00.02,Main-207+,chptr,0,0,0,,{Episode}
 Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
 Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
-Dialogue: 50,0:00:13.63,0:00:15.34,Narrator-207+,,0,0,0,,[NARRATOR]\NThe World Conference known as
-Dialogue: 50,0:00:15.34,0:00:17.63,Narrator-207+,,0,0,0,,the Reverie has concluded.
-Dialogue: 50,0:00:17.63,0:00:20.72,Narrator-207+,,0,0,0,,It is a meeting that\Noccurs every four years,
-Dialogue: 50,0:00:20.72,0:00:23.31,Narrator-207+,,0,0,0,,where a council of 50\Nworld leaders gather,
-Dialogue: 50,0:00:23.31,0:00:26.60,Narrator-207+,,0,0,0,,representing some of\Nthe 170 nations
-Dialogue: 50,0:00:26.60,0:00:29.98,Narrator-207+,,0,0,0,,affiliated under\Nthe World Government.
-Dialogue: 50,0:00:34.98,0:00:37.28,Narrator-207+,,0,0,0,,[NARRATOR]\NAs it often does,\Nthe event ended with
-Dialogue: 50,0:00:37.28,0:00:39.36,Narrator-207+,,0,0,0,,a great sense of uncertainty.
-Dialogue: 50,0:00:39.36,0:00:43.24,Narrator-207+,,0,0,0,,The representatives went home\Nwithout much reassurance.
-Dialogue: 50,0:00:43.24,0:00:48.33,Narrator-207+,,0,0,0,,Then. One week later.
-Dialogue: 50,0:00:49.79,0:00:53.34,Main-207+,,0,0,20,,[NEPTUNE]\NGoodness,\Nthat's always such a trek.
-Dialogue: 50,0:00:53.34,0:00:55.00,Main-207+,,0,0,0,,It's good to be home.
-Dialogue: 50,0:00:55.00,0:00:58.55,Main-207+,,0,0,0,,Heading up to the surface world\Nalways takes so much out of me.
-Dialogue: 50,0:00:58.55,0:01:02.55,Main-207+,,0,0,0,,Uh, I wanted to thank you\Nfor escorting us back safely!
-Dialogue: 50,0:01:02.55,0:01:04.47,Main-207+,,0,0,0,,Mister Luffy's Grandpa!
-Dialogue: 50,0:01:04.47,0:01:07.60,Main-207+,,0,0,0,,I bet that excursion must have\Nbeen pretty draining on you!
-Dialogue: 50,0:01:07.60,0:01:09.56,Main-207+,,0,0,0,,Soundin' tuckered\Nthere out, Neptune!
-Dialogue: 50,0:01:09.56,0:01:12.14,Main-207+,,0,0,0,,[Garp, Neptune laugh]
-Dialogue: 50,0:01:12.14,0:01:13.64,Main-207+,,0,0,0,,You can say that again!
-Dialogue: 50,0:01:13.64,0:01:15.63,Main-207+,,0,0,0,,Garp, why don't you\Ntake a load off
-Dialogue: 50,0:01:15.63,0:01:15.73,Main-207+,,0,0,0,,and get some\Nwell-deserved rest, okay?
-Dialogue: 50,0:01:15.73,0:01:17.61,Main-207+,,0,0,0,,and get some well-deserved rest?
-Dialogue: 50,0:01:17.61,0:01:21.03,Main-207+,,0,0,0,,Well, maybe I'll stay for\Na cup of tea or two,
-Dialogue: 50,0:01:21.03,0:01:22.70,Main-207+,,0,0,0,,but not much longer.
-Dialogue: 50,0:01:22.70,0:01:25.72,Main-207+,,0,0,0,,Wouldn't want to be lax\Nat a time like this.
-Dialogue: 50,0:01:25.72,0:01:26.07,Main-207+,,0,0,0,,[GARP]\NThe Reverie always\Nseems to result in chaos.
-Dialogue: 50,0:01:26.07,0:01:30.37,Main-207+,,0,0,0,,The Reverie always seems\Nto result in chaos.
-Dialogue: 50,0:01:30.37,0:01:31.79,Main-207+,,0,0,0,,To put it simply, when you have
-Dialogue: 50,0:01:31.79,0:01:34.50,Main-207+,,0,0,0,,50 heads of state\Nin the same room,
-Dialogue: 50,0:01:34.50,0:01:36.84,Main-207+,,0,0,0,,you can't expect them\Nto get along.
-Dialogue: 50,0:01:36.84,0:01:39.84,Main-207+,,0,0,0,,Each country is only thinking\Nabout their own problems.
-Dialogue: 50,0:01:39.84,0:01:42.30,Main-207+,,0,0,0,,The major powers will\Nstare each other down
-Dialogue: 50,0:01:42.30,0:01:46.26,Main-207+,,0,0,0,,and let the smaller nations\Nsquabble over this and that.
-Dialogue: 50,0:01:48.66,0:01:51.08,Main-207+,,0,0,0,,If you've got the\Nresources and technology,
-Dialogue: 50,0:01:51.08,0:01:54.91,Main-207+,,0,0,0,,you're the shot caller.
-Dialogue: 50,0:01:54.91,0:01:57.25,Main-207+,,0,0,0,,They say all countries\Nare equal,
-Dialogue: 50,0:01:57.25,0:02:00.25,Main-207+,,0,0,0,,but those words\Nnever hold any weight.
-Dialogue: 50,0:02:00.25,0:02:01.35,Main-207+,,0,0,0,,As long as there are wealth\Nand religious differences,
-Dialogue: 50,0:02:01.35,0:02:05.19,Main-207+,,0,0,0,,there will never be true\Nequality, unfortunately.
-Dialogue: 50,0:02:12.14,0:02:13.97,Main-207+,,0,0,0,,When it's time to shake,\Nthey grin,
-Dialogue: 50,0:02:13.97,0:02:16.52,Main-207+,,0,0,0,,then stomp each other's\Nfeet under the table.
-Dialogue: 50,0:02:16.52,0:02:18.44,Main-207+,,0,0,0,,These rulers can\Nspeak for themselves,
-Dialogue: 50,0:02:18.44,0:02:20.56,Main-207+,,0,0,0,,but can they speak\Nfor all their citizens
-Dialogue: 50,0:02:20.56,0:02:23.11,Main-207+,,0,0,0,,or the citizens of\Nother nations?
-Dialogue: 50,0:02:23.11,0:02:25.74,Main-207+,,0,0,0,,The "round table"\Nis nothing but a myth.
-Dialogue: 50,0:02:25.74,0:02:26.86,Main-207+,,0,0,0,,Quite true.
-Dialogue: 50,0:02:26.86,0:02:28.45,Main-207+,,0,0,0,,As they say,\Nyou could cut the tension
-Dialogue: 50,0:02:28.45,0:02:30.32,Main-207+,,0,0,0,,in that room with a knife.
-Dialogue: 50,0:02:30.32,0:02:32.33,Main-207+,,0,0,0,,The source of that\Nfriction is a history
-Dialogue: 50,0:02:32.33,0:02:34.37,Main-207+,,0,0,0,,that runs deep indeed.
-Dialogue: 50,0:02:34.37,0:02:37.20,Main-207+,,0,0,0,,And we are no exception.
-Dialogue: 50,0:02:37.20,0:02:39.37,Main-207+,,0,0,0,,Alas, the issues\Nof the past are not
-Dialogue: 50,0:02:39.37,0:02:43.75,Main-207+,,0,0,0,,swept away so easily,\Nor quietly.
-Dialogue: 50,0:02:43.75,0:02:43.84,Main-207+,,0,0,0,,The way I see it,\Nas long as no blood's spilled
-Dialogue: 50,0:02:43.84,0:02:46.01,Main-207+,,0,0,0,,The way I see it,\Nas long as no blood's
-Dialogue: 50,0:02:46.01,0:02:46.30,Main-207+,,0,0,0,,spilled at the end of the day,
-Dialogue: 50,0:02:46.30,0:02:47.38,Main-207+,,0,0,0,,at the end of the day,
-Dialogue: 50,0:02:47.38,0:02:47.47,Main-207+,,0,0,0,,then I'm willing\Nto call it peace.
-Dialogue: 50,0:02:47.47,0:02:49.60,Main-207+,,0,0,0,,then I'm willing\Nto call it peace.
-Dialogue: 50,0:02:50.26,0:02:50.26,Main-207+,,0,0,0,,This year's Reverie\Nwas bad though.
-Dialogue: 50,0:02:50.26,0:02:53.31,Main-207+,,0,0,0,,This year's Reverie\Nwas bad though.
-Dialogue: 50,0:02:53.31,0:02:53.47,Main-207+,,0,0,0,,Maybe I should have\Nsaid something sooner,
-Dialogue: 50,0:02:53.47,0:02:55.48,Main-207+,,0,0,0,,Maybe I should have\Nsaid something sooner,
-Dialogue: 50,0:02:55.48,0:02:55.60,Main-207+,,0,0,0,,but there was an\Nincident that happened.
-Dialogue: 50,0:02:55.60,0:02:57.94,Main-207+,,0,0,0,,but there was an\Nincident that happened.
-Dialogue: 50,0:02:57.94,0:02:58.06,Main-207+,,0,0,0,,I haven't told anyone yet.
-Dialogue: 50,0:02:58.06,0:02:59.90,Main-207+,,0,0,0,,I haven't told anyone yet.
-Dialogue: 50,0:02:59.90,0:03:00.10,Main-207+,,0,0,0,,It took place right after\Nthe Reverie was dismissed.
-Dialogue: 50,0:03:00.10,0:03:03.49,Main-207+,,0,0,0,,It took place right after\Nthe Reverie was dismissed.
-Dialogue: 50,0:03:03.49,0:03:03.61,Main-207+,,0,0,0,,I got a report when I was\Nleaving on the ship.
-Dialogue: 50,0:03:03.61,0:03:06.82,Main-207+,,0,0,0,,I got a report when I was\Nleaving on the ship.
-Dialogue: 50,0:03:06.82,0:03:06.98,Main-207+,,0,0,0,,Let me preface this\Nby saying the Navy
-Dialogue: 50,0:03:06.98,0:03:08.95,Main-207+,,0,0,0,,Let me preface this\Nby saying the Navy
-Dialogue: 50,0:03:08.95,0:03:08.99,Main-207+,,0,0,0,,is using everything it's\Ngot to settle this mess.
-Dialogue: 50,0:03:08.99,0:03:12.20,Main-207+,,0,0,0,,is using everything it's got\Nto settle this mess.
-Dialogue: 50,0:03:12.20,0:03:12.24,Main-207+,,0,0,0,,Don't fear humans\Nor the surface either!
-Dialogue: 50,0:03:12.24,0:03:16.45,Main-207+,,0,0,0,,Don't fear humans,\Nor the surface either!
-Dialogue: 50,0:03:16.45,0:03:17.83,Main-207+,,0,0,0,,What could've happened?
-Dialogue: 50,0:03:17.83,0:03:19.91,Main-207+,,0,0,0,,The report must have\Nbeen rather serious
-Dialogue: 50,0:03:19.91,0:03:22.67,Main-207+,,0,0,0,,for you to act this way, Garp.
-Dialogue: 50,0:03:22.67,0:03:25.96,Main-207+,,0,0,0,,[GARP]\NIt concerns\Nthe Alabasta Kingdom.
-Dialogue: 50,0:03:25.96,0:03:30.92,Main-207+,,0,0,0,,Please say it isn't so.\NPrincess Vivi!
-Dialogue: 50,0:03:32.47,0:03:35.76,Narrator-207+,,0,0,0,,[NARRATOR]\NShortly after\Nthe Reverie was dismissed,
-Dialogue: 50,0:03:35.76,0:03:38.14,Narrator-207+,,0,0,0,,the reporters were abuzz\Nat the headquarters
-Dialogue: 50,0:03:38.14,0:03:40.35,Narrator-207+,,0,0,0,,of the World Economic Journal.
-Dialogue: 50,0:03:40.35,0:03:43.40,Main-207+,,0,0,0,,[JOURNALIST A]\NHow are all these\Nthings happening at once?
-Dialogue: 50,0:03:43.40,0:03:46.23,Main-207+,,0,0,0,,[JOURNALIST B]\NIt's one thing\Nafter another! Jeez!
-Dialogue: 50,0:03:46.23,0:03:49.00,Main-207+,,0,0,0,,[JOURNALIST C]\NWe need\Na catchy headline for this!
-Dialogue: 50,0:03:49.00,0:03:53.21,Main-207+,,0,0,0,,[JOURNALIST A]\NWhich one is\Ngoing on the front page?
-Dialogue: 50,0:03:54.78,0:03:57.33,Main-207+,,0,0,0,,Hey! This is big for us!
-Dialogue: 50,0:03:57.33,0:03:59.91,Main-207+,,0,0,0,,Nothin' rakes in cash\Nlike an obituary!
-Dialogue: 50,0:03:59.91,0:04:01.12,Main-207+,,0,0,0,,That's the cover story, then!
-Dialogue: 50,0:04:01.12,0:04:02.46,Main-207+,,0,0,0,,Patience!
-Dialogue: 50,0:04:02.46,0:04:05.13,Main-207+,,0,0,0,,The resolution they\Npassed is juicy, too.
-Dialogue: 50,0:04:05.13,0:04:06.88,Main-207+,,0,0,0,,And there was an\Nattempted murder.
-Dialogue: 50,0:04:06.88,0:04:08.26,Main-207+,,0,0,0,,So I have a plan!
-Dialogue: 50,0:04:08.26,0:04:09.63,Main-207+,,0,0,0,,What, Boss?
-Dialogue: 50,0:04:09.63,0:04:11.76,Main-207+,,0,0,0,,For the first time ever,\Nwe're running dual covers,
-Dialogue: 50,0:04:11.76,0:04:13.59,Main-207+,,0,0,0,,a story on front and back!
-Dialogue: 50,0:04:13.59,0:04:15.14,Main-207+,,0,0,0,,[JOURNALISTS]\NOkay!
-Dialogue: 50,0:04:15.14,0:04:18.06,Main-207+,,0,0,0,,[MAN A]\NSir! You've got a\Ntelegram from the Government.
-Dialogue: 50,0:04:18.06,0:04:20.73,Main-207+,,0,0,0,,[MORGANS]\NHm? This a check?
-Dialogue: 50,0:04:20.73,0:04:23.02,Main-207+,,0,0,0,,Wow! Look at those zeros!
-Dialogue: 50,0:04:23.02,0:04:24.19,Main-207+,,0,0,0,,So they want me to cover up
-Dialogue: 50,0:04:24.19,0:04:26.94,Main-207+,,0,0,0,,one of these hot stories,\Ndo they? Gah.
-Dialogue: 50,0:04:26.94,0:04:28.98,Main-207+,,0,0,0,,Well, let's see which one it is.
-Dialogue: 50,0:04:28.98,0:04:30.11,Main-207+,,0,0,0,,[Morgans gasps]
-Dialogue: 50,0:04:28.98,0:04:30.94,Main-207+,,0,0,0,,[Morgans laughs]
-Dialogue: 50,0:04:32.20,0:04:35.16,Main-207+,,0,0,0,,I ain't passing on\Nthe biggest scoop of my life!
-Dialogue: 50,0:04:35.16,0:04:36.01,Main-207+,,0,0,0,,There's no stopping this story!
-Dialogue: 50,0:04:36.01,0:04:39.97,Main-207+,,0,0,0,,They can keep their damn money.
-Dialogue: 50,0:04:39.97,0:04:41.22,Main-207+,,0,0,0,,You hear me?
-Dialogue: 50,0:04:41.22,0:04:44.85,Main-207+,,0,0,0,,This is a big mistake.
-Dialogue: 50,0:04:44.85,0:04:46.39,Main-207+,,0,0,0,,[gasps]
-Dialogue: 50,0:04:46.39,0:04:49.35,Main-207+,,0,0,0,,You're going to do as your told.\NIs that clear?
-Dialogue: 50,0:04:49.35,0:04:52.27,Main-207+,,0,0,0,,It's Cipher Pol?\NWhy are you here?
-Dialogue: 50,0:04:52.27,0:04:53.69,Main-207+,,0,0,0,,To make sure that\Nyou obey orders
-Dialogue: 50,0:04:53.69,0:04:56.24,Main-207+,,0,0,0,,from the World\NGovernment. Freeze!
-Dialogue: 50,0:04:56.24,0:05:00.95,Main-207+,,0,0,0,,[Journalists gasp, scream]
-Dialogue: 50,0:05:00.95,0:05:03.28,Main-207+,,0,0,0,,[MORGANS]\NDon't mess with\N"Big News" Morgans,
-Dialogue: 50,0:05:03.28,0:05:07.45,Main-207+,,0,0,0,,if y'know what's good for you!
-Dialogue: 50,0:05:07.45,0:05:10.29,Main-207+,,0,0,0,,[CP Agent A groans]
-Dialogue: 50,0:05:10.29,0:05:11.88,Main-207+,,0,0,0,,When did this louse get in here?
-Dialogue: 50,0:05:11.88,0:05:13.25,Main-207+,,0,0,0,,[Journalists cheer]
-Dialogue: 50,0:05:13.25,0:05:14.50,Main-207+,,0,0,0,,[Journalist D gasps]
-Dialogue: 50,0:05:14.50,0:05:16.84,Main-207+,,0,0,0,,You know he's\Na Government official, right?
-Dialogue: 50,0:05:18.09,0:05:20.63,Main-207+,,0,0,0,,It's time to boogie. Now!
-Dialogue: 50,0:05:20.63,0:05:23.01,Main-207+,,0,0,0,,We're compromised!
-Dialogue: 50,0:05:25.93,0:05:28.48,Main-207+,,0,0,0,,I may be\Na money-hungry scrooge,
-Dialogue: 50,0:05:28.48,0:05:31.94,Main-207+,,0,0,0,,but above all,\NI'm a journalist first!
-Dialogue: 50,0:05:31.94,0:05:34.98,Main-207+,,0,0,0,,I get people's hearts dancing\Nwith the stories I compose!
-Dialogue: 50,0:05:34.98,0:05:36.61,Main-207+,,0,0,0,,I'm a DJ of the press!
-Dialogue: 50,0:05:36.61,0:05:39.53,Main-207+,,0,0,0,,I decide what news\Nis fit to print!
-Dialogue: 50,0:05:39.53,0:05:43.66,Main-207+,,0,0,0,,[laughs]
-Dialogue: 50,0:05:43.66,0:05:44.87,Main-207+,,0,0,0,,[JOURNALIST D]\NMr. Morgans!
-Dialogue: 50,0:05:44.87,0:05:48.08,Main-207+,,0,0,0,,King Wapol of\NDrum Kingdom is calling!
-Dialogue: 50,0:05:48.08,0:05:49.75,Main-207+,,0,0,0,,[MORGANS]\NHe is?
-Dialogue: 50,0:05:51.46,0:05:53.25,Main-207+,,0,0,0,,[MORGANS]\NWhat does he want?
-Dialogue: 50,0:05:53.25,0:05:56.38,Main-207+,,0,0,0,,[JOURNALIST D]\NIt sounds like\Nhe has some leaked information!
-Dialogue: 50,0:05:56.38,0:05:59.55,Main-207+,,0,0,0,,[MORGANS]\NWhat?!
-Dialogue: 50,0:05:59.55,0:06:05.85,Main-207+,,0,0,0,,[News Coos cooing]
-Dialogue: 50,0:06:08.39,0:06:09.77,Main-207+,,0,0,0,,What the heck?
-Dialogue: 50,0:06:09.77,0:06:11.31,Main-207+,,0,0,0,,A special report?
-Dialogue: 50,0:06:11.31,0:06:14.31,Main-207+,,0,0,0,,[giggles]
-Dialogue: 50,0:06:14.31,0:06:19.23,Main-207+,,0,0,0,,{\an1\q2\pos(660,1053)}- [clanking]\N- [Woman B sobbing]
-Dialogue: 50,0:06:19.23,0:06:22.24,Main-207+,,0,0,0,,Don't cry. It'll be okay.
-Dialogue: 50,0:06:23.45,0:06:25.66,Main-207+,,0,0,0,,[GIRL A]\NHm?
-Dialogue: 50,0:06:29.24,0:06:30.62,Narrator-207+,,0,0,0,,[NARRATOR]\NIncluding the incident
-Dialogue: 50,0:06:30.62,0:06:33.21,Narrator-207+,,0,0,0,,that the Government failed\Nto keep under wraps,
-Dialogue: 50,0:06:33.21,0:06:36.00,Narrator-207+,,0,0,0,,the news report also\Nspread word of the decision
-Dialogue: 50,0:06:36.00,0:06:38.25,Narrator-207+,,0,0,0,,the leaders reached\Nwhile at the Reverie.
-Dialogue: 50,0:06:38.25,0:06:43.38,Narrator-207+,,0,0,0,,The disturbing news leaves\Nmany in shock across the world.
-Dialogue: 50,0:06:43.38,0:06:44.15,Main-207+,,0,0,0,,Impossible!\NThis news can't be true!
-Dialogue: 50,0:06:44.15,0:06:47.82,Main-207+,,0,0,0,,Impossible!\NThis news can't be true!
-Dialogue: 50,0:06:49.64,0:06:51.39,Main-207+,,0,0,0,,{\an8}[IVANKOV]\NDon't buy into this poppycock,
-Dialogue: 50,0:06:51.39,0:06:54.85,Main-207+,,0,0,0,,{\an8}the WEJ's either making\Nthis up or taking bribes!
-Dialogue: 50,0:06:54.85,0:06:57.98,Main-207+,,0,0,0,,{\an8}That bird is lying through\Nhis smug little beak!
-Dialogue: 50,0:06:57.98,0:07:02.86,Main-207+,,0,0,0,,I just know it!
-Dialogue: 50,0:07:02.86,0:07:04.78,Main-207+,,0,0,0,,We're talking about Sabo!
-Dialogue: 50,0:07:04.78,0:07:06.36,Main-207+,,0,0,0,,He's gotta be okay!
-Dialogue: 50,0:07:06.36,0:07:08.74,Main-207+,,0,0,0,,He's not dead! There's no way!
-Dialogue: 50,0:07:08.74,0:07:11.74,Main-207+,,0,0,0,,Take a deep breath. Stay calm.
-Dialogue: 50,0:07:11.74,0:07:13.75,Main-207+,,0,0,0,,We need to confirm the facts.
-Dialogue: 50,0:07:13.75,0:07:16.88,Main-207+,,0,0,0,,We've lost contact with\Ntheir entire team, though.
-Dialogue: 50,0:07:16.88,0:07:19.17,Main-207+,,0,0,0,,Can we verify any of this?
-Dialogue: 50,0:07:19.17,0:07:22.34,Main-207+,,0,0,0,,No. Please Sabo.
-Dialogue: 50,0:07:22.34,0:07:24.63,Main-207+,,0,0,0,,You can't die.
-Dialogue: 50,0:07:24.63,0:07:26.59,Main-207+,,0,0,0,,[Sally gasps]
-Dialogue: 50,0:07:26.59,0:07:27.97,Main-207+,,0,0,0,,{\an8}Whoa! Is she okay?
-Dialogue: 50,0:07:27.97,0:07:30.43,Main-207+,,0,0,0,,{\an8}What was he doing in Mariejois?
-Dialogue: 50,0:07:30.43,0:07:32.93,Main-207+,,0,0,0,,That's my brother, for sure!
-Dialogue: 50,0:07:35.85,0:07:37.23,Main-207+,,0,0,0,,[MAN G]\NWhat's with Makino?
-Dialogue: 50,0:07:37.23,0:07:39.27,Main-207+,,0,0,0,,[MAN H]\NI don't know,\Nshe closed the bar today.
-Dialogue: 50,0:07:39.27,0:07:40.73,Main-207+,,0,0,0,,[MAN G]\NWhy?
-Dialogue: 50,0:07:40.73,0:07:43.61,Main-207+,,0,0,0,,[MAN I]\NThere's so much chaos\Nin the world right now.
-Dialogue: 50,0:07:43.61,0:07:45.90,Main-207+,,0,0,0,,I could really use a drink.
-Dialogue: 50,0:07:49.03,0:07:52.79,Main-207+,,0,0,0,,[MAKINO]\NSabo...
-Dialogue: 50,0:07:52.79,0:07:56.92,Main-207+,,0,0,0,,We only just found out\Nthat he was still alive, too.
-Dialogue: 50,0:07:56.92,0:08:03.63,Main-207+,,0,0,0,,How could this happen\Nto you? Sabo!
-Dialogue: 50,0:08:07.42,0:08:12.68,Main-207+,,0,0,0,,[cackling]
-Dialogue: 50,0:08:09.33,0:08:12.68,Main-207+,,0,0,0,,[Doflamingo chuckles]\NThe world\Nsure can be a funny place!
-Dialogue: 50,0:08:12.68,0:08:15.13,Main-207+,,0,0,0,,There's never a boring day!
-Dialogue: 50,0:08:15.13,0:08:15.18,Main-207+,,0,0,0,,And we're just getting\Nto the good part now!
-Dialogue: 50,0:08:15.18,0:08:18.05,Main-207+,,0,0,0,,And we're just getting\Nto the good part now!
-Dialogue: 50,0:08:18.05,0:08:21.97,Main-207+,,0,0,0,,[cackles]
-Dialogue: 50,0:08:25.24,0:08:29.61,Main-207+,,0,0,0,,Wakey, wakey!\NTime to pack your bags!
-Dialogue: 50,0:08:29.61,0:08:31.87,Main-207+,,0,0,0,,If the Navy wants\Nto get involved,
-Dialogue: 50,0:08:31.87,0:08:34.79,Main-207+,,0,0,0,,I'll just take it myself!
-Dialogue: 50,0:08:34.79,0:08:39.67,Narrator-207+,,0,0,0,,[cackles]
-Dialogue: 50,0:08:39.67,0:08:42.42,Narrator-207+,,0,0,0,,[NARRATOR]\NJumping ahead to the present.
-Dialogue: 50,0:08:44.46,0:08:46.01,Main-207+,,0,0,0,,[Transponder Snail A ringing]
-Dialogue: 50,0:08:46.01,0:08:47.26,Main-207+,,0,0,0,,[caws]
-Dialogue: 50,0:08:47.26,0:08:52.26,Main-207+,,0,0,0,,[Transponder Snail A ringing]
-Dialogue: 50,0:08:53.45,0:08:54.49,Main-207+,,0,0,0,,[TRANSPONDER SNAIL A]\NCu-lick.
-Dialogue: 50,0:08:55.97,0:08:57.72,Main-207+,,0,0,0,,[gasps]
-Dialogue: 50,0:08:57.72,0:08:59.48,Main-207+,,0,0,0,,[DRAKE]\NCoby? It's me.
-Dialogue: 50,0:09:03.69,0:09:07.32,Main-207+,,0,0,0,,Hold on just a sec.\NI need to find a better spot.
-Dialogue: 50,0:09:07.32,0:09:09.61,Main-207+,,0,0,0,,[DRAKE]\NSure.
-Dialogue: 50,0:09:11.18,0:09:13.49,Main-207+,,0,0,0,,[sighs]\NAh! That's right!\NThe "Sea"!
-Dialogue: 50,0:09:13.49,0:09:13.55,Main-207+,,0,0,0,,The "Fog."
-Dialogue: 50,0:09:13.55,0:09:16.43,Main-207+,,0,0,0,,The "Fog." Hmph.
-Dialogue: 50,0:09:16.43,0:09:16.50,Main-207+,,0,0,0,,You're as diligent\Nas ever, I see.
-Dialogue: 50,0:09:16.50,0:09:18.79,Main-207+,,0,0,0,,[DRAKE]\NYou're as\Ndiligent as ever, I see.
-Dialogue: 50,0:09:18.79,0:09:18.85,Main-207+,,0,0,0,,Well, I'm only following\Nthe protocol is all, you know?
-Dialogue: 50,0:09:18.85,0:09:22.50,Main-207+,,0,0,0,,Well, I'm only following\Nthe protocol is all! You know!
-Dialogue: 50,0:09:22.50,0:09:22.56,Main-207+,,0,0,0,,Oh, yeah! By the way!
-Dialogue: 50,0:09:22.56,0:09:24.96,Main-207+,,0,0,0,,Oh, yeah! By the way!
-Dialogue: 50,0:09:24.96,0:09:25.02,Main-207+,,0,0,0,,I have an urgent report\Nfor you. Captain!
-Dialogue: 50,0:09:25.02,0:09:28.77,Main-207+,,0,0,0,,I have an urgent report\Nfor you, Captain.
-Dialogue: 50,0:09:37.09,0:09:38.55,Main-207+,,0,0,0,,You're serious?
-Dialogue: 50,0:09:38.55,0:09:40.93,Main-207+,,0,0,0,,That's the current state\Nof affairs out there?
-Dialogue: 50,0:09:40.93,0:09:42.18,Main-207+,,0,0,0,,{\an8}Sadly.
-Dialogue: 50,0:09:42.18,0:09:44.06,Main-207+,,0,0,0,,{\an8}We're having trouble\Nkeeping up with it all.
-Dialogue: 50,0:09:44.06,0:09:47.44,Main-207+,,0,0,0,,{\an8}Even with every active\NMarine on our side.
-Dialogue: 50,0:09:47.44,0:09:49.86,Main-207+,,0,0,0,,For your situation,\Nit's going as planned,
-Dialogue: 50,0:09:49.86,0:09:52.36,Main-207+,,0,0,0,,so the military won't\Nbe getting involved.
-Dialogue: 50,0:09:52.36,0:09:54.74,Main-207+,,0,0,0,,Not like we have\Nthe manpower, anyway.
-Dialogue: 50,0:09:54.74,0:09:56.24,Main-207+,,0,0,0,,Probably for the best.
-Dialogue: 50,0:09:56.24,0:09:59.41,Main-207+,,0,0,0,,Wano and the World Government\Naren't allied, regardless.
-Dialogue: 50,0:09:59.41,0:10:03.62,Main-207+,,0,0,0,,So, tell me what you know about\NBig Mom arriving at Onigashima.
-Dialogue: 50,0:10:04.78,0:10:07.04,Main-207+,,0,0,0,,Gladly. The Navy's banking\Non Kaido and Big Mom's
-Dialogue: 50,0:10:07.04,0:10:09.83,Main-207+,,0,0,0,,long-standing grudge\Nto get explosive.
-Dialogue: 50,0:10:09.83,0:10:12.21,Main-207+,,0,0,0,,We're hoping those two\Ntake each other out.
-Dialogue: 50,0:10:12.21,0:10:13.42,Main-207+,,0,0,0,,I thought so.
-Dialogue: 50,0:10:13.42,0:10:15.46,Main-207+,,0,0,0,,Hate to report\Nthis next bit then.
-Dialogue: 50,0:10:15.46,0:10:17.13,Main-207+,,0,0,0,,I highly doubt\Nwe can count on them
-Dialogue: 50,0:10:17.13,0:10:20.26,Main-207+,,0,0,0,,being at each other's\Nthroats anymore.
-Dialogue: 50,0:10:20.26,0:10:23.51,Main-207+,,0,0,0,,It turns out they're teaming up.
-Dialogue: 50,0:10:24.67,0:10:25.43,Main-207+,,0,0,0,,[COBY]\NHuh? Wh-Wh-What?
-Dialogue: 50,0:10:25.43,0:10:27.77,Main-207+,,0,0,0,,Are you joking with me?
-Dialogue: 50,0:10:31.82,0:10:35.57,Main-207+,,0,0,0,,[DRAKE]\NAs for Straw Hat Luffy,\Nit's a stalemate.
-Dialogue: 50,0:10:35.57,0:10:37.95,Main-207+,,0,0,0,,There's been no news\Nof his breakout.
-Dialogue: 50,0:10:37.95,0:10:39.11,Main-207+,,0,0,0,,I should also mention,
-Dialogue: 50,0:10:39.11,0:10:40.91,Main-207+,,0,0,0,,while I was in the\Ncapital the other day,
-Dialogue: 50,0:10:40.91,0:10:44.04,Main-207+,,0,0,0,,I happened to spot\NCipher Pol 0.
-Dialogue: 50,0:10:44.04,0:10:47.25,Main-207+,,0,0,0,,Huh? Why are they in Wano?
-Dialogue: 50,0:10:47.25,0:10:49.46,Main-207+,,0,0,0,,Really hoping I'm\Nwrong about this.
-Dialogue: 50,0:10:49.46,0:10:51.42,Main-207+,,0,0,0,,But it would imply that\Nthe Government's colluding
-Dialogue: 50,0:10:51.42,0:10:56.13,Main-207+,,0,0,0,,with a pirate-ruled country\Nto conduct some nasty business.
-Dialogue: 50,0:10:58.38,0:11:00.68,Main-207+,,0,0,0,,[DRAKE]\NI'm sure you're\Nin a state of shock.
-Dialogue: 50,0:11:00.68,0:11:03.34,Main-207+,,0,302,0,,I was too when I found out.
-Dialogue: 50,0:11:13.44,0:11:16.40,Main-207+,,0,0,0,,[DRAKE]\NIn any case, where are you now?
-Dialogue: 50,0:11:16.40,0:11:18.03,Main-207+,,0,0,0,,Traveling.
-Dialogue: 50,0:11:18.03,0:11:20.74,Main-207+,,0,0,0,,I'm on my way to\Nthe Island of Women.
-Dialogue: 50,0:11:25.62,0:11:28.41,Main-207+,,0,0,0,,[COBY]\NWe're going to\Ncapture Boa Hancock.
-Dialogue: 50,0:11:29.04,0:11:30.50,Main-207+,,0,0,0,,What the hell?
-Dialogue: 50,0:11:30.50,0:11:33.88,Main-207+,,0,0,0,,Why is there an entire fleet\Ncrossing the Calm Belt?
-Dialogue: 50,0:11:33.88,0:11:36.30,Main-207+,,0,0,0,,Wait, is that the Navy?
-Dialogue: 50,0:11:36.30,0:11:38.80,Main-207+,,0,0,0,,Huh? Margaret!
-Dialogue: 50,0:11:38.80,0:11:41.80,Thoughts-207+,,0,0,0,,[MARGARET]\NWhatever they want\Nwith us, it can't be good.
-Dialogue: 50,0:11:42.26,0:11:43.59,Main-207+,,0,0,0,,[crowd cheers]
-Dialogue: 50,0:11:43.59,0:11:46.51,Narrator-207+,,0,0,0,,[NARRATOR]\NThe news continued\Nto spread across the world.
-Dialogue: 50,0:11:47.93,0:11:50.64,Main-207+,,0,0,0,,'Bout time! They shoulda\Ndone this a long time ago!
-Dialogue: 50,0:11:50.64,0:11:53.90,Main-207+,,0,0,0,,I know! It was wrong to\Nwork with pirates anyway!
-Dialogue: 50,0:11:53.90,0:11:55.44,Main-207+,,0,0,0,,Let 'em all die!
-Dialogue: 50,0:11:55.44,0:11:58.44,Narrator-207+,,0,0,0,,[NARRATOR]\NThere were many\Nwho celebrated the report.
-Dialogue: 50,0:11:59.60,0:12:01.82,Main-207+,,0,0,0,,[Man B laughs]\NThose dumb Government lapdogs
-Dialogue: 50,0:12:01.82,0:12:03.45,Main-207+,,0,0,0,,are finally goin' away!
-Dialogue: 50,0:12:03.45,0:12:04.66,Main-207+,,0,0,0,,Screw you, Empress!
-Dialogue: 50,0:12:04.66,0:12:05.87,Main-207+,,0,0,0,,Screw you, Hawk-Eye!
-Dialogue: 50,0:12:05.87,0:12:07.20,Main-207+,,0,0,0,,Screw you, Clown!
-Dialogue: 50,0:12:07.20,0:12:11.41,Main-207+,,0,0,0,,You good-for-nothing looters\Ncan just piss off!
-Dialogue: 50,0:12:11.41,0:12:12.92,Narrator-207+,,0,0,0,,[NARRATOR]\NThose who had suffered
-Dialogue: 50,0:12:12.92,0:12:15.50,Narrator-207+,,0,0,0,,at the hands of pirates\Nespecially welcomed the news.
-Dialogue: 50,0:12:15.50,0:12:18.96,Main-207+,,0,0,0,,Really? I'm no fan, but imagine\Nhow the war in Marineford
-Dialogue: 50,0:12:18.96,0:12:20.42,Main-207+,,0,0,0,,would've gone without them!
-Dialogue: 50,0:12:20.42,0:12:22.76,Main-207+,,0,0,0,,[MAN M]\NThe nobles voted on this?
-Dialogue: 50,0:12:22.76,0:12:24.39,Main-207+,,0,0,0,,[MAN N]\NI bet the Navy acts right away.
-Dialogue: 50,0:12:24.39,0:12:26.55,Main-207+,,0,0,0,,Are you absolutely\Ncertain about this?
-Dialogue: 50,0:12:26.55,0:12:30.14,Main-207+,,0,0,0,,But that was one of the three\Ngreat powers of the world!
-Dialogue: 50,0:12:30.14,0:12:31.56,Narrator-207+,,0,0,0,,[NARRATOR]\NHowever, for those aware of
-Dialogue: 50,0:12:31.56,0:12:33.81,Narrator-207+,,0,0,0,,their involvement in\Nthe War of the Best,
-Dialogue: 50,0:12:33.81,0:12:35.36,Narrator-207+,,0,0,0,,and those concerned about how
-Dialogue: 50,0:12:35.36,0:12:37.77,Narrator-207+,,0,0,0,,the distribution\Nof power will fall,
-Dialogue: 50,0:12:37.77,0:12:41.32,Narrator-207+,,0,0,0,,the discovery was\Na truly alarming situation.
-Dialogue: 50,0:12:43.40,0:12:45.36,Narrator-207+,,0,0,0,,[NARRATOR]\NThe controversial\Narticle that covered
-Dialogue: 50,0:12:45.36,0:12:47.20,Narrator-207+,,0,0,0,,the events of\Nthis year's Reverie
-Dialogue: 50,0:12:47.20,0:12:50.49,Narrator-207+,,0,0,0,,evoked many different emotions\Nfrom all ears who heard it.
-Dialogue: 50,0:12:50.49,0:12:52.33,Narrator-207+,,0,0,0,,But for better or for worse,
-Dialogue: 50,0:12:52.33,0:12:54.83,Narrator-207+,,0,0,0,,the abolition of the\NSeven Warlords of the Sea
-Dialogue: 50,0:12:54.83,0:12:57.29,Narrator-207+,,0,0,0,,was absolute.
-Dialogue: 50,0:12:57.29,0:13:00.00,Narrator-207+,,0,0,0,,Before their dissolution,\Nthe Warlords consisted of
-Dialogue: 50,0:13:00.00,0:13:02.22,Narrator-207+,,0,0,0,,many of the world's\Nstrongest pirates.
-Dialogue: 50,0:13:02.22,0:13:04.38,Narrator-207+,,0,0,0,,Officially recognized by\Nthe World Government,
-Dialogue: 50,0:13:04.38,0:13:06.05,Narrator-207+,,0,0,0,,their crimes were overlooked,
-Dialogue: 50,0:13:06.05,0:13:08.10,Narrator-207+,,0,0,0,,in exchange for their\Nuse as deterrents
-Dialogue: 50,0:13:08.10,0:13:09.97,Narrator-207+,,0,0,0,,against other criminals.
-Dialogue: 50,0:13:09.97,0:13:11.89,Narrator-207+,,0,0,0,,As one might expect\Nwhen dealing with
-Dialogue: 50,0:13:11.89,0:13:14.02,Narrator-207+,,0,0,0,,such volatile personalities,
-Dialogue: 50,0:13:14.02,0:13:17.52,Narrator-207+,,0,0,0,,the roster rotated\Nover the years.
-Dialogue: 50,0:13:17.52,0:13:21.98,Main-207+,,0,0,0,,Former members include...
-Dialogue: 50,0:13:21.98,0:13:23.65,Narrator-207+,,0,0,0,,[NARRATOR]\NCrocodile.
-Dialogue: 50,0:13:23.65,0:13:24.99,Narrator-207+,,0,0,0,,After growing in power,
-Dialogue: 50,0:13:24.99,0:13:29.08,Narrator-207+,,0,0,0,,he attempted a coup\Nin the Kingdom of Alabasta.
-Dialogue: 50,0:13:29.08,0:13:32.58,Narrator-207+,,0,0,0,,Luckily, Luffy was able to\Nstop him before he succeeded,
-Dialogue: 50,0:13:32.58,0:13:36.79,Narrator-207+,,0,0,0,,and he was expelled\Nfrom the Seven Warlords.
-Dialogue: 50,0:13:36.79,0:13:38.75,Narrator-207+,,0,0,0,,It didn't take long\Nto replace him.
-Dialogue: 50,0:13:38.75,0:13:42.50,Narrator-207+,,0,0,0,,The man promoted to fill\Nthe role was Marshal D. Teach.
-Dialogue: 50,0:13:42.50,0:13:44.42,Narrator-207+,,0,0,0,,However, that didn't last long.
-Dialogue: 50,0:13:44.42,0:13:45.88,Narrator-207+,,0,0,0,,He announced his resignation
-Dialogue: 50,0:13:45.88,0:13:49.60,Narrator-207+,,0,0,0,,after stealing\NWhitebeard's power.
-Dialogue: 50,0:13:49.60,0:13:52.26,Narrator-207+,,0,0,0,,Then there was the\N"First Son of the Sea" Jinbe,
-Dialogue: 50,0:13:52.26,0:13:55.52,Narrator-207+,,0,0,0,,whose sense of justice\Nput him at odds with the Navy.
-Dialogue: 50,0:13:55.52,0:13:59.19,Narrator-207+,,0,0,0,,He declared his departure\Nduring the War of the Best.
-Dialogue: 50,0:14:01.48,0:14:04.49,Narrator-207+,,0,0,0,,[NARRATOR]\NAnother former member\Nwas Gecko Moria.
-Dialogue: 50,0:14:04.49,0:14:07.49,Narrator-207+,,0,0,0,,This ghoulish figure, who had\Na run-in with the Straw Hats,
-Dialogue: 50,0:14:07.49,0:14:10.53,Narrator-207+,,0,0,0,,also took part in\Nthe War of the Best.
-Dialogue: 50,0:14:12.57,0:14:14.58,Narrator-207+,,0,0,0,,[NARRATOR]\NHowever, after the skirmish,
-Dialogue: 50,0:14:14.58,0:14:16.79,Narrator-207+,,0,0,0,,he was deemed\Nill-suited for the role,
-Dialogue: 50,0:14:16.79,0:14:20.04,Narrator-207+,,0,0,0,,and the Government sent out\Nmen to eliminate him.
-Dialogue: 50,0:14:20.04,0:14:24.92,Narrator-207+,,0,0,0,,Then there's the Heavenly Demon,\NDon Quixote Doflamingo.
-Dialogue: 50,0:14:24.92,0:14:27.05,Narrator-207+,,0,0,0,,He earned his notoriety\Nfor many reasons,
-Dialogue: 50,0:14:27.05,0:14:28.97,Narrator-207+,,0,0,0,,including overthrowing\NDressrosa,
-Dialogue: 50,0:14:28.97,0:14:30.89,Narrator-207+,,0,0,0,,trafficking artificial\NDevil Fruits,
-Dialogue: 50,0:14:30.89,0:14:34.56,Narrator-207+,,0,0,0,,as well as being an influential\Nunderground broker.
-Dialogue: 50,0:14:35.71,0:14:37.68,Narrator-207+,,0,0,0,,However, his position\Nin the system
-Dialogue: 50,0:14:37.68,0:14:41.65,Narrator-207+,,0,0,0,,was revoked after being defeated\Nby Luffy and his allies.
-Dialogue: 50,0:14:42.65,0:14:44.86,Narrator-207+,,0,0,0,,[NARRATOR]\NOne of which was Trafalgar Law,
-Dialogue: 50,0:14:44.86,0:14:46.65,Narrator-207+,,0,0,0,,another Warlord of the Sea.
-Dialogue: 50,0:14:46.65,0:14:48.49,Narrator-207+,,0,0,0,,However, thanks to\Nhis involvement
-Dialogue: 50,0:14:48.49,0:14:50.49,Narrator-207+,,0,0,0,,in the liberation of Dressrosa,
-Dialogue: 50,0:14:50.49,0:14:52.74,Narrator-207+,,0,0,0,,he too was stripped of his role.
-Dialogue: 50,0:14:52.74,0:14:54.49,Narrator-207+,,0,0,0,,There is another\Ngroup of pirates
-Dialogue: 50,0:14:54.49,0:14:57.54,Narrator-207+,,0,0,0,,even more fearsome\Nthan the Warlords.
-Dialogue: 50,0:14:58.29,0:15:00.12,Narrator-207+,,0,0,0,,The Four Emperors.
-Dialogue: 50,0:15:00.12,0:15:03.79,Narrator-207+,,0,0,0,,They are opposed by\Nthe Marines of the Navy.
-Dialogue: 50,0:15:03.79,0:15:06.80,Narrator-207+,,0,0,0,,The Seven Warlords\Nexist in the middle.
-Dialogue: 50,0:15:06.80,0:15:09.55,Narrator-207+,,0,0,0,,These three great powers\Nhave seemingly
-Dialogue: 50,0:15:09.55,0:15:12.14,Narrator-207+,,0,0,0,,kept peace in the world\Nfor many years.
-Dialogue: 50,0:15:12.14,0:15:13.22,Narrator-207+,,0,0,0,,However...
-Dialogue: 50,0:15:13.22,0:15:15.56,Narrator-207+,,0,0,0,,Two leaders emerged\Nwhose nations
-Dialogue: 50,0:15:15.56,0:15:17.60,Narrator-207+,,0,0,0,,had suffered because\Nof the Warlords.
-Dialogue: 50,0:15:17.60,0:15:20.52,Narrator-207+,,0,0,0,,King Nefeltari Cobra\Nof Alabasta.
-Dialogue: 50,0:15:20.52,0:15:23.94,Narrator-207+,,0,0,0,,And Riku Doldo the Third\Nof Dressrosa.
-Dialogue: 50,0:15:23.94,0:15:27.61,Narrator-207+,,0,0,0,,They led a heartfelt\Nargument at the Reverie.
-Dialogue: 50,0:15:27.61,0:15:30.15,Narrator-207+,,0,0,0,,The abolition of the\NSeven Warlord system
-Dialogue: 50,0:15:30.15,0:15:31.53,Narrator-207+,,0,0,0,,was their solution.
-Dialogue: 50,0:15:31.53,0:15:36.16,Narrator-207+,,0,0,0,,The matter was put to\Na majority vote, and passed.
-Dialogue: 50,0:15:36.95,0:15:37.00,Main-207+,,0,0,0,,As of this day,\Nyou no longer have
-Dialogue: 50,0:15:37.00,0:15:38.70,Main-207+,,0,0,0,,As of this day,\Nyou no longer have
-Dialogue: 50,0:15:38.70,0:15:38.92,Main-207+,,0,0,0,,any ties to the\NWorld Government!
-Dialogue: 50,0:15:38.92,0:15:40.75,Main-207+,,0,0,0,,any ties to the\NWorld Government!
-Dialogue: 50,0:15:40.75,0:15:40.84,Main-207+,,0,0,0,,All of your\Nprivileges and rights
-Dialogue: 50,0:15:40.84,0:15:42.54,Main-207+,,0,0,0,,All of your privileges\Nand rights as one of
-Dialogue: 50,0:15:42.54,0:15:43.18,Main-207+,,0,0,0,,as one of the Seven Warlords\Nhave been immediately revoked!
-Dialogue: 50,0:15:43.18,0:15:46.17,Main-207+,,0,0,0,,the Seven Warlords have\Nbeen immediately revoked!
-Dialogue: 50,0:15:46.17,0:15:46.30,Main-207+,,0,0,0,,Is that clear?
-Dialogue: 50,0:15:46.30,0:15:48.38,Main-207+,,0,0,0,,Is that clear?
-Dialogue: 50,0:15:48.38,0:15:48.51,Main-207+,,0,0,0,,{\an8\i1}Buggy? I know you're there.
-Dialogue: 50,0:15:48.51,0:15:51.26,Main-207+,,0,0,0,,{\an8\i1}Buggy! I know you're there.
-Dialogue: 50,0:15:51.26,0:15:51.31,Main-207+,,0,0,0,,{\an8\i1}You're nothing but\Na pirate again!
-Dialogue: 50,0:15:51.31,0:15:54.40,Main-207+,,0,0,0,,{\an8\i1}You're nothing but\Na pirate again!
-Dialogue: 50,0:15:54.40,0:15:54.43,Main-207+,,0,0,0,,How is any of\Nthis crap fair, huh?
-Dialogue: 50,0:15:54.43,0:15:56.86,Main-207+,,0,0,0,,How is any of\Nthis crap fair, huh?
-Dialogue: 50,0:15:56.86,0:15:58.57,Main-207+,,0,0,0,,First, you declare me a Warlord,
-Dialogue: 50,0:15:58.57,0:15:58.60,Main-207+,,0,0,0,,then you jerk me around\Nand take it away?
-Dialogue: 50,0:15:58.60,0:16:00.77,Main-207+,,0,0,0,,then you jerk me around\Nand take it away?
-Dialogue: 50,0:16:00.77,0:16:00.90,Main-207+,,0,0,0,,And now you wanna arrest me
-Dialogue: 50,0:16:00.90,0:16:02.19,Main-207+,,0,0,0,,And now you wanna\Narrest me because
-Dialogue: 50,0:16:02.19,0:16:02.61,Main-207+,,0,0,0,,because you morons were\Ndumb enough to be scammed
-Dialogue: 50,0:16:02.61,0:16:04.16,Main-207+,,0,0,0,,you morons were\Ndumb enough to be
-Dialogue: 50,0:16:04.16,0:16:04.52,Main-207+,,0,0,0,,scammed by Crocodile\Nand Doflamingo?
-Dialogue: 50,0:16:04.52,0:16:06.57,Main-207+,,0,0,0,,by Crocodile and Doflamingo?
-Dialogue: 50,0:16:06.57,0:16:06.66,Main-207+,,0,0,0,,That has nothing to do with me!
-Dialogue: 50,0:16:06.66,0:16:08.40,Main-207+,,0,0,0,,That has nothing to do with me!
-Dialogue: 50,0:16:08.40,0:16:08.62,Main-207+,,0,0,0,,Do you imbeciles\Neven hear yourselves?
-Dialogue: 50,0:16:08.62,0:16:11.32,Main-207+,,0,0,0,,Do you imbeciles\Neven hear yourselves?
-Dialogue: 50,0:16:11.32,0:16:11.37,Main-207+,,0,0,0,,[MOHJI]\NThey have\Nthe whole coast surrounded!
-Dialogue: 50,0:16:11.37,0:16:14.53,Main-207+,,0,0,0,,[MOHJI]\NThey have\Nthe whole coast surrounded!
-Dialogue: 50,0:16:14.53,0:16:17.37,Main-207+,,0,0,0,,We got a plan, Boss?
-Dialogue: 50,0:16:17.37,0:16:21.33,Thoughts-207+,,0,0,0,,[BUGGY]\NThese buzzkills are\Nscrewing up my life plans!
-Dialogue: 50,0:16:21.33,0:16:22.87,Main-207+,,0,0,0,,[WEEVIL]\NWhat's going on here?
-Dialogue: 50,0:16:22.87,0:16:26.00,Main-207+,,0,0,0,,I thought the Navy was supposed\Nto be on our side though!
-Dialogue: 50,0:16:26.00,0:16:28.67,Main-207+,,0,0,0,,What do you think should we do?
-Dialogue: 50,0:16:28.67,0:16:30.80,Main-207+,,0,0,0,,Hey? Mommy?
-Dialogue: 50,0:16:30.80,0:16:32.42,Main-207+,,0,0,0,,[alarm blaring]
-Dialogue: 50,0:16:32.42,0:16:36.10,Main-207+,,0,0,0,,[MARINE A]\NSurrender yourself\Nat once, "Hawk-Eye" Mihawk!
-Dialogue: 50,0:16:36.10,0:16:38.35,Main-207+,,0,0,0,,Let's get this over with!
-Dialogue: 50,0:16:39.31,0:16:42.44,Main-207+,,0,0,0,,[GLORIOSA]\NSnake Princess!\NWe have a situation!
-Dialogue: 50,0:16:42.44,0:16:44.06,Main-207+,,0,0,0,,There's been a report\Nyour title as
-Dialogue: 50,0:16:44.06,0:16:46.40,Main-207+,,0,0,0,,a Warlord of the Sea\Nhas been ripped away!
-Dialogue: 50,0:16:46.40,0:16:47.19,Main-207+,,0,0,0,,[Kuja Tribe gasps]
-Dialogue: 50,0:16:47.19,0:16:47.73,Main-207+,,0,0,0,,Granny Nyon! Navy ships\Nare approaching fast!
-Dialogue: 50,0:16:47.73,0:16:50.73,Main-207+,,0,0,0,,Granny Nyon! Navy ships\Nare approaching fast!
-Dialogue: 50,0:16:50.73,0:16:50.78,Main-207+,,0,0,0,,Huh? Already?\NThis surely means trouble!
-Dialogue: 50,0:16:50.78,0:16:54.74,Main-207+,,0,0,0,,Huh? Already?\NThis surely means trouble!
-Dialogue: 50,0:16:57.83,0:16:59.54,Main-207+,,0,0,0,,Snake Princess.
-Dialogue: 50,0:16:59.54,0:17:03.33,Main-207+,,0,0,0,,[HANCOCK]\NWe have the advantage.
-Dialogue: 50,0:17:03.33,0:17:05.29,Main-207+,,0,0,0,,They've forgotten.
-Dialogue: 50,0:17:05.29,0:17:07.92,Main-207+,,0,0,0,,[MOHJI]\NWe're in it deep,\NChairman Buggy!
-Dialogue: 50,0:17:07.92,0:17:08.83,Main-207+,,0,0,0,,Should we try to run?
-Dialogue: 50,0:17:08.83,0:17:10.13,Main-207+,,0,0,0,,Should we try to run?
-Dialogue: 50,0:17:10.13,0:17:10.49,Main-207+,,0,0,0,,Of course not!
-Dialogue: 50,0:17:10.49,0:17:11.47,Main-207+,,0,0,0,,Of course not!
-Dialogue: 50,0:17:11.47,0:17:11.83,Main-207+,,0,0,0,,We are gonna give them\Nthe fight of their lives!
-Dialogue: 50,0:17:11.83,0:17:14.75,Main-207+,,0,0,0,,We are gonna give them\Nthe fight of their lives!
-Dialogue: 50,0:17:18.77,0:17:23.85,Main-207+,,0,0,0,,It's time to get flashy!\NYou cowards!
-Dialogue: 50,0:17:23.85,0:17:28.98,Main-207+,,0,0,0,,[Buggy Pirates cheer]\NThat's our chairman for ya!
-Dialogue: 50,0:17:28.98,0:17:33.03,Main-207+,,0,0,0,,[BUGGY PIRATES]\NBuggy! Buggy! Buggy! Buggy!
-Dialogue: 50,0:17:33.03,0:17:33.14,Main-207+,,0,0,0,,[BUCKIN]\NOpposing us will be\Nthe last mistake you ever make!
-Dialogue: 50,0:17:33.14,0:17:36.58,Main-207+,,0,0,0,,[BUCKIN]\NOpposing us will be\Nthe last mistake you ever make!
-Dialogue: 50,0:17:36.58,0:17:36.65,Main-207+,,0,0,0,,You can't say I didn't warn you!
-Dialogue: 50,0:17:36.65,0:17:39.16,Main-207+,,0,0,0,,You can't say I didn't warn you!
-Dialogue: 50,0:17:39.16,0:17:40.31,Main-207+,,0,0,0,,Weevil! Approval to\Ngive them hell!
-Dialogue: 50,0:17:40.31,0:17:42.96,Main-207+,,0,0,0,,Weevil! Approval to\Ngive them hell!
-Dialogue: 50,0:17:42.96,0:17:42.98,Main-207+,,0,0,0,,[WEEVIL]\NOh yeah, Mommy?\NI'm gonna rip 'em apart then!
-Dialogue: 50,0:17:42.98,0:17:47.70,Main-207+,,0,0,0,,[WEEVIL]\NOh yeah, Mommy?\NI'm gonna rip 'em apart then!
-Dialogue: 50,0:17:49.21,0:17:49.28,Main-207+,,0,0,0,,In the name of Whitebeard,\NI'll stomp all of you!
-Dialogue: 50,0:17:49.28,0:17:52.99,Main-207+,,0,0,0,,In the name of Whitebeard,\NI'll stomp all of you!
-Dialogue: 50,0:17:52.99,0:17:53.17,Main-207+,,0,0,0,,[MIHAWK]\NI feel a shudder of excitement.
-Dialogue: 50,0:17:53.17,0:17:55.46,Main-207+,,0,0,0,,[MIHAWK]\NI feel a shudder of excitement.
-Dialogue: 50,0:17:55.46,0:17:55.51,Main-207+,,0,0,0,,It's been a long time.
-Dialogue: 50,0:17:55.51,0:17:58.14,Main-207+,,0,0,0,,It's been a long time.
-Dialogue: 50,0:17:58.92,0:17:59.06,Main-207+,,0,0,0,,I suppose I'm the one\Nbeing chased now.
-Dialogue: 50,0:17:59.06,0:18:02.14,Main-207+,,0,0,0,,I suppose I'm the one\Nbeing chased now.
-Dialogue: 50,0:18:02.67,0:18:03.98,Main-207+,,0,0,0,,[chuckles]
-Dialogue: 50,0:18:03.98,0:18:04.09,Main-207+,,0,0,0,,There's a good reason why we\Nwere chosen to become Warlords.
-Dialogue: 50,0:18:04.09,0:18:06.18,Main-207+,,0,0,0,,There's a good reason\Nwhy we were chosen
-Dialogue: 50,0:18:06.18,0:18:08.18,Main-207+,,0,0,0,,to become Warlords.
-Dialogue: 50,0:18:09.40,0:18:09.47,Main-207+,,0,0,0,,Because we're powerful,\Noverwhelmingly so.
-Dialogue: 50,0:18:09.47,0:18:12.90,Main-207+,,0,0,15,,Because we're powerful.\NOverwhelmingly so.
-Dialogue: 50,0:18:12.90,0:18:15.24,Thoughts-207+,,0,0,0,,[BUGGY]\NI'll be counting\Non you guys, all right?
-Dialogue: 50,0:18:15.24,0:18:17.95,Thoughts-207+,,0,0,0,,Show 'em what we're made of.
-Dialogue: 50,0:18:17.95,0:18:21.87,Thoughts-207+,,0,0,0,,[cackles]
-Dialogue: 50,0:18:17.95,0:18:21.87,Thoughts-207+,,0,0,0,,[cackles]
+Dialogue: 100,0:00:13.63,0:00:15.34,Narrator-207+,Narrator,0,0,0,,[NARRATOR] The World Conference known as
+Dialogue: 100,0:00:15.34,0:00:17.63,Narrator-207+,Narrator,0,0,0,,the Reverie has concluded.
+Dialogue: 100,0:00:17.63,0:00:20.72,Narrator-207+,Narrator,0,0,0,,It is a meeting that occurs\Nevery four years,
+Dialogue: 100,0:00:20.72,0:00:23.31,Narrator-207+,Narrator,0,0,0,,where a council of 50\Nworld leaders gather,
+Dialogue: 100,0:00:23.31,0:00:26.60,Narrator-207+,Narrator,0,0,0,,representing some\Nof the 170 nations
+Dialogue: 100,0:00:26.60,0:00:29.98,Narrator-207+,Narrator,0,0,0,,affiliated under\Nthe World Government.
+Dialogue: 100,0:00:34.98,0:00:37.28,Narrator-207+,Narrator,0,0,0,,[NARRATOR] As it often does,\Nthe event ended with
+Dialogue: 100,0:00:37.28,0:00:39.36,Narrator-207+,Narrator,0,0,0,,a great sense of uncertainty.
+Dialogue: 100,0:00:39.36,0:00:43.24,Narrator-207+,Narrator,0,0,0,,The representatives went home\Nwithout much reassurance.
+Dialogue: 100,0:00:43.24,0:00:48.33,Narrator-207+,Narrator,0,0,0,,Then. One week later.
+Dialogue: 100,0:00:49.78,0:00:53.20,Main-207+,Neptune,0,0,20,,[NEPTUNE] Goodness,\Nthat's always such a trek.
+Dialogue: 100,0:00:53.20,0:00:54.91,Main-207+,Neptune,0,0,0,,It's good to be home.
+Dialogue: 100,0:00:54.91,0:00:58.16,Main-207+,Neptune,0,0,0,,Heading up to the surface world\Nalways takes so much out of me.
+Dialogue: 100,0:00:58.58,0:01:02.17,Main-207+,Shirahoshi,0,0,0,,Uh, I wanted to thank you\Nfor escorting us back safely!
+Dialogue: 100,0:01:02.58,0:01:04.50,Main-207+,Shirahoshi,0,0,0,,Mister Luffy's Grandpa!
+Dialogue: 100,0:01:04.50,0:01:07.42,Main-207+,Garp,0,0,0,,I bet that excursion must have\Nbeen pretty draining on you!
+Dialogue: 100,0:01:07.42,0:01:09.80,Main-207+,Garp,0,0,0,,Soundin' tuckered\Nthere out, Neptune!
+Dialogue: 100,0:01:11.84,0:01:13.55,Main-207+,Neptune,0,0,0,,You can say that again!
+Dialogue: 100,0:01:13.55,0:01:15.64,Main-207+,Neptune,0,0,0,,Garp, why don't you take a load off
+Dialogue: 100,0:01:15.64,0:01:16.01,Main-207+,Neptune,0,0,0,,and get some\Nwell-deserved rest, okay?
+Dialogue: 100,0:01:16.01,0:01:17.60,Main-207+,Neptune,0,0,0,,and get some well-deserved rest?
+Dialogue: 100,0:01:17.60,0:01:20.94,Main-207+,Garp,0,0,0,,Well, maybe I'll stay\Nfor a cup of tea or two,
+Dialogue: 100,0:01:20.94,0:01:22.69,Main-207+,Garp,0,0,0,,but not much longer.
+Dialogue: 100,0:01:22.69,0:01:24.94,Main-207+,Garp,0,0,0,,Wouldn't want to be lax\Nat a time like this.
+Dialogue: 100,0:01:25.72,0:01:26.07,Main-207+,Garp,0,0,0,,[GARP] The Reverie always\Nseems to result in chaos.
+Dialogue: 100,0:01:26.07,0:01:30.40,Main-207+,Garp,0,0,0,,The Reverie always seems\Nto result in chaos.
+Dialogue: 100,0:01:30.40,0:01:31.82,Main-207+,Garp,0,0,0,,To put it simply, when you have
+Dialogue: 100,0:01:31.82,0:01:34.57,Main-207+,Garp,0,0,0,,50 heads of state\Nin the same room,
+Dialogue: 100,0:01:34.57,0:01:36.78,Main-207+,Garp,0,0,0,,you can't expect them to get along.
+Dialogue: 100,0:01:36.78,0:01:39.87,Main-207+,Garp,0,0,0,,Each country is only thinking\Nabout their own problems.
+Dialogue: 100,0:01:39.87,0:01:42.37,Main-207+,Garp,0,0,0,,The major powers will\Nstare each other down
+Dialogue: 100,0:01:42.37,0:01:45.50,Main-207+,Garp,0,0,0,,and let the smaller nations\Nsquabble over this and that.
+Dialogue: 100,0:01:48.34,0:01:50.92,Main-207+,Garp,0,0,0,,If you've got the resources\Nand technology,
+Dialogue: 100,0:01:50.92,0:01:52.59,Main-207+,Garp,0,0,0,,you're the shot caller.
+Dialogue: 100,0:01:54.89,0:01:57.14,Main-207+,Garp,0,0,0,,They say all countries are equal,
+Dialogue: 100,0:01:57.14,0:01:59.26,Main-207+,Garp,0,0,0,,but those words\Nnever hold any weight.
+Dialogue: 100,0:02:00.18,0:02:02.73,Main-207+,Garp,0,0,0,,As long as there are wealth\Nand religious differences,
+Dialogue: 100,0:02:02.73,0:02:05.94,Main-207+,Garp,0,0,0,,there will never be true\Nequality, unfortunately.
+Dialogue: 100,0:02:12.11,0:02:13.90,Main-207+,Garp,0,0,0,,When it's time to shake, they grin,
+Dialogue: 100,0:02:13.90,0:02:16.41,Main-207+,Garp,0,0,0,,then stomp each other's\Nfeet under the table.
+Dialogue: 100,0:02:16.41,0:02:18.41,Main-207+,Garp,0,0,0,,These rulers can\Nspeak for themselves,
+Dialogue: 100,0:02:18.41,0:02:20.58,Main-207+,Garp,0,0,0,,but can they speak\Nfor all their citizens
+Dialogue: 100,0:02:20.58,0:02:23.08,Main-207+,Garp,0,0,0,,or the citizens of other nations?
+Dialogue: 100,0:02:23.08,0:02:25.42,Main-207+,Garp,0,0,0,,The "round table"\Nis nothing but a myth.
+Dialogue: 100,0:02:25.42,0:02:26.71,Main-207+,Neptune,0,0,0,,Quite true.
+Dialogue: 100,0:02:26.71,0:02:28.42,Main-207+,Neptune,0,0,0,,As they say, you\Ncould cut the tension
+Dialogue: 100,0:02:28.42,0:02:30.30,Main-207+,Neptune,0,0,0,,in that room with a knife.
+Dialogue: 100,0:02:30.30,0:02:32.30,Main-207+,Neptune,0,0,0,,The source of that friction\Nis a history
+Dialogue: 100,0:02:32.30,0:02:34.26,Main-207+,Neptune,0,0,0,,that runs deep indeed.
+Dialogue: 100,0:02:34.26,0:02:36.55,Main-207+,Neptune,0,0,0,,And we are no exception.
+Dialogue: 100,0:02:37.05,0:02:39.43,Main-207+,Neptune,0,0,0,,Alas, the issues of the past are not
+Dialogue: 100,0:02:39.43,0:02:42.52,Main-207+,Neptune,0,0,0,,swept away so easily, or quietly.
+Dialogue: 100,0:02:44.27,0:02:46.02,Main-207+,Garp,0,0,0,,The way I see it,\Nas long as no blood's spilled
+Dialogue: 100,0:02:43.77,0:02:44.27,Main-207+,Garp,0,0,0,,The way I see it,\Nas long as no blood's
+Dialogue: 100,0:02:46.02,0:02:46.52,Main-207+,Garp,0,0,0,,spilled at the end of the day,
+Dialogue: 100,0:02:46.52,0:02:47.40,Main-207+,Garp,0,0,0,,at the end of the day,
+Dialogue: 100,0:02:47.40,0:02:49.48,Main-207+,Garp,0,0,0,,then I'm willing to call it peace.
+Dialogue: 100,0:02:50.32,0:02:53.32,Main-207+,Garp,0,0,0,,This year's Reverie was bad though.
+Dialogue: 100,0:02:53.32,0:02:55.49,Main-207+,Garp,0,0,0,,Maybe I should have\Nsaid something sooner,
+Dialogue: 100,0:02:55.49,0:02:57.95,Main-207+,Garp,0,0,0,,but there was an incident\Nthat happened.
+Dialogue: 100,0:02:57.95,0:02:59.91,Main-207+,Garp,0,0,0,,I haven't told anyone yet.
+Dialogue: 100,0:02:59.91,0:03:03.50,Main-207+,Garp,0,0,0,,It took place right after\Nthe Reverie was dismissed.
+Dialogue: 100,0:03:03.50,0:03:06.50,Main-207+,Garp,0,0,0,,I got a report when I\Nwas leaving on the ship.
+Dialogue: 100,0:03:06.83,0:03:08.96,Main-207+,Garp,0,0,0,,Let me preface this\Nby saying the Navy
+Dialogue: 100,0:03:08.96,0:03:11.92,Main-207+,Garp,0,0,0,,is using everything it's got\Nto settle this mess.
+Dialogue: 100,0:03:12.21,0:03:16.47,Main-207+,Garp,0,0,0,,Don't fear humans,\Nor the surface either!
+Dialogue: 100,0:03:16.47,0:03:17.84,Main-207+,Neptune,0,0,0,,What could've happened?
+Dialogue: 100,0:03:17.84,0:03:19.85,Main-207+,Neptune,0,0,0,,The report must have\Nbeen rather serious
+Dialogue: 100,0:03:19.85,0:03:21.97,Main-207+,Neptune,0,0,0,,for you to act this way, Garp.
+Dialogue: 100,0:03:22.68,0:03:25.60,Main-207+,Garp,0,0,0,,[GARP] It concerns\Nthe Alabasta Kingdom.
+Dialogue: 100,0:03:25.60,0:03:30.36,Main-207+,Garp,0,0,0,,Please say it isn't so.\NPrincess Vivi!
+Dialogue: 100,0:03:32.48,0:03:35.78,Narrator-207+,Narrator,0,0,0,,[NARRATOR] Shortly after\Nthe Reverie was dismissed,
+Dialogue: 100,0:03:35.78,0:03:38.16,Narrator-207+,Narrator,0,0,0,,the reporters were abuzz\Nat the headquarters
+Dialogue: 100,0:03:38.16,0:03:40.28,Narrator-207+,Narrator,0,0,0,,of the World Economic Journal.
+Dialogue: 100,0:03:40.28,0:03:43.45,Main-207+,Journalist A,0,0,0,,[JOURNALIST A] How are all these\Nthings happening at once?
+Dialogue: 100,0:03:43.45,0:03:46.29,Main-207+,Journalist B,0,0,0,,[JOURNALIST B] It's one thing\Nafter another! Jeez!
+Dialogue: 100,0:03:46.29,0:03:48.79,Main-207+,Journalist C,0,0,0,,[JOURNALIST C] We need\Na catchy headline for this!
+Dialogue: 100,0:03:50.50,0:03:52.59,Main-207+,Journalist A,0,0,0,,[JOURNALIST A] Which one is\Ngoing on the front page?
+Dialogue: 100,0:03:54.76,0:03:56.97,Main-207+,Morgans,0,0,0,,Hey! This is big for us!
+Dialogue: 100,0:03:57.80,0:03:59.93,Main-207+,Morgans,0,0,0,,Nothin' rakes in cash\Nlike an obituary!
+Dialogue: 100,0:03:59.93,0:04:01.10,Main-207+,Morgans,0,0,0,,That's the cover story, then!
+Dialogue: 100,0:04:01.10,0:04:02.51,Main-207+,Morgans,0,0,0,,Patience!
+Dialogue: 100,0:04:02.51,0:04:04.97,Main-207+,Morgans,0,0,0,,The resolution they\Npassed is juicy, too.
+Dialogue: 100,0:04:04.97,0:04:06.77,Main-207+,Morgans,0,0,0,,And there\Nwas an attempted murder.
+Dialogue: 100,0:04:06.77,0:04:08.23,Main-207+,Morgans,0,0,0,,So I have a plan!
+Dialogue: 100,0:04:08.23,0:04:09.40,Main-207+,Morgans,0,0,0,,What, Boss?
+Dialogue: 100,0:04:09.40,0:04:11.81,Main-207+,Morgans,0,0,0,,For the first time ever,\Nwe're running dual covers,
+Dialogue: 100,0:04:11.81,0:04:13.65,Main-207+,Morgans,0,0,0,,a story on front and back!
+Dialogue: 100,0:04:13.65,0:04:14.90,Main-207+,Journalists,0,0,0,,[JOURNALISTS] Okay!
+Dialogue: 100,0:04:14.90,0:04:18.20,Main-207+,Man a,0,0,0,,[MAN A] Sir! You've got a\Ntelegram from the Government.
+Dialogue: 100,0:04:18.20,0:04:20.86,Main-207+,Morgans,0,0,0,,[MORGANS] Hm? This a check?
+Dialogue: 100,0:04:21.62,0:04:22.99,Main-207+,Morgans,0,0,0,,Wow! Look at those zeros!
+Dialogue: 100,0:04:22.99,0:04:24.16,Main-207+,Morgans,0,0,0,,So they want me to cover up
+Dialogue: 100,0:04:24.16,0:04:27.00,Main-207+,Morgans,0,0,0,,one of these hot stories,\Ndo they? Gah.
+Dialogue: 100,0:04:27.00,0:04:29.12,Main-207+,Morgans,0,0,0,,Well, let's see which one it is.
+Dialogue: 100,0:04:29.12,0:04:29.96,Main-207-,Morgans,0,0,0,,[MORGANS gasps]
+Dialogue: 100,0:04:29.96,0:04:32.33,Main-207-,Morgans,0,0,0,,[MORGANS laughs]
+Dialogue: 100,0:04:32.33,0:04:35.34,Main-207+,Morgans,0,0,0,,I ain't passing on the biggest\Nscoop of my life!
+Dialogue: 100,0:04:35.34,0:04:37.55,Main-207+,Morgans,0,0,0,,There's no stopping this story!
+Dialogue: 100,0:04:37.55,0:04:39.42,Main-207+,Morgans,0,0,0,,They can keep their damn money.
+Dialogue: 100,0:04:40.22,0:04:41.34,Main-207+,Morgans,0,0,0,,You hear me?
+Dialogue: 100,0:04:41.34,0:04:43.47,Main-207+,Cipher Pol Agent,0,0,0,,This is a big mistake.
+Dialogue: 100,0:04:44.89,0:04:45.51,Main-207-,Cipher Pol Agent,0,0,0,,[gasps]
+Dialogue: 100,0:04:46.64,0:04:49.52,Main-207+,Cipher Pol Agent,0,0,0,,You're going to do as your told.\NIs that clear?
+Dialogue: 100,0:04:49.52,0:04:52.15,Main-207+,Morgans,0,0,0,,It's Cipher Pol?\NWhy are you here?
+Dialogue: 100,0:04:52.52,0:04:54.06,Main-207+,Cipher Pol Agent,0,0,0,,To make sure that you obey orders
+Dialogue: 100,0:04:54.06,0:04:56.94,Main-207+,Cipher Pol Agent,0,0,0,,from the World\NGovernment. Freeze!
+Dialogue: 100,0:04:56.94,0:05:00.20,Main-207-,Journalists,0,0,0,,[JOURNALISTS gasp, scream]
+Dialogue: 100,0:05:01.45,0:05:03.45,Main-207+,Morgans,0,0,0,,[MORGANS] Don't mess with\N"Big News" Morgans,
+Dialogue: 100,0:05:04.20,0:05:05.70,Main-207+,Morgans,0,0,0,,if y'know what's good for you!
+Dialogue: 100,0:05:07.33,0:05:08.95,Main-207-,Morgans,0,0,0,,[cp agent a groans]
+Dialogue: 100,0:05:10.50,0:05:12.62,Main-207+,Morgans,0,0,0,,When did this louse get in here?
+Dialogue: 100,0:05:12.62,0:05:13.71,Main-207-,Journalists,0,0,0,,[JOURNALISTS cheer]
+Dialogue: 100,0:05:13.71,0:05:14.67,Main-207-,Journalist D,0,0,0,,[JOURNALIST D gasps]
+Dialogue: 100,0:05:14.67,0:05:17.05,Main-207+,Journalist D,0,0,0,,You know he's\Na Government official, right?
+Dialogue: 100,0:05:18.42,0:05:20.84,Main-207+,Morgans,0,0,0,,It's time to boogie. Now!
+Dialogue: 100,0:05:20.84,0:05:22.72,Main-207+,Morgans,0,0,0,,We're compromised!
+Dialogue: 100,0:05:25.89,0:05:28.31,Main-207+,Morgans,0,0,0,,I may be a money-hungry scrooge,
+Dialogue: 100,0:05:28.31,0:05:31.31,Main-207+,Morgans,0,0,0,,but above all, I'm a journalist first!
+Dialogue: 100,0:05:32.02,0:05:34.94,Main-207+,Morgans,0,0,0,,I get people's hearts dancing\Nwith the stories I compose!
+Dialogue: 100,0:05:34.94,0:05:36.57,Main-207+,Morgans,0,0,0,,I'm a DJ of the press!
+Dialogue: 100,0:05:36.57,0:05:39.19,Main-207+,Morgans,0,0,0,,I decide what news is fit to print!
+Dialogue: 100,0:05:39.19,0:05:41.86,Main-207-,Morgans,0,0,0,,[laughs]
+Dialogue: 100,0:05:43.61,0:05:44.82,Main-207+,Journalist D,0,0,0,,[JOURNALIST D] Mr. Morgans!
+Dialogue: 100,0:05:44.82,0:05:47.03,Main-207+,Journalist D,0,0,0,,King Wapol of Drum\NKingdom is calling!
+Dialogue: 100,0:05:48.08,0:05:49.12,Main-207+,Morgans,0,0,0,,[MORGANS] He is?
+Dialogue: 100,0:05:51.58,0:05:52.87,Main-207+,Morgans,0,0,0,,[MORGANS] What does he want?
+Dialogue: 100,0:05:52.87,0:05:56.08,Main-207+,Journalist D,0,0,0,,[JOURNALIST D] It sounds like\Nhe has some leaked information!
+Dialogue: 100,0:05:56.42,0:05:57.80,Main-207+,Morgans,0,0,0,,[MORGANS] What?!
+Dialogue: 100,0:05:59.42,0:06:02.22,Main-207-,SDH,0,0,0,,[news coos cooing]
+Dialogue: 100,0:06:08.06,0:06:09.52,Main-207+,Man,0,0,0,,What the heck?
+Dialogue: 100,0:06:09.52,0:06:11.60,Main-207+,Man,0,0,0,,A special report?
+Dialogue: 100,0:06:11.60,0:06:13.98,Main-207-,Man,0,0,0,,[giggles]
+Dialogue: 100,0:06:13.98,0:06:16.40,Main-207-,SFX,0,0,0,,– [clanking]\N– [sobbing]
+Dialogue: 100,0:06:19.11,0:06:21.99,Main-207+,Man,0,0,0,,Don't cry. It'll be okay.
+Dialogue: 100,0:06:23.40,0:06:24.53,Main-207+,Girl A,0,0,0,,[GIRL A] Hm?
+Dialogue: 100,0:06:29.24,0:06:30.62,Narrator-207+,Narrator,0,0,0,,[NARRATOR] Including the incident
+Dialogue: 100,0:06:30.62,0:06:33.21,Narrator-207+,Narrator,0,0,0,,that the Government failed\Nto keep under wraps,
+Dialogue: 100,0:06:33.21,0:06:36.00,Narrator-207+,Narrator,0,0,0,,the news report also\Nspread word of the decision
+Dialogue: 100,0:06:36.00,0:06:38.25,Narrator-207+,Narrator,0,0,0,,the leaders reached\Nwhile at the Reverie.
+Dialogue: 100,0:06:38.25,0:06:42.30,Narrator-207+,Narrator,0,0,0,,The disturbing news leaves\Nmany in shock across the world.
+Dialogue: 100,0:06:43.17,0:06:43.67,Main-207+,Ivankov,0,0,0,,Impossible!\NThis news can't be true!
+Dialogue: 100,0:06:43.67,0:06:48.01,Main-207+,Ivankov,0,0,0,,Impossible!\NThis news can't be true!
+Dialogue: 100,0:06:49.64,0:06:51.39,Main-207+,Ivankov,0,0,0,,{\an8}[IVANKOV] Don't buy into this poppycock,
+Dialogue: 100,0:06:52.60,0:06:54.89,Main-207+,Ivankov,0,0,0,,{\an8}the WEJ's either making\Nthis up or taking bribes!
+Dialogue: 100,0:06:54.89,0:06:57.98,Main-207+,Ivankov,0,0,0,,{\an8}That bird is lying through\Nhis smug little beak!
+Dialogue: 100,0:06:57.98,0:06:59.61,Main-207+,Ivankov,0,0,0,,I just know it!
+Dialogue: 100,0:07:02.86,0:07:04.78,Main-207+,Ivankov,0,0,0,,We're talking about Sabo!
+Dialogue: 100,0:07:04.78,0:07:06.40,Main-207+,Ivankov,0,0,0,,He's gotta be okay!
+Dialogue: 100,0:07:06.40,0:07:08.74,Main-207+,Ivankov,0,0,0,,He's not dead! There's no way!
+Dialogue: 100,0:07:08.74,0:07:11.79,Main-207+,Dragon,0,0,0,,Take a deep breath. Stay calm.
+Dialogue: 100,0:07:11.79,0:07:13.62,Main-207+,Dragon,0,0,0,,We need to confirm the facts.
+Dialogue: 100,0:07:13.62,0:07:16.87,Main-207+,Coby,0,0,0,,We've lost contact with their\Nentire team, though.
+Dialogue: 100,0:07:16.87,0:07:19.00,Main-207+,Coby,0,0,0,,Can we verify any of this?
+Dialogue: 100,0:07:19.00,0:07:21.00,Main-207+,Koala,0,0,0,,No. Please Sabo.
+Dialogue: 100,0:07:22.34,0:07:23.80,Main-207+,Koala,0,0,0,,You can't die.
+Dialogue: 100,0:07:24.72,0:07:26.76,Main-207-,Koala,0,0,0,,[sally gasps]
+Dialogue: 100,0:07:26.59,0:07:27.80,Main-207+,Man,0,0,0,,{\an8}Whoa! Is she okay?
+Dialogue: 100,0:07:27.80,0:07:29.84,Main-207+,Stelly,0,0,0,,{\an8}What was he doing in Mariejois?
+Dialogue: 100,0:07:30.43,0:07:32.76,Main-207+,Stelly,0,0,0,,That's my brother, for sure!
+Dialogue: 100,0:07:35.85,0:07:37.14,Main-207+,Man G,0,0,0,,[MAN G] What's with Makino?
+Dialogue: 100,0:07:37.14,0:07:39.27,Main-207+,Man H,0,0,0,,[MAN H] I don't know,\Nshe closed the bar today.
+Dialogue: 100,0:07:39.27,0:07:40.40,Main-207+,Man G,0,0,0,,[MAN G] Why?
+Dialogue: 100,0:07:40.77,0:07:43.61,Main-207+,Man I,0,0,0,,[MAN I] There's so much chaos\Nin the world right now.
+Dialogue: 100,0:07:43.61,0:07:45.65,Main-207+,Man,0,0,0,,I could really use a drink.
+Dialogue: 100,0:07:48.99,0:07:50.53,Main-207+,Makino,0,0,0,,[MAKINO] Sabo...
+Dialogue: 100,0:07:52.83,0:07:56.37,Main-207+,Dadan,0,0,0,,We only just found out\Nthat he was still alive, too.
+Dialogue: 100,0:07:57.04,0:08:03.46,Main-207+,Dadan,0,0,0,,How could this happen\Nto you? Sabo!
+Dialogue: 100,0:08:10.43,0:08:12.80,Main-207+,Doflamingo,0,0,0,,[DOFLAMINGO chuckles] The world\Nsure can be a funny place!
+Dialogue: 100,0:08:12.80,0:08:14.43,Main-207+,Doflamingo,0,0,0,,There's never a boring day!
+Dialogue: 100,0:08:15.14,0:08:17.60,Main-207+,Doflamingo,0,0,0,,And we're just getting\Nto the good part now!
+Dialogue: 100,0:08:17.60,0:08:21.02,Main-207-,Doflamingo,0,0,0,,[cackling]
+Dialogue: 100,0:08:25.07,0:08:29.57,Main-207+,Blackbeard,0,0,0,,Wakey, wakey!\NTime to pack your bags!
+Dialogue: 100,0:08:29.57,0:08:31.62,Main-207+,Blackbeard,0,0,0,,If the Navy wants to get involved,
+Dialogue: 100,0:08:31.62,0:08:34.54,Main-207+,Blackbeard,0,0,0,,I'll just take it myself!
+Dialogue: 100,0:08:34.54,0:08:35.74,Main-207-,Narrator,0,0,0,,[cackles]
+Dialogue: 100,0:08:39.67,0:08:42.42,Narrator-207+,Narrator,0,0,0,,[NARRATOR] Jumping ahead to the present.
+Dialogue: 100,0:08:52.93,0:08:53.64,Main-207+,Transponder Snail A,0,0,0,,[TRANSPONDER SNAIL A] Cu-lick.
+Dialogue: 100,0:08:57.68,0:08:59.35,Main-207+,Drake,0,0,0,,[DRAKE] Coby? It's me.
+Dialogue: 100,0:08:59.35,0:09:01.40,Main-207-,Coby,0,0,0,,[gasps]
+Dialogue: 100,0:09:03.73,0:09:07.32,Main-207+,Coby,0,0,0,,Hold on just a sec.\NI need to find a better spot.
+Dialogue: 100,0:09:07.32,0:09:08.57,Main-207+,Drake,0,0,0,,[DRAKE] Sure.
+Dialogue: 100,0:09:11.45,0:09:13.36,Main-207+,Drake,0,0,0,,[sighs] Ah! That's right!\NThe "Sea"!
+Dialogue: 100,0:09:13.36,0:09:14.99,Main-207+,Drake,0,0,0,,The "Fog." Hmph.
+Dialogue: 100,0:09:16.41,0:09:18.79,Main-207+,Drake,0,0,0,,[DRAKE] You're as\Ndiligent as ever, I see.
+Dialogue: 100,0:09:18.79,0:09:22.50,Main-207+,Coby,0,0,0,,Well, I'm only following\Nthe protocol is all! You know!
+Dialogue: 100,0:09:22.50,0:09:24.17,Main-207+,Coby,0,0,0,,Oh, yeah! By the way!
+Dialogue: 100,0:09:24.96,0:09:28.26,Main-207+,Coby,0,0,0,,I have an urgent report\Nfor you, Captain.
+Dialogue: 100,0:09:37.01,0:09:38.64,Main-207+,Drake,0,0,0,,You're serious?
+Dialogue: 100,0:09:38.64,0:09:40.85,Main-207+,Drake,0,0,0,,That's the current state\Nof affairs out there?
+Dialogue: 100,0:09:40.85,0:09:41.98,Main-207+,Coby,0,0,0,,{\an8}Sadly.
+Dialogue: 100,0:09:41.98,0:09:43.98,Main-207+,Coby,0,0,0,,{\an8}We're having trouble\Nkeeping up with it all.
+Dialogue: 100,0:09:43.98,0:09:47.27,Main-207+,Coby,0,0,0,,{\an8}Even with every active\NMarine on our side.
+Dialogue: 100,0:09:47.27,0:09:49.90,Main-207+,Coby,0,0,0,,For your situation,\Nit's going as planned,
+Dialogue: 100,0:09:49.90,0:09:52.45,Main-207+,Coby,0,0,0,,so the military won't\Nbe getting involved.
+Dialogue: 100,0:09:52.45,0:09:54.70,Main-207+,Coby,0,0,0,,Not like we have\Nthe manpower, anyway.
+Dialogue: 100,0:09:54.70,0:09:56.28,Main-207+,Drake,0,0,0,,Probably for the best.
+Dialogue: 100,0:09:56.28,0:09:59.20,Main-207+,Drake,0,0,0,,Wano and the World Government\Naren't allied, regardless.
+Dialogue: 100,0:09:59.20,0:10:03.79,Main-207+,Drake,0,0,0,,So, tell me what you know about\NBig Mom arriving at Onigashima.
+Dialogue: 100,0:10:03.79,0:10:07.21,Main-207+,Coby,0,0,0,,Gladly. The Navy's banking\Non Kaido and Big Mom's
+Dialogue: 100,0:10:07.96,0:10:10.00,Main-207+,Coby,0,0,0,,long-standing grudge\Nto get explosive.
+Dialogue: 100,0:10:10.00,0:10:12.09,Main-207+,Coby,0,0,0,,We're hoping those two\Ntake each other out.
+Dialogue: 100,0:10:12.09,0:10:13.59,Main-207+,Drake,0,0,0,,I thought so.
+Dialogue: 100,0:10:13.59,0:10:15.64,Main-207+,Drake,0,0,0,,Hate to report this next bit then.
+Dialogue: 100,0:10:15.64,0:10:17.22,Main-207+,Drake,0,0,0,,I highly doubt we\Ncan count on them
+Dialogue: 100,0:10:17.22,0:10:19.52,Main-207+,Drake,0,0,0,,being at each other's\Nthroats anymore.
+Dialogue: 100,0:10:20.35,0:10:22.02,Main-207+,Drake,0,0,0,,It turns out they're teaming up.
+Dialogue: 100,0:10:24.23,0:10:25.56,Main-207+,Coby,0,0,0,,[COBY] Huh? Wh-Wh-What?
+Dialogue: 100,0:10:25.56,0:10:27.52,Main-207+,Coby,0,0,0,,Are you joking with me?
+Dialogue: 100,0:10:31.99,0:10:35.86,Main-207+,Drake,0,0,0,,[DRAKE] As for Straw Hat Luffy,\Nit's a stalemate.
+Dialogue: 100,0:10:35.86,0:10:37.99,Main-207+,Drake,0,0,0,,There's been no news\Nof his breakout.
+Dialogue: 100,0:10:37.99,0:10:39.24,Main-207+,Drake,0,0,0,,I should also mention,
+Dialogue: 100,0:10:39.24,0:10:41.04,Main-207+,Drake,0,0,0,,while I was in the capital\Nthe other day,
+Dialogue: 100,0:10:41.04,0:10:44.08,Main-207+,Drake,0,0,0,,I happened to spot Cipher Pol 0.
+Dialogue: 100,0:10:44.08,0:10:46.67,Main-207+,Drake,0,0,0,,Huh? Why are they in Wano?
+Dialogue: 100,0:10:47.42,0:10:49.38,Main-207+,Drake,0,0,0,,Really hoping I'm wrong about this.
+Dialogue: 100,0:10:49.38,0:10:51.55,Main-207+,Drake,0,0,0,,But it would imply\Nthat the Government's colluding
+Dialogue: 100,0:10:51.55,0:10:55.80,Main-207+,Drake,0,0,0,,with a pirate-ruled country\Nto conduct some nasty business.
+Dialogue: 100,0:10:58.39,0:11:00.60,Main-207+,Drake,0,0,0,,[DRAKE] I'm sure you're\Nin a state of shock.
+Dialogue: 100,0:11:00.60,0:11:02.64,Main-207+,Drake,0,302,0,,I was too when I found out.
+Dialogue: 100,0:11:13.36,0:11:16.32,Main-207+,Drake,0,0,0,,[DRAKE] In any case, where are you now?
+Dialogue: 100,0:11:16.32,0:11:17.32,Main-207+,Coby,0,0,0,,Traveling.
+Dialogue: 100,0:11:18.03,0:11:20.33,Main-207+,Coby,0,0,0,,I'm on my way\Nto the Island of Women.
+Dialogue: 100,0:11:25.66,0:11:28.08,Main-207+,Coby,0,0,0,,[COBY] We're going to\Ncapture Boa Hancock.
+Dialogue: 100,0:11:28.92,0:11:29.79,Main-207+,Coby,0,0,0,,What the hell?
+Dialogue: 100,0:11:30.46,0:11:33.84,Main-207+,Marguerite,0,0,0,,Why is there an entire fleet\Ncrossing the Calm Belt?
+Dialogue: 100,0:11:33.84,0:11:35.63,Main-207+,Marguerite,0,0,0,,Wait, is that the Navy?
+Dialogue: 100,0:11:36.30,0:11:38.72,Main-207+,Marguerite,0,0,0,,Huh? Margaret!
+Dialogue: 100,0:11:38.72,0:11:41.47,Thoughts-207+,Margaret,0,0,0,,[MARGARET] Whatever they want\Nwith us, it can't be good.
+Dialogue: 100,0:11:43.59,0:11:46.51,Narrator-207+,Narrator,0,0,0,,[NARRATOR] The news continued\Nto spread across the world.
+Dialogue: 100,0:11:46.52,0:11:47.44,Main-207-,Narrator,0,0,0,,[CROWD cheers]
+Dialogue: 100,0:11:48.14,0:11:50.48,Main-207+,Man,0,0,0,,'Bout time! They shoulda\Ndone this a long time ago!
+Dialogue: 100,0:11:50.48,0:11:53.82,Main-207+,Man,0,0,0,,I know! It was wrong\Nto work with pirates anyway!
+Dialogue: 100,0:11:53.82,0:11:55.44,Main-207+,Man,0,0,0,,Let 'em all die!
+Dialogue: 100,0:11:55.44,0:11:58.44,Narrator-207+,Narrator,0,0,0,,[NARRATOR] There were many\Nwho celebrated the report.
+Dialogue: 100,0:12:00.28,0:12:01.87,Main-207+,Man B,0,0,0,,[MAN B laughs] Those\Ndumb Government lapdogs
+Dialogue: 100,0:12:01.87,0:12:03.20,Main-207+,Man,0,0,0,,are finally goin' away!
+Dialogue: 100,0:12:03.20,0:12:04.54,Main-207+,Man,0,0,0,,Screw you, Empress!
+Dialogue: 100,0:12:04.54,0:12:05.87,Main-207+,Man,0,0,0,,Screw you, Hawk-Eye!
+Dialogue: 100,0:12:05.87,0:12:07.08,Main-207+,Man,0,0,0,,Screw you, Clown!
+Dialogue: 100,0:12:07.08,0:12:10.21,Main-207+,Man,0,0,0,,You good-for-nothing looters\Ncan just piss off!
+Dialogue: 100,0:12:11.41,0:12:12.92,Narrator-207+,Narrator,0,0,0,,[NARRATOR] Those who had suffered
+Dialogue: 100,0:12:12.92,0:12:15.30,Narrator-207+,Narrator,0,0,0,,at the hands of pirates\Nespecially welcomed the news.
+Dialogue: 100,0:12:15.30,0:12:18.93,Main-207+,Man,0,0,0,,Really? I'm no fan, but imagine\Nhow the war in Marineford
+Dialogue: 100,0:12:18.93,0:12:20.43,Main-207+,Man,0,0,0,,would've gone without them!
+Dialogue: 100,0:12:20.43,0:12:22.22,Main-207+,Man M,0,0,0,,[MAN M] The nobles voted on this?
+Dialogue: 100,0:12:22.68,0:12:24.43,Main-207+,Man N,0,0,0,,[MAN N] I bet the Navy acts right away.
+Dialogue: 100,0:12:24.43,0:12:26.43,Main-207+,Man,0,0,0,,Are you absolutely\Ncertain about this?
+Dialogue: 100,0:12:26.43,0:12:30.14,Main-207+,Man,0,0,0,,But that was one of the three\Ngreat powers of the world!
+Dialogue: 100,0:12:30.14,0:12:31.56,Narrator-207+,Narrator,0,0,0,,[NARRATOR] However, for those aware of
+Dialogue: 100,0:12:31.56,0:12:33.81,Narrator-207+,Narrator,0,0,0,,their involvement\Nin the War of the Best,
+Dialogue: 100,0:12:33.81,0:12:35.36,Narrator-207+,Narrator,0,0,0,,and those concerned about how
+Dialogue: 100,0:12:35.36,0:12:37.77,Narrator-207+,Narrator,0,0,0,,the distribution of power will fall,
+Dialogue: 100,0:12:37.77,0:12:41.32,Narrator-207+,Narrator,0,0,0,,the discovery was a truly\Nalarming situation.
+Dialogue: 100,0:12:43.41,0:12:45.36,Narrator-207+,Narrator,0,0,0,,[NARRATOR] The controversial\Narticle that covered
+Dialogue: 100,0:12:45.36,0:12:47.20,Narrator-207+,Narrator,0,0,0,,the events of this year's Reverie
+Dialogue: 100,0:12:47.20,0:12:50.49,Narrator-207+,Narrator,0,0,0,,evoked many different emotions\Nfrom all ears who heard it.
+Dialogue: 100,0:12:50.49,0:12:52.33,Narrator-207+,Narrator,0,0,0,,But for better or for worse,
+Dialogue: 100,0:12:52.33,0:12:54.84,Narrator-207+,Narrator,0,0,0,,the abolition of the Seven\NWarlords of the Sea
+Dialogue: 100,0:12:54.84,0:12:57.30,Narrator-207+,Narrator,0,0,0,,was absolute.
+Dialogue: 100,0:12:57.30,0:13:00.00,Narrator-207+,Narrator,0,0,0,,Before their dissolution,\Nthe Warlords consisted of
+Dialogue: 100,0:13:00.00,0:13:02.22,Narrator-207+,Narrator,0,0,0,,many of the world's\Nstrongest pirates.
+Dialogue: 100,0:13:02.22,0:13:04.39,Narrator-207+,Narrator,0,0,0,,Officially recognized\Nby the World Government,
+Dialogue: 100,0:13:04.39,0:13:06.35,Narrator-207+,Narrator,0,0,0,,their crimes were overlooked,
+Dialogue: 100,0:13:06.35,0:13:08.10,Narrator-207+,Narrator,0,0,0,,in exchange for their\Nuse as deterrents
+Dialogue: 100,0:13:08.10,0:13:09.97,Narrator-207+,Narrator,0,0,0,,against other criminals.
+Dialogue: 100,0:13:09.97,0:13:11.89,Narrator-207+,Narrator,0,0,0,,As one might expect\Nwhen dealing with
+Dialogue: 100,0:13:11.89,0:13:14.02,Narrator-207+,Narrator,0,0,0,,such volatile personalities,
+Dialogue: 100,0:13:14.02,0:13:16.52,Narrator-207+,Narrator,0,0,0,,the roster rotated over the years.
+Dialogue: 100,0:13:17.57,0:13:20.11,Main-207+,Narrator,0,0,0,,Former members include...
+Dialogue: 100,0:13:21.98,0:13:23.65,Narrator-207+,Narrator,0,0,0,,[NARRATOR] Crocodile.
+Dialogue: 100,0:13:23.65,0:13:24.99,Narrator-207+,Narrator,0,0,0,,After growing in power,
+Dialogue: 100,0:13:24.99,0:13:27.79,Narrator-207+,Narrator,0,0,0,,he attempted a coup\Nin the Kingdom of Alabasta.
+Dialogue: 100,0:13:29.08,0:13:32.58,Narrator-207+,Narrator,0,0,0,,Luckily, Luffy was able to stop\Nhim before he succeeded,
+Dialogue: 100,0:13:32.58,0:13:35.84,Narrator-207+,Narrator,0,0,0,,and he was expelled\Nfrom the Seven Warlords.
+Dialogue: 100,0:13:36.80,0:13:38.76,Narrator-207+,Narrator,0,0,0,,It didn't take long to replace him.
+Dialogue: 100,0:13:38.76,0:13:42.51,Narrator-207+,Narrator,0,0,0,,The man promoted to fill\Nthe role was Marshal D. Teach.
+Dialogue: 100,0:13:42.51,0:13:44.72,Narrator-207+,Narrator,0,0,0,,However, that didn't last long.
+Dialogue: 100,0:13:44.72,0:13:46.26,Narrator-207+,Narrator,0,0,0,,He announced his resignation
+Dialogue: 100,0:13:46.26,0:13:49.60,Narrator-207+,Narrator,0,0,0,,after stealing Whitebeard's power.
+Dialogue: 100,0:13:49.60,0:13:52.26,Narrator-207+,Narrator,0,0,0,,Then there was the "First\NSon of the Sea" Jinbe,
+Dialogue: 100,0:13:52.26,0:13:55.52,Narrator-207+,Narrator,0,0,0,,whose sense of justice\Nput him at odds with the Navy.
+Dialogue: 100,0:13:55.52,0:13:59.19,Narrator-207+,Narrator,0,0,0,,He declared his departure\Nduring the War of the Best.
+Dialogue: 100,0:14:01.48,0:14:04.49,Narrator-207+,Narrator,0,0,0,,[NARRATOR] Another former member\Nwas Gecko Moria.
+Dialogue: 100,0:14:04.49,0:14:07.49,Narrator-207+,Narrator,0,0,0,,This ghoulish figure, who had\Na run-in with the Straw Hats,
+Dialogue: 100,0:14:07.49,0:14:10.53,Narrator-207+,Narrator,0,0,0,,also took part\Nin the War of the Best.
+Dialogue: 100,0:14:11.46,0:14:14.58,Narrator-207+,Narrator,0,0,0,,[NARRATOR] However, after the skirmish,
+Dialogue: 100,0:14:14.58,0:14:16.79,Narrator-207+,Narrator,0,0,0,,he was deemed\Nill-suited for the role,
+Dialogue: 100,0:14:16.79,0:14:20.04,Narrator-207+,Narrator,0,0,0,,and the Government sent out\Nmen to eliminate him.
+Dialogue: 100,0:14:20.04,0:14:24.92,Narrator-207+,Narrator,0,0,0,,Then there's the Heavenly Demon,\NDon Quixote Doflamingo.
+Dialogue: 100,0:14:24.92,0:14:27.05,Narrator-207+,Narrator,0,0,0,,He earned his notoriety\Nfor many reasons,
+Dialogue: 100,0:14:27.05,0:14:28.97,Narrator-207+,Narrator,0,0,0,,including overthrowing Dressrosa,
+Dialogue: 100,0:14:28.97,0:14:30.89,Narrator-207+,Narrator,0,0,0,,trafficking artificial Devil Fruits,
+Dialogue: 100,0:14:30.89,0:14:34.69,Narrator-207+,Narrator,0,0,0,,as well as being an influential\Nunderground broker.
+Dialogue: 100,0:14:34.69,0:14:37.68,Narrator-207+,Narrator,0,0,0,,However, his position in the system
+Dialogue: 100,0:14:37.68,0:14:41.65,Narrator-207+,Narrator,0,0,0,,was revoked after being defeated\Nby Luffy and his allies.
+Dialogue: 100,0:14:42.65,0:14:44.86,Narrator-207+,Narrator,0,0,0,,[NARRATOR] One of which was Trafalgar Law,
+Dialogue: 100,0:14:44.86,0:14:46.65,Narrator-207+,Narrator,0,0,0,,another Warlord of the Sea.
+Dialogue: 100,0:14:46.65,0:14:48.49,Narrator-207+,Narrator,0,0,0,,However, thanks to his involvement
+Dialogue: 100,0:14:48.49,0:14:50.49,Narrator-207+,Narrator,0,0,0,,in the liberation of Dressrosa,
+Dialogue: 100,0:14:50.49,0:14:52.74,Narrator-207+,Narrator,0,0,0,,he too was stripped of his role.
+Dialogue: 100,0:14:52.74,0:14:54.49,Narrator-207+,Narrator,0,0,0,,There is another group of pirates
+Dialogue: 100,0:14:54.49,0:14:57.54,Narrator-207+,Narrator,0,0,0,,even more fearsome\Nthan the Warlords.
+Dialogue: 100,0:14:58.29,0:15:00.12,Narrator-207+,Narrator,0,0,0,,The Four Emperors.
+Dialogue: 100,0:15:00.12,0:15:03.79,Narrator-207+,Narrator,0,0,0,,They are opposed\Nby the Marines of the Navy.
+Dialogue: 100,0:15:03.79,0:15:06.80,Narrator-207+,Narrator,0,0,0,,The Seven Warlords\Nexist in the middle.
+Dialogue: 100,0:15:06.80,0:15:09.55,Narrator-207+,Narrator,0,0,0,,These three great powers\Nhave seemingly
+Dialogue: 100,0:15:09.55,0:15:12.14,Narrator-207+,Narrator,0,0,0,,kept peace in the world\Nfor many years.
+Dialogue: 100,0:15:12.14,0:15:13.22,Narrator-207+,Narrator,0,0,0,,However...
+Dialogue: 100,0:15:13.22,0:15:15.56,Narrator-207+,Narrator,0,0,0,,Two leaders emerged whose nations
+Dialogue: 100,0:15:15.56,0:15:17.60,Narrator-207+,Narrator,0,0,0,,had suffered because\Nof the Warlords.
+Dialogue: 100,0:15:17.60,0:15:20.52,Narrator-207+,Narrator,0,0,0,,King Nefeltari Cobra of Alabasta.
+Dialogue: 100,0:15:20.52,0:15:23.94,Narrator-207+,Narrator,0,0,0,,And Riku Doldo the Third\Nof Dressrosa.
+Dialogue: 100,0:15:23.94,0:15:27.61,Narrator-207+,Narrator,0,0,0,,They led a heartfelt\Nargument at the Reverie.
+Dialogue: 100,0:15:27.61,0:15:30.15,Narrator-207+,Narrator,0,0,0,,The abolition of the Seven\NWarlord system
+Dialogue: 100,0:15:30.15,0:15:31.53,Narrator-207+,Narrator,0,0,0,,was their solution.
+Dialogue: 100,0:15:31.53,0:15:36.16,Narrator-207+,Narrator,0,0,0,,The matter was put\Nto a majority vote, and passed.
+Dialogue: 100,0:15:36.96,0:15:38.71,Main-207+,Stainless Kaiserbeard,0,0,0,,As of this day, you no longer have
+Dialogue: 100,0:15:38.71,0:15:40.75,Main-207+,Stainless Kaiserbeard,0,0,0,,any ties to the World Government!
+Dialogue: 100,0:15:40.75,0:15:42.55,Main-207+,Stainless Kaiserbeard,0,0,0,,All of your privileges\Nand rights as one of
+Dialogue: 100,0:15:42.55,0:15:43.17,Main-207+,Stainless Kaiserbeard,0,0,0,,as one of the Seven Warlords\Nhave been immediately revoked!
+Dialogue: 100,0:15:43.17,0:15:46.17,Main-207+,Stainless Kaiserbeard,0,0,0,,the Seven Warlords have\Nbeen immediately revoked!
+Dialogue: 100,0:15:46.17,0:15:47.88,Main-207+,Stainless Kaiserbeard,0,0,0,,Is that clear?
+Dialogue: 100,0:15:48.38,0:15:51.26,Main-207+,Stainless Kaiserbeard,0,0,0,,{\an8\i1}Buggy! I know you're there.{\i0}
+Dialogue: 100,0:15:51.26,0:15:53.76,Main-207+,Stainless Kaiserbeard,0,0,0,,{\an8\i1}You're nothing but a pirate again!{\i0}
+Dialogue: 100,0:15:53.76,0:15:54.40,Secondary-207+,Buggy,0,0,0,,{\an8\i1}You're nothing but a pirate again!{\i0}
+Dialogue: 100,0:15:54.39,0:15:56.85,Main-207+,Buggy,0,0,0,,How is any of this crap fair, huh?
+Dialogue: 100,0:15:56.85,0:15:58.56,Main-207+,Buggy,0,0,0,,First, you declare me a Warlord,
+Dialogue: 100,0:15:58.56,0:16:00.77,Main-207+,Buggy,0,0,0,,then you jerk me around\Nand take it away?
+Dialogue: 100,0:16:00.77,0:16:02.23,Main-207+,Buggy,0,0,0,,And now you wanna\Narrest me because
+Dialogue: 100,0:16:02.23,0:16:02.73,Main-207+,Buggy,0,0,0,,because you morons were dumb\Nenough to be scammed
+Dialogue: 100,0:16:02.73,0:16:04.15,Main-207+,Buggy,0,0,0,,you morons were dumb\Nenough to be
+Dialogue: 100,0:16:04.15,0:16:04.65,Main-207+,Buggy,0,0,0,,scammed by Crocodile\Nand Doflamingo?
+Dialogue: 100,0:16:04.65,0:16:06.57,Main-207+,Buggy,0,0,0,,by Crocodile and Doflamingo?
+Dialogue: 100,0:16:06.57,0:16:08.40,Main-207+,Buggy,0,0,0,,That has nothing to do with me!
+Dialogue: 100,0:16:08.40,0:16:11.32,Main-207+,Buggy,0,0,0,,Do you imbeciles\Neven hear yourselves?
+Dialogue: 100,0:16:11.32,0:16:13.49,Main-207+,Mohji,0,0,0,,[MOHJI] They have\Nthe whole coast surrounded!
+Dialogue: 100,0:16:14.16,0:16:16.08,Main-207+,Mohji,0,0,0,,We got a plan, Boss?
+Dialogue: 100,0:16:17.12,0:16:20.79,Thoughts-207+,Buggy,0,0,0,,[BUGGY] These buzzkills are\Nscrewing up my life plans!
+Dialogue: 100,0:16:20.79,0:16:22.25,Main-207+,Weevil,0,0,0,,[WEEVIL] What's going on here?
+Dialogue: 100,0:16:22.25,0:16:25.67,Main-207+,Weevil,0,0,0,,I thought the Navy was supposed\Nto be on our side though!
+Dialogue: 100,0:16:25.67,0:16:27.72,Main-207+,Weevil,0,0,0,,What do you think should we do?
+Dialogue: 100,0:16:28.26,0:16:30.68,Main-207+,Weevil,0,0,0,,Hey? Mommy?
+Dialogue: 100,0:16:30.68,0:16:32.18,Main-207-,SDH,0,0,0,,[alarm blaring]
+Dialogue: 100,0:16:32.18,0:16:35.06,Main-207+,Marine A,0,0,0,,[MARINE A] Surrender yourself\Nat once, "Hawk-Eye" Mihawk!
+Dialogue: 100,0:16:35.77,0:16:37.43,Main-207+,Marine A,0,0,0,,Let's get this over with!
+Dialogue: 100,0:16:38.77,0:16:42.15,Main-207+,Gloriosa,0,0,0,,[GLORIOSA] Snake Princess!\NWe have a situation!
+Dialogue: 100,0:16:42.15,0:16:43.82,Main-207+,Nyon,0,0,0,,There's been a report your title as
+Dialogue: 100,0:16:43.82,0:16:46.94,Main-207+,Nyon,0,0,0,,a Warlord of the Sea\Nhas been ripped away!
+Dialogue: 100,0:16:46.94,0:16:47.44,Main-207+,Nyon,0,0,0,,Granny Nyon! Navy ships\Nare approaching fast!
+Dialogue: 100,0:16:47.44,0:16:50.74,Main-207+,Nyon,0,0,0,,Granny Nyon! Navy ships\Nare approaching fast!
+Dialogue: 100,0:16:50.74,0:16:54.74,Main-207+,Nyon,0,0,0,,Huh? Already?\NThis surely means trouble!
+Dialogue: 100,0:16:58.04,0:16:59.79,Main-207+,Hancock,0,0,0,,Snake Princess.
+Dialogue: 100,0:16:59.79,0:17:01.88,Main-207+,Hancock,0,0,0,,[HANCOCK] We have the advantage.
+Dialogue: 100,0:17:03.54,0:17:05.17,Main-207+,Hancock,0,0,0,,They've forgotten.
+Dialogue: 100,0:17:05.17,0:17:07.96,Main-207+,Mohji,0,0,0,,[MOHJI] We're in it deep,\NChairman Buggy!
+Dialogue: 100,0:17:07.96,0:17:08.46,Main-207+,Mohji,0,0,0,,Should we try to run?
+Dialogue: 100,0:17:08.46,0:17:10.01,Main-207+,Mohji,0,0,0,,Should we try to run?
+Dialogue: 100,0:17:10.01,0:17:10.51,Main-207+,Buggy,0,0,0,,Of course not!
+Dialogue: 100,0:17:10.51,0:17:11.47,Main-207+,Buggy,0,0,0,,Of course not!
+Dialogue: 100,0:17:11.97,0:17:13.76,Main-207+,Buggy,0,0,0,,We are gonna give them\Nthe fight of their lives!
+Dialogue: 100,0:17:11.47,0:17:11.97,Main-207+,Buggy,0,0,0,,We are gonna give them\Nthe fight of their lives!
+Dialogue: 100,0:17:18.68,0:17:24.15,Main-207+,Buggy,0,0,0,,It's time to get flashy!\NYou cowards!
+Dialogue: 100,0:17:25.73,0:17:28.19,Main-207+,Buggy Pirates,0,0,0,,[BUGGY PIRATES cheer] That's\Nour chairman for ya!
+Dialogue: 100,0:17:29.11,0:17:33.20,Main-207+,Buggy Pirates,0,0,0,,[BUGGY PIRATES] Buggy!\NBuggy! Buggy! Buggy!
+Dialogue: 100,0:17:33.91,0:17:36.70,Main-207+,Buckin,0,0,0,,[BUCKIN] Opposing us will be\Nthe last mistake you ever make!
+Dialogue: 100,0:17:36.70,0:17:38.70,Main-207+,Buckin,0,0,0,,You can't say I didn't warn you!
+Dialogue: 100,0:17:39.29,0:17:39.79,Main-207+,Buckin,0,0,0,,Weevil! Approval to give them hell!
+Dialogue: 100,0:17:39.79,0:17:43.00,Main-207+,Buckin,0,0,0,,Weevil! Approval to give them hell!
+Dialogue: 100,0:17:43.00,0:17:47.63,Main-207+,Weevil,0,0,0,,[WEEVIL] Oh yeah, Mommy?\NI'm gonna rip 'em apart then!
+Dialogue: 100,0:17:49.21,0:17:52.59,Main-207+,Weevil,0,0,0,,In the name of Whitebeard,\NI'll stomp all of you!
+Dialogue: 100,0:17:53.34,0:17:55.89,Main-207+,Mihawk,0,0,0,,[MIHAWK] I feel a shudder of excitement.
+Dialogue: 100,0:17:55.89,0:17:57.26,Main-207+,Mihawk,0,0,0,,It's been a long time.
+Dialogue: 100,0:17:59.31,0:18:02.69,Main-207+,Mihawk,0,0,0,,I suppose I'm the one\Nbeing chased now.
+Dialogue: 100,0:18:03.85,0:18:04.35,Main-207+,Hancock,0,0,0,,There's a good reason why we\Nwere chosen to become Warlords.
+Dialogue: 100,0:18:04.35,0:18:06.19,Main-207+,Hancock,0,0,0,,There's a good reason\Nwhy we were chosen
+Dialogue: 100,0:18:06.19,0:18:08.07,Main-207+,Hancock,0,0,0,,to become Warlords.
+Dialogue: 100,0:18:09.40,0:18:12.74,Main-207+,Hancock,0,0,15,,Because we're powerful.\NOverwhelmingly so.
+Dialogue: 100,0:18:13.11,0:18:15.20,Thoughts-207+,Buggy,0,0,0,,[BUGGY] I'll be counting\Non you guys, all right?
+Dialogue: 100,0:18:15.20,0:18:17.91,Thoughts-207+,Buggy,0,0,0,,Show 'em what we're made of.
 Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
 Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
 Dialogue: 0,0:00:00.00,0:00:09.99,Episode-Title-207+,,0,0,0,,{\blur0.6\fad(1001,939)\fscx130\fscy130\pos(960,738.67)\c&H000000&\1a&HFF&\t(956,1001,\1a&H00&)\t(9051,9096,\1a&HFF&)}Big News
@@ -51025,12 +50981,13 @@ Dialogue: 0,0:18:19.04,0:18:25.04,Credits-207+,,0,0,0,,{\fscx75\fscy75\pos(15,15
 Dialogue: 0,0:18:19.04,0:18:25.04,Credits-207+,,0,0,0,,{\pos(1597,15)\fscx75\fscy75}Karaoke:\NKaitouYahiko\N\NClosed Captioning:\NNateTheBird\N\h\N\h\N\h\N\h\N\NTranslation:\Narch1t3cht\NCrunchyroll\NGaijin\NPamkinPinguin\Nrangicus
 Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
 
+
 [Aegisub Extradata]
 Data: 0,_aegi_folddata,e0;1;1
 Data: 1,_aegi_folddata,e1;1;1
-Data: 2,_aegi_folddata,e0;1;2
-Data: 3,_aegi_folddata,e1;1;2
-Data: 4,_aegi_folddata,e0;1;3
-Data: 5,_aegi_folddata,e1;1;3
-Data: 6,_aegi_folddata,e0;1;4
-Data: 7,_aegi_folddata,e1;1;4
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
