@@ -53,43 +53,11 @@ fun ASS.createIncreaseLayerTask(subFile: String) {
     }
 }
 
-// Use the normal dub karaoke as the source. The CC notes need half a glyph
-// of room at each end. Narration and its speaker labels live in the episode.
-fun ASS.prepareBelieve(cc: Boolean) {
-    from(get(if (cc) "OP_en_cc" else "OP_endub"))
-    val sort = propertyExists(if (cc) "sortBelieveCC" else "sortBelieveDub")
-    val style = getRawMaybe("believeStyle") ?: "Karaoke"
-    val roundUp = getRawMaybe("believeRoundUp")?.split(" ")?.map { it.toLong() }?.toSet().orEmpty()
-    inputs.file(project.buildFile)
-    inputs.properties(mapOf("sort" to sort, "style" to style, "roundUp" to roundUp))
-    ass {
-        styles.lines.single { it.name == "Karaoke" }.name = style
-        events.lines.forEach { line ->
-            line.style = style
-            if (line.comment) return@forEach
-            if (line.start.toMillis() / 10 in roundUp) line.start += Duration.ofMillis(10)
-            if (line.end.toMillis() / 10 in roundUp) line.end += Duration.ofMillis(10)
-            if (cc) {
-                val text = line.text
-                line.text = when {
-                    text.endsWith("}Peo") && "(314," in text -> text.replace("}Peo", "}♪Peo").replace("314,", "297,")
-                    text.endsWith("}land!") && "(931," in text -> text.replace("931,", "948,") + "♪"
-                    else -> text
-                }
-            }
-        }
-        if (sort) events.lines.sortBy { it.start }
-    }
-}
-
-fun Merge.createMergeKaraokeTask(
-    subFile: TaskProvider<ASS>, openingProp: String, endingProp: String,
-    outputName: String, opening: TaskProvider<ASS>? = null
-) {
+fun Merge.createMergeKaraokeTask(subFile: TaskProvider<ASS>, openingProp: String, endingProp: String, outputName: String) {
     from(subFile)
 
     if (propertyExists(openingProp) && !propertyExists("noOP")) {
-        from(opening ?: get(openingProp)) {
+        from(get(openingProp)) {
             syncSourceLine("sync", EventLineAccessor.ACTOR)
             syncTargetLine("OP", EventLineAccessor.ACTOR)
         }
@@ -127,7 +95,7 @@ subs {
 
     val ensubs = getPrefix() + "ensubs"
     val endubsubs = getPrefix() + "endubsubs"
-    val en_cc_subs = getPrefix() + "en_cc_subs"
+    // val en_cc_subs = getPrefix() + "en_cc_subs"
     val frsubs = getPrefix() + "frsubs"
     val essubs = getPrefix() + "essubs"
     val esdubsubs = getPrefix() + "esdubsubs"
@@ -152,7 +120,7 @@ subs {
     val mergefile = getPrefix() + "mergefile"
     val mergefile_ar = getPrefix() + "mergefile_ar"
     val mergefile_endub = getPrefix() + "mergefile_endub"
-    val mergefile_en_cc = getPrefix() + "mergefile_en_cc"
+    // val mergefile_en_cc = getPrefix() + "mergefile_en_cc"
     val mergefile_de = getPrefix() + "mergefile_de"
     val mergefile_de_dub = getPrefix() + "mergefile_de_dub"
     val mergefile_pt = getPrefix() + "mergefile_pt"
@@ -230,26 +198,7 @@ subs {
         from(get(chapter))
     }
 
-    val believeDub = task<ASS>("believeDub")
-    val believeCC = task<ASS>("believeCC")
-    val dubOverrides = episodes.get().filter {
-        propertyExists("sortBelieveDub", it) || propertyExists("believeStyle", it) || propertyExists("believeRoundUp", it)
-    }
-    tasks(dubOverrides) { believeDub { prepareBelieve(false) } }
-    val ccOverrides = episodes.get().filter {
-        propertyExists(en_cc_subs, it) && getRawMaybe("OP_endub", it) == "Other/Opening/Believe/Believe in Wonderland en dub.ass"
-    }
-    tasks(ccOverrides) { believeCC { prepareBelieve(true) } }
-
-    // Register standalone CC merges only for cuts with a configured CC source.
-    tasks(episodes.get().filter { propertyExists(en_cc_subs, it) }) {
-        val increaseLayer_en_cc by task<ASS> { createIncreaseLayerTask(en_cc_subs) }
-        val merge_en_cc by task<Merge> {
-            val opening = if (entry in ccOverrides) believeCC.item() else null
-            createMergeKaraokeTask(increaseLayer_en_cc.item(), "OP_en_cc", "ED_en_cc", mergefile_en_cc, opening)
-        }
-    }
-
+    // val increaseLayer_en_cc by task<ASS> {createIncreaseLayerTask(en_cc_subs)} // CC Subs
     val increaseLayer_endub by task<ASS> {createIncreaseLayerTask(endubsubs)} // English Dubtitles
     val increaseLayer_de by task<ASS> {createIncreaseLayerTask(desubs)} // German Subs
     val increaseLayer_pt by task<ASS> {createIncreaseLayerTask(ptsubs)} // Portuguese Subs
@@ -266,10 +215,8 @@ subs {
     val increaseLayer_zh_hant by task<ASS> {createIncreaseLayerTask(zhhantsubs)} // Chinese (Traditional) Subs
 
     // Merge subs with karaoke
-    val merge_endub by task<Merge> {
-        val opening = if (entry in dubOverrides) believeDub.item() else null
-        createMergeKaraokeTask(increaseLayer_endub.item(), "OP_endub", "ED_endub", mergefile_endub, opening)
-    }
+    // val merge_en_cc by task<Merge> {createMergeKaraokeTask(increaseLayer_en_cc.item(), "OP_en_cc", "ED_en_cc", mergefile_en_cc)} // CC Subs
+    val merge_endub by task<Merge> {createMergeKaraokeTask(increaseLayer_endub.item(), "OP_endub", "ED_endub", mergefile_endub)} // English Dubtitles
     val merge_de by task<Merge> {createMergeKaraokeTask(increaseLayer_de.item(), "OP_de", "ED_de", mergefile_de)} // German Subs
     val merge_de_no_op by task<Merge> {createMergeKaraokeTask(increaseLayer_de.item(), "noOp", "ED_de", mergefile_de_dub)} // German Subs without OP
     val merge_pt by task<Merge> {createMergeKaraokeTask(increaseLayer_pt.item(), "OP_pt", "ED_pt", mergefile_pt)} // Portuguese Subs
