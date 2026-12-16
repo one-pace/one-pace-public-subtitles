@@ -53,11 +53,35 @@ fun ASS.createIncreaseLayerTask(subFile: String) {
     }
 }
 
-fun Merge.createMergeKaraokeTask(subFile: TaskProvider<ASS>, openingProp: String, endingProp: String, outputName: String) {
+// The combined Believe script previews the standard dub. Its Effect column
+// lists the versions that use each line, followed by | and the original effect.
+fun ASS.selectBelieve(track: String) {
+    from(get("believeOpening"))
+    val version = "$track-${get("believeCut").get()}"
+    inputs.property("version", version)
+    ass {
+        events.lines.removeIf { line ->
+            line.actor != "sync" && version !in line.effect.substringBefore('|').split(' ')
+        }
+        require(events.lines.any { it.actor == "Gold Roger" }) { "Missing Believe version $version" }
+        events.lines.filter { it.actor != "sync" }.forEach { line ->
+            line.comment = false
+            line.effect = line.effect.substringAfter('|')
+        }
+        val used = events.lines.map { it.style }.toSet()
+        styles.lines.removeIf { it.name !in used }
+    }
+}
+
+fun Merge.createMergeKaraokeTask(
+    subFile: TaskProvider<ASS>, openingProp: String, endingProp: String,
+    outputName: String, believe: TaskGroup<ASS>? = null
+) {
     from(subFile)
 
-    if (propertyExists(openingProp) && !propertyExists("noOP")) {
-        from(get(openingProp)) {
+    val useBelieve = believe != null && propertyExists("believeCut")
+    if ((useBelieve || propertyExists(openingProp)) && !propertyExists("noOP")) {
+        from(if (useBelieve) believe!!.item(this) else get(openingProp)) {
             syncSourceLine("sync", EventLineAccessor.ACTOR)
             syncTargetLine("OP", EventLineAccessor.ACTOR)
         }
@@ -198,11 +222,18 @@ subs {
         from(get(chapter))
     }
 
+    val believeDub = task<ASS>("believeDub")
+    val believeCC = task<ASS>("believeCC")
+    tasks(episodes.get().filter { propertyExists("believeCut", it) }) {
+        believeDub { selectBelieve("dub") }
+        believeCC { selectBelieve("cc") }
+    }
+
     // Register standalone CC merges only for cuts with a configured CC source.
     tasks(episodes.get().filter { propertyExists(en_cc_subs, it) }) {
         val increaseLayer_en_cc by task<ASS> { createIncreaseLayerTask(en_cc_subs) }
         val merge_en_cc by task<Merge> {
-            createMergeKaraokeTask(increaseLayer_en_cc.item(), "OP_en_cc", "ED_en_cc", mergefile_en_cc)
+            createMergeKaraokeTask(increaseLayer_en_cc.item(), "OP_en_cc", "ED_en_cc", mergefile_en_cc, believeCC)
         }
     }
 
@@ -222,7 +253,7 @@ subs {
     val increaseLayer_zh_hant by task<ASS> {createIncreaseLayerTask(zhhantsubs)} // Chinese (Traditional) Subs
 
     // Merge subs with karaoke
-    val merge_endub by task<Merge> {createMergeKaraokeTask(increaseLayer_endub.item(), "OP_endub", "ED_endub", mergefile_endub)} // English Dubtitles
+    val merge_endub by task<Merge> {createMergeKaraokeTask(increaseLayer_endub.item(), "OP_endub", "ED_endub", mergefile_endub, believeDub)} // English Dubtitles
     val merge_de by task<Merge> {createMergeKaraokeTask(increaseLayer_de.item(), "OP_de", "ED_de", mergefile_de)} // German Subs
     val merge_de_no_op by task<Merge> {createMergeKaraokeTask(increaseLayer_de.item(), "noOp", "ED_de", mergefile_de_dub)} // German Subs without OP
     val merge_pt by task<Merge> {createMergeKaraokeTask(increaseLayer_pt.item(), "OP_pt", "ED_pt", mergefile_pt)} // Portuguese Subs
